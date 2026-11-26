@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 13 (2018)",
-  "description": "Choose one answer per question. Episodes from 2018.",
+  "title": "The English We Speak — Quiz 13 (2019)",
+  "description": "Choose one answer per question. Vocabulary from 2019.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180409-meaning",
-          "title": "Which expression has this meaning? “keep reminding someone of an embarrassing or upsetting fact”",
+          "name": "ep-190513-meaning",
+          "title": "Which expression has this meaning? “something you can still do easily after a long break”",
           "isRequired": true,
           "choices": [
-            "not gonna lie",
-            "rub it in",
-            "have a lot of plates spinning",
-            "blow the cobwebs away"
+            "like riding a bike",
+            "frontliner",
+            "moonshot",
+            "skeleton crew"
           ],
-          "correctAnswer": "rub it in"
+          "correctAnswer": "like riding a bike"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180402-meaning",
-          "title": "What does “smombie” mean in the episode?",
+          "name": "ep-190506-meaning",
+          "title": "What does “on fire” mean?",
           "isRequired": true,
           "choices": [
-            "someone whose work provides an essential service",
-            "an unpleasant thing that is nevertheless needed",
-            "someone who walks distracted by a smartphone",
-            "an odd but fairly harmless personal trait"
+            "exactly what is needed",
+            "compulsively scrolling through bad news",
+            "partly yes and partly no",
+            "having one success after another"
           ],
-          "correctAnswer": "someone who walks distracted by a smartphone"
+          "correctAnswer": "having one success after another"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180903-context",
-          "title": "What does “mardy” mean in this example? “Steer clear of me today. I only had four hours sleep last night and I'm really mardy today.”",
+          "name": "ep-190429-meaning",
+          "title": "What does “out of order” mean?",
           "isRequired": true,
           "choices": [
-            "improve your performance",
-            "achieve the needed result",
-            "sulky or bad-tempered",
-            "my mistake"
+            "unacceptable or inappropriate",
+            "shocked or very surprised",
+            "very unlikely to happen",
+            "very thick fog"
           ],
-          "correctAnswer": "sulky or bad-tempered"
+          "correctAnswer": "unacceptable or inappropriate"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180326-meaning",
-          "title": "What does “freegan” mean in the episode?",
+          "name": "ep-190422-meaning",
+          "title": "Which expression has this meaning? “a slang intensifier meaning very or completely”",
           "isRequired": true,
           "choices": [
-            "someone who uses discarded goods or food to avoid waste",
-            "a highly demanding parent who pushes a child to succeed",
-            "a confident remark that may soon turn out to be wrong",
-            "a state of intense, effortless concentration on a task"
+            "zing",
+            "heavy lifting",
+            "dead",
+            "hot take"
           ],
-          "correctAnswer": "someone who uses discarded goods or food to avoid waste"
+          "correctAnswer": "dead"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180319-meaning",
-          "title": "Which expression has this meaning? “pursuing the wrong explanation or course of action”",
+          "name": "ep-190415-meaning",
+          "title": "What does “give someone the runaround” mean?",
           "isRequired": true,
           "choices": [
-            "in my travel era",
-            "living in a bubble",
-            "barking up the wrong tree",
-            "salty"
+            "get some fresh air or activity to feel refreshed",
+            "to be honest about what I'm about to say",
+            "keep sending someone elsewhere instead of resolving their issue",
+            "be left with the least desirable outcome or task"
           ],
-          "correctAnswer": "barking up the wrong tree"
+          "correctAnswer": "keep sending someone elsewhere instead of resolving their issue"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180827-context",
-          "title": "Which expression completes this example? “The company tried to ____ with its employees by giving them all a pay rise.” Hint — try to win someone's approval for your own benefit.",
+          "name": "ep-190408-meaning",
+          "title": "What does “laughing all the way to the bank” mean?",
           "isRequired": true,
           "choices": [
-            "in on it",
-            "understood the assignment",
-            "curry favour",
-            "productivity theatre"
+            "experience several wonderful things at the same time",
+            "react quickly and effectively to an unexpected situation",
+            "make a lot of money with apparent ease",
+            "have no evidence or justification for your position"
           ],
-          "correctAnswer": "curry favour"
+          "correctAnswer": "make a lot of money with apparent ease"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180312-meaning",
-          "title": "What does “cloud cuckoo land” mean in the episode?",
+          "name": "ep-190401-meaning",
+          "title": "Which expression has this meaning? “you are the one who ends up looking foolish”",
           "isRequired": true,
           "choices": [
-            "something very easy to do",
-            "a very poor memory",
-            "an unrealistic fantasy world",
-            "something that especially annoys you"
+            "say less",
+            "it won't wash",
+            "it beats me",
+            "the joke is on you"
           ],
-          "correctAnswer": "an unrealistic fantasy world"
+          "correctAnswer": "the joke is on you"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180813-context",
-          "title": "What does “step on it” mean in this example? “Please step on it, otherwise we're going to miss the plane.”",
+          "name": "ep-190325-meaning",
+          "title": "What does “keep a lid on it” mean?",
           "isRequired": true,
           "choices": [
-            "hard physical effort",
+            "assume something is true or certain",
+            "organise yourself and start behaving more effectively",
+            "keep something secret or under control",
+            "enthusiastic about or supportive of something"
+          ],
+          "correctAnswer": "keep something secret or under control"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190318-meaning",
+          "title": "What does “pull the wool over someone's eyes” mean?",
+          "isRequired": true,
+          "choices": [
+            "deceive someone",
+            "stop talking",
             "hurry up",
-            "basic and ordinary",
-            "nearby or around"
+            "do extremely well"
           ],
-          "correctAnswer": "hurry up"
+          "correctAnswer": "deceive someone"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180305-meaning",
-          "title": "What does “a taste of your own medicine” mean in the episode?",
+          "name": "ep-190311-meaning",
+          "title": "Which expression has this meaning? “accept the bad parts of life along with the good”",
           "isRequired": true,
           "choices": [
-            "the situation is becoming more complicated or intriguing",
-            "a reminder that you only live once",
-            "something with both good and bad parts",
-            "the same unpleasant treatment you have given others"
+            "take the biscuit",
+            "take the rough with the smooth",
+            "take it as a given",
+            "take the plunge"
           ],
-          "correctAnswer": "the same unpleasant treatment you have given others"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-180226-meaning",
-          "title": "Which expression has this meaning? “cheerful and free from worry”",
-          "isRequired": true,
-          "choices": [
-            "left, right, and centre",
-            "give us a bell",
-            "vanish into thin air",
-            "happy-go-lucky"
-          ],
-          "correctAnswer": "happy-go-lucky"
+          "correctAnswer": "take the rough with the smooth"
         }
       ]
     }

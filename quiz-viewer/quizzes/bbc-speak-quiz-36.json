@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 36 (2021)",
-  "description": "Choose one answer per question. Episodes from 2021.",
+  "title": "The English We Speak — Quiz 36 (2024)",
+  "description": "Choose one answer per question. Vocabulary from 2024.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210201-context",
-          "title": "What does “slap-bang” mean in this example? “He scored an amazing goal – the ball went slap-bang into the middle of the net!”",
+          "name": "ep-241223-meaning",
+          "title": "What does “you can't go wrong with” mean?",
           "isRequired": true,
           "choices": [
-            "definitely or very much so",
-            "exactly or directly in a place",
-            "annoyed or bitter, especially after a disappointment",
-            "staying temporarily in other people's homes"
+            "I can't remember it at the moment",
+            "even capable people make mistakes or have bad luck",
+            "I don't believe that explanation",
+            "this is a reliably good choice"
           ],
-          "correctAnswer": "exactly or directly in a place"
+          "correctAnswer": "this is a reliably good choice"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210628-meaning",
-          "title": "What does “yikes!” mean in the episode?",
+          "name": "ep-241216-meaning",
+          "title": "What does “the flip side” mean?",
           "isRequired": true,
           "choices": [
-            "an exclamation of shock or alarm",
-            "an article presented as a list",
-            "the hardest part of a job",
-            "a break from using digital devices"
+            "a break from using digital devices",
+            "the contrasting aspect of a situation",
+            "a badly done piece of work",
+            "an expression introducing a surprising discovery"
           ],
-          "correctAnswer": "an exclamation of shock or alarm"
+          "correctAnswer": "the contrasting aspect of a situation"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210118-context",
-          "title": "What does “Mic drop” mean in this example? “This is undoubtedly the best game ever. Mic drop!”",
+          "name": "ep-241209-meaning",
+          "title": "Which expression has this meaning? “in a phase of life focused on travelling”",
           "isRequired": true,
           "choices": [
-            "a problem in which each solution depends on something the problem prevents",
-            "a chance choice made in the hope that it turns out well",
-            "a gesture or remark that ends a performance or argument decisively",
-            "someone who is often present in a particular place or setting"
+            "cancelled",
+            "in a tizzy",
+            "wrap it up",
+            "in my travel era"
           ],
-          "correctAnswer": "a gesture or remark that ends a performance or argument decisively"
+          "correctAnswer": "in my travel era"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210621-meaning",
-          "title": "Which expression has this meaning? “a reminder that you only live once”",
+          "name": "ep-241202-meaning",
+          "title": "What does “give it some welly!” mean?",
           "isRequired": true,
           "choices": [
-            "beige flag",
-            "hats off",
-            "YOLO",
-            "brain fade"
+            "leave quickly, often because you need to be somewhere else",
+            "accept the bad parts of life along with the good",
+            "put more effort or force into what you are doing",
+            "while something is happening, with little or no advance preparation"
           ],
-          "correctAnswer": "YOLO"
+          "correctAnswer": "put more effort or force into what you are doing"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210614-meaning",
-          "title": "What does “vibe” mean in the episode?",
+          "name": "ep-241125-meaning",
+          "title": "What does “shoehorn something in” mean?",
           "isRequired": true,
           "choices": [
-            "a situation in which climate change requires urgent action",
-            "a remark when an unexpected connection turns up",
-            "an event that makes you realise action is needed",
-            "the feeling or atmosphere of a person or place"
+            "take shortcuts that save effort at the expense of quality",
+            "claim the right to have or do something before anyone else",
+            "force something into a place or situation where it doesn't naturally fit",
+            "try something on a small scale for the first time"
           ],
-          "correctAnswer": "the feeling or atmosphere of a person or place"
+          "correctAnswer": "force something into a place or situation where it doesn't naturally fit"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-211227-context",
-          "title": "Which expression completes this example? “That's an impressive suit - you can ____ when you want to!” Hint — look smart after making an effort with your appearance.",
+          "name": "ep-241118-meaning",
+          "title": "Which expression has this meaning? “while something is happening, with little or no advance preparation”",
           "isRequired": true,
           "choices": [
-            "teething problems",
-            "scrub up well",
-            "not gonna lie",
-            "let the dust settle"
+            "be all downhill",
+            "take something to heart",
+            "on the fly",
+            "on the go"
           ],
-          "correctAnswer": "scrub up well"
+          "correctAnswer": "on the fly"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210607-meaning",
-          "title": "What does “noob” mean in the episode?",
+          "name": "ep-241111-meaning",
+          "title": "What does “that's on you” mean?",
           "isRequired": true,
           "choices": [
-            "something badly arranged or messed up",
-            "something that especially annoys you",
-            "an inexperienced person or beginner",
-            "something trivial or insignificant"
+            "organise yourself and start behaving more effectively",
+            "take all of someone's money or resources",
+            "that is your responsibility or your fault",
+            "different people are entitled to different preferences"
           ],
-          "correctAnswer": "an inexperienced person or beginner"
+          "correctAnswer": "that is your responsibility or your fault"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210531-meaning",
-          "title": "Which expression has this meaning? “doing the everyday tasks and taking the responsibilities of an adult”",
+          "name": "ep-241104-meaning",
+          "title": "What does “warts and all” mean?",
           "isRequired": true,
           "choices": [
-            "adulting",
-            "slow TV",
-            "flexing",
-            "contact tracing"
+            "in an agitated and confused state",
+            "slightly annoyed or offended",
+            "underestimate your own ability or value",
+            "including the faults and imperfections"
           ],
-          "correctAnswer": "adulting"
+          "correctAnswer": "including the faults and imperfections"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211220-context",
-          "title": "What does “you shouldn't have” mean in this example? “You've been so generous with your gift – you shouldn't have.”",
+          "name": "ep-241028-meaning",
+          "title": "Which expression has this meaning? “beyond the usual range or level”",
           "isRequired": true,
           "choices": [
-            "a determined expression that shows you are ready to compete",
-            "a polite response when someone gives you an unexpected gift",
-            "a highly demanding parent who pushes a child to succeed",
-            "the advantages of two different situations at the same time"
+            "off the cuff",
+            "extra",
+            "across",
+            "off the scale"
           ],
-          "correctAnswer": "a polite response when someone gives you an unexpected gift"
+          "correctAnswer": "off the scale"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210524-meaning",
-          "title": "What does “slay” mean in the episode?",
+          "name": "ep-241021-meaning",
+          "title": "What does “throw one's toys out the pram” mean?",
           "isRequired": true,
           "choices": [
-            "leave in a hurry",
-            "do something very badly",
-            "do something exceptionally well",
-            "influence, power or status"
+            "keep reminding someone of an embarrassing or upsetting fact",
+            "react angrily like a child who can't get their way",
+            "appear or become noticeable, usually said of a problem",
+            "that unpleasant outcome should help you learn a lesson"
           ],
-          "correctAnswer": "do something exceptionally well"
+          "correctAnswer": "react angrily like a child who can't get their way"
         }
       ]
     }

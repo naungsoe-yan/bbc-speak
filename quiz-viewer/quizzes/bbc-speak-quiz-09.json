@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 09 (2018)",
-  "description": "Choose one answer per question. Episodes from 2018.",
+  "title": "The English We Speak — Quiz 09 (2018–2019)",
+  "description": "Choose one answer per question. Vocabulary from 2018 and 2019.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-181015-meaning",
-          "title": "What does “waffle on” mean in the episode?",
+          "name": "ep-180212-meaning",
+          "title": "What does “the best of both worlds” mean?",
           "isRequired": true,
           "choices": [
-            "aware of a secret or participating in a plan",
-            "talk for too long without making a clear point",
-            "suggest different ideas and see which ones people accept",
-            "support or imagine two people as a romantic couple"
+            "the amount of greenhouse-gas emissions linked to an activity",
+            "someone who uses discarded goods or food to avoid waste",
+            "a difficult task that requires a lot of effort",
+            "the advantages of two different situations at the same time"
           ],
-          "correctAnswer": "talk for too long without making a clear point"
+          "correctAnswer": "the advantages of two different situations at the same time"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180319-context",
-          "title": "Which expression completes this example? “You're ____ if you think I was the one who said you were leaving. It wasn't me!” Hint — pursuing the wrong explanation or course of action.",
+          "name": "ep-180205-meaning",
+          "title": "Which expression has this meaning? “extremely lazy”",
           "isRequired": true,
           "choices": [
-            "off the top of my head",
-            "mental gymnastics",
-            "barking up the wrong tree",
-            "not a patch on something"
-          ],
-          "correctAnswer": "barking up the wrong tree"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-181008-meaning",
-          "title": "Which expression has this meaning? “crooked or out of alignment”",
-          "isRequired": true,
-          "choices": [
-            "out of the loop",
-            "savage",
+            "as sick as a parrot",
             "miffed",
-            "skew-whiff"
+            "bone idle",
+            "telling porkies"
           ],
-          "correctAnswer": "skew-whiff"
+          "correctAnswer": "bone idle"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181001-meaning",
-          "title": "What does “play a blinder” mean in the episode?",
+          "name": "ep-180129-meaning",
+          "title": "What does “cut a long story short” mean?",
           "isRequired": true,
           "choices": [
-            "hard physical effort",
-            "awkward, unfashionable dance moves",
-            "trick someone playfully",
-            "perform extremely well"
+            "delay or postpone something until a later date",
+            "give only the main points of a story",
+            "guide someone through a process step by step",
+            "have a skill or resource available to use"
           ],
-          "correctAnswer": "perform extremely well"
+          "correctAnswer": "give only the main points of a story"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180312-context",
-          "title": "What does “cloud cuckoo land” mean in this example? “If you think we're going to win this match with only ten players, then you're living in cloud cuckoo land!”",
+          "name": "ep-180122-meaning",
+          "title": "What does “just the ticket” mean?",
           "isRequired": true,
           "choices": [
-            "a very long time",
-            "something easy to do",
-            "the greatest of all time",
-            "an unrealistic fantasy world"
+            "shocked or very surprised",
+            "looking or feeling unwell",
+            "very unlikely to happen",
+            "exactly what is needed"
           ],
-          "correctAnswer": "an unrealistic fantasy world"
+          "correctAnswer": "exactly what is needed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180115-meaning",
+          "title": "Which expression has this meaning? “fear of missing an enjoyable or important experience”",
+          "isRequired": true,
+          "choices": [
+            "make a song and dance about something",
+            "sound out",
+            "hits different",
+            "FOMO"
+          ],
+          "correctAnswer": "FOMO"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180924-meaning",
-          "title": "What does “miffed” mean in the episode?",
+          "name": "ep-180108-meaning",
+          "title": "What does “do a runner” mean?",
           "isRequired": true,
           "choices": [
-            "shocked or very surprised",
-            "disorganised or scattered everywhere",
-            "including the faults and imperfections",
-            "slightly annoyed or offended"
+            "pleasure at not having to take part in something",
+            "leave quickly, often to avoid paying or being caught",
+            "get away from a situation as fast as possible",
+            "take as much advantage of a situation as possible"
           ],
-          "correctAnswer": "slightly annoyed or offended"
+          "correctAnswer": "leave quickly, often to avoid paying or being caught"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180917-meaning",
-          "title": "Which expression has this meaning? “a boast disguised as modesty or a complaint”",
+          "name": "ep-180101-meaning",
+          "title": "What does “a thing” mean?",
           "isRequired": true,
           "choices": [
-            "go-to",
-            "beige flag",
-            "carbon footprint",
-            "humblebrag"
+            "the person or thing you usually rely on",
+            "a positive belief that you can get things done",
+            "a boast disguised as modesty or a complaint",
+            "something that exists or has become a trend"
           ],
-          "correctAnswer": "humblebrag"
+          "correctAnswer": "something that exists or has become a trend"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180226-context",
-          "title": "What does “happy-go-lucky” mean in this example? “My sister is happy-go-lucky: she doesn't worry about a thing, not even exams!”",
+          "name": "ep-191230-meaning",
+          "title": "Which expression has this meaning? “replace old things or habits with new ones”",
           "isRequired": true,
           "choices": [
-            "did something exceptionally well",
-            "disappear suddenly without a trace",
-            "cheerful and free from worry",
-            "without preparation or rehearsal"
+            "think on your feet",
+            "out with the old, in with the new",
+            "fall on stony ground",
+            "laughing all the way to the bank"
           ],
-          "correctAnswer": "cheerful and free from worry"
+          "correctAnswer": "out with the old, in with the new"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180910-meaning",
-          "title": "What does “out of your depth” mean in the episode?",
+          "name": "ep-191223-meaning",
+          "title": "What does “the more the merrier” mean?",
           "isRequired": true,
           "choices": [
-            "continuing with almost no energy or resources left",
-            "in a situation beyond your ability or experience",
-            "suggesting the traits or style associated with something",
-            "having your message read without receiving a reply"
+            "a situation in which climate change requires urgent action",
+            "something that exists or has become a trend",
+            "a trip that combines work and a holiday",
+            "the occasion is more enjoyable when more people join"
           ],
-          "correctAnswer": "in a situation beyond your ability or experience"
+          "correctAnswer": "the occasion is more enjoyable when more people join"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180212-context",
-          "title": "What does “the best of both worlds” mean in this example? “Working part-time means I get the best of both worlds: time with the kids and a steady income.”",
+          "name": "ep-191216-meaning",
+          "title": "What does “take one for the team” mean?",
           "isRequired": true,
           "choices": [
-            "the occasion is more enjoyable when more people join",
-            "a teasing claim that you have done better than someone else",
-            "the advantages of two different situations at the same time",
-            "an event that makes you realise action is needed"
+            "admit that something you said was wrong",
+            "please carry on without worrying about me",
+            "avoid restarting an old argument or problem",
+            "accept a disadvantage to help your group"
           ],
-          "correctAnswer": "the advantages of two different situations at the same time"
+          "correctAnswer": "accept a disadvantage to help your group"
         }
       ]
     }

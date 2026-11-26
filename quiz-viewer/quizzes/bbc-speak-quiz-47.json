@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 47 (2022)",
-  "description": "Choose one answer per question. Episodes from 2022.",
+  "title": "The English We Speak — Quiz 47 (2026)",
+  "description": "Choose one answer per question. Vocabulary from 2026.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220307-meaning",
-          "title": "Which expression has this meaning? “the situation is becoming more complicated or intriguing”",
+          "name": "ep-261005-meaning",
+          "title": "What does “sack something off” mean?",
           "isRequired": true,
           "choices": [
-            "the CEO of",
-            "the plot thickens",
-            "the gift that keeps on giving",
-            "workation"
+            "try to get away with something unreasonable or dishonest",
+            "communicate in a way someone understands or relates to",
+            "decide not to do something, or stop doing it",
+            "more difficult to do than it is to suggest"
           ],
-          "correctAnswer": "the plot thickens"
+          "correctAnswer": "decide not to do something, or stop doing it"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220228-meaning",
-          "title": "What does “all at sea” mean in the episode?",
+          "name": "ep-260928-meaning",
+          "title": "What does “in a tizzy” mean?",
           "isRequired": true,
           "choices": [
-            "in a comfortable or favourable position",
-            "dressing or acting to attract attention",
-            "understand how a situation really works",
-            "confused and unsure what to do"
+            "underestimate your own ability or value",
+            "in an agitated and confused state",
+            "perfectly styled or looking just right",
+            "much less good than something else"
           ],
-          "correctAnswer": "confused and unsure what to do"
+          "correctAnswer": "in an agitated and confused state"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220822-context",
-          "title": "What does “willy-nilly” mean in this example? “In the morning, I just put on any old clothes willy-nilly.”",
+          "name": "ep-260921-meaning",
+          "title": "Which expression has this meaning? “two people with essentially the same traits but different outward styles”",
           "isRequired": true,
           "choices": [
-            "leave in a hurry",
-            "trick someone playfully",
-            "mistaken or inaccurate",
-            "without planning or order"
+            "take the plunge",
+            "same person, different font",
+            "kick the can down the road",
+            "double down"
           ],
-          "correctAnswer": "without planning or order"
+          "correctAnswer": "same person, different font"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220221-meaning",
-          "title": "What does “don't mind me” mean in the episode?",
+          "name": "ep-260914-meaning",
+          "title": "What does “hot take” mean?",
           "isRequired": true,
           "choices": [
-            "content meant to motivate people to exercise",
-            "make something look livelier or more stylish",
-            "reduce the level or intensity of something",
-            "please carry on without worrying about me"
+            "an odd but fairly harmless personal trait",
+            "a strong, often controversial opinion expressed quickly",
+            "the decisive period when action is needed",
+            "a changed situation that has become usual"
           ],
-          "correctAnswer": "please carry on without worrying about me"
+          "correctAnswer": "a strong, often controversial opinion expressed quickly"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220214-meaning",
-          "title": "Which expression has this meaning? “get in the way of the way I like to do things”",
+          "name": "ep-260907-meaning",
+          "title": "What does “try it on” mean?",
           "isRequired": true,
           "choices": [
-            "shoehorn something in",
-            "cramp my style",
-            "on the go",
-            "from pillar to post"
+            "aware of a secret or participating in a plan",
+            "take on a role previously held by someone else",
+            "try to get away with something unreasonable or dishonest",
+            "wait for a disturbance or dispute to calm down"
           ],
-          "correctAnswer": "cramp my style"
+          "correctAnswer": "try to get away with something unreasonable or dishonest"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220815-context",
-          "title": "What does “gnarly” mean in this example? “That coffee I bought tasted really gnarly. I'm going to complain.”",
+          "name": "ep-260831-meaning",
+          "title": "Which expression has this meaning? “an idea or plan that has no chance of working”",
           "isRequired": true,
           "choices": [
-            "very unpleasant or disgusting",
-            "unhappy or discouraged",
-            "working hard on something",
-            "extremely good or impressive"
+            "non-starter",
+            "nothingburger",
+            "carbon footprint",
+            "climate emergency"
           ],
-          "correctAnswer": "very unpleasant or disgusting"
+          "correctAnswer": "non-starter"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220207-meaning",
-          "title": "What does “you couldn't make it up” mean in the episode?",
+          "name": "ep-260824-meaning",
+          "title": "What does “no notes” mean?",
           "isRequired": true,
           "choices": [
-            "a feeling something is true without clear proof",
-            "a reaction to something unbelievably strange that actually happened",
-            "a state of intense, effortless concentration on a task",
-            "a positive belief that you can get things done"
+            "there is a story behind that",
+            "it creates a lingering unpleasant feeling or impression",
+            "I admit you are right about that point",
+            "this was excellent and needs no changes"
           ],
-          "correctAnswer": "a reaction to something unbelievably strange that actually happened"
+          "correctAnswer": "this was excellent and needs no changes"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220808-context",
-          "title": "What does “smash it” mean in this example? “You've trained so hard for the race; you're going to smash it.”",
+          "name": "ep-260817-meaning",
+          "title": "What does “say less” mean?",
           "isRequired": true,
           "choices": [
-            "leave in a hurry",
-            "provoke disagreement or trouble",
-            "influence, power or status",
-            "do extremely well"
+            "it is a normal part of the situation or job",
+            "I understand and need no more explanation, or I'm already interested",
+            "you are the one who ends up looking foolish",
+            "that's typical of what always happens to me"
           ],
-          "correctAnswer": "do extremely well"
+          "correctAnswer": "I understand and need no more explanation, or I'm already interested"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220131-meaning",
-          "title": "What does “cool cat” mean in the episode?",
+          "name": "ep-260810-meaning",
+          "title": "Which expression has this meaning? “tell someone extensive details about your personal history”",
           "isRequired": true,
           "choices": [
-            "everyone is needed to help",
-            "something that especially annoys you",
-            "a badly done piece of work",
-            "someone stylish, confident or admirable"
+            "flatten the curve",
+            "fill your boots",
+            "leave to one's own devices",
+            "share your life story"
           ],
-          "correctAnswer": "someone stylish, confident or admirable"
+          "correctAnswer": "share your life story"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220124-meaning",
-          "title": "Which expression has this meaning? “it is very easy to do”",
+          "name": "ep-260803-meaning",
+          "title": "What does “keep yourself to yourself” mean?",
           "isRequired": true,
           "choices": [
-            "it escapes me",
-            "there's nothing to it",
-            "it beats me",
-            "it's giving"
+            "avoid socialising or sharing much about yourself",
+            "increase the intensity or level of something",
+            "slow or stop an activity or process",
+            "interpersonal abilities such as communication and teamwork"
           ],
-          "correctAnswer": "there's nothing to it"
+          "correctAnswer": "avoid socialising or sharing much about yourself"
         }
       ]
     }

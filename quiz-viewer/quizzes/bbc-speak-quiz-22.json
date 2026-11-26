@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 22 (2019)",
-  "description": "Choose one answer per question. Episodes from 2019.",
+  "title": "The English We Speak — Quiz 22 (2021)",
+  "description": "Choose one answer per question. Vocabulary from 2021.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-190304-meaning",
-          "title": "What does “hard-nosed” mean in the episode?",
+          "name": "ep-210830-meaning",
+          "title": "What does “zhuzh” mean?",
           "isRequired": true,
           "choices": [
-            "tough and practical",
-            "invent or devise a plan",
-            "mistaken or inaccurate",
-            "sulky or bad-tempered"
+            "release information a little at a time",
+            "wander or spend time without much purpose",
+            "parents sharing details about their children online",
+            "make something look livelier or more stylish"
           ],
-          "correctAnswer": "tough and practical"
+          "correctAnswer": "make something look livelier or more stylish"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190225-meaning",
-          "title": "What does “have a soft spot” mean in the episode?",
+          "name": "ep-210823-meaning",
+          "title": "Which expression has this meaning? “an expression introducing a surprising discovery”",
           "isRequired": true,
           "choices": [
-            "feel particular affection for someone or something",
-            "be unsure what to say or do",
-            "that is your responsibility or your fault",
-            "take a casual interest in an activity"
+            "noob",
+            "-ish",
+            "lo and behold",
+            "yikes!"
           ],
-          "correctAnswer": "feel particular affection for someone or something"
+          "correctAnswer": "lo and behold"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190916-context",
-          "title": "Which expression completes this example? “I used the air conditioning non-stop all summer. My ____ must be huge.” Hint — the amount of greenhouse-gas emissions linked to an activity.",
+          "name": "ep-210816-meaning",
+          "title": "What does “bigwig” mean?",
           "isRequired": true,
           "choices": [
-            "carbon footprint",
-            "a bit of a stretch",
-            "climate emergency",
-            "workation"
+            "a powerful or important person",
+            "something very easy to do",
+            "an unrealistic fantasy world",
+            "everyone is needed to help"
           ],
-          "correctAnswer": "carbon footprint"
+          "correctAnswer": "a powerful or important person"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190218-meaning",
-          "title": "Which expression has this meaning? “make more fuss about something than it deserves”",
+          "name": "ep-210809-meaning",
+          "title": "What does “cringe” mean?",
           "isRequired": true,
           "choices": [
-            "talk through your hat",
-            "make a song and dance about something",
-            "make a pig's ear of something",
-            "rub it in"
+            "an unpleasant thing that is nevertheless needed",
+            "a stressful cycle of competition and work",
+            "a reminder that you only live once",
+            "something that makes you feel second-hand embarrassment"
           ],
-          "correctAnswer": "make a song and dance about something"
+          "correctAnswer": "something that makes you feel second-hand embarrassment"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190211-meaning",
-          "title": "What does “giant killer” mean in the episode?",
+          "name": "ep-210802-meaning",
+          "title": "Which expression has this meaning? “a way to single out a particular feature or detail”",
           "isRequired": true,
           "choices": [
-            "the same unpleasant treatment you have given others",
-            "an expression of pleasure when something has gone well",
-            "a remark when an unexpected connection turns up",
-            "a competitor who defeats a much stronger opponent"
+            "the best of both worlds",
+            "it’s the … for me",
+            "freegan",
+            "jack-of-all-trades"
           ],
-          "correctAnswer": "a competitor who defeats a much stronger opponent"
+          "correctAnswer": "it’s the … for me"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-190909-context",
-          "title": "What does “cough up” mean in this example? “My last trip to the library was expensive. I had to cough up for the fines for all the books I returned late. Whoops.”",
+          "name": "ep-210726-meaning",
+          "title": "What does “obvs” mean?",
           "isRequired": true,
           "choices": [
-            "hand over money reluctantly",
-            "be careful to behave politely",
-            "respond sharply to criticism",
-            "room for adjustments or negotiation"
+            "absolutely not",
+            "very thick fog",
+            "very disappointed",
+            "obviously"
           ],
-          "correctAnswer": "hand over money reluctantly"
+          "correctAnswer": "obviously"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190204-meaning",
-          "title": "What does “a shock to the system” mean in the episode?",
+          "name": "ep-210719-meaning",
+          "title": "What does “be down for something / be up for something” mean?",
           "isRequired": true,
           "choices": [
-            "everyone is needed to help",
-            "the contrasting aspect of a situation",
-            "an inexperienced person or beginner",
-            "an unexpectedly upsetting or unsettling experience"
+            "exactly or directly in a place",
+            "annoyed or bitter, especially after a disappointment",
+            "perfectly styled or looking just right",
+            "willing to take part in something"
           ],
-          "correctAnswer": "an unexpectedly upsetting or unsettling experience"
+          "correctAnswer": "willing to take part in something"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190128-meaning",
-          "title": "Which expression has this meaning? “from one place or person to another, often without success”",
+          "name": "ep-210712-meaning",
+          "title": "Which expression has this meaning? “boldly harsh, blunt or cutting”",
           "isRequired": true,
           "choices": [
-            "gatekeep",
-            "blow the cobwebs away",
-            "from pillar to post",
-            "try it on"
+            "on fire",
+            "savage",
+            "warts and all",
+            "slow-walk"
           ],
-          "correctAnswer": "from pillar to post"
+          "correctAnswer": "savage"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190902-context",
-          "title": "What does “brain fade” mean in this example? “I'm sure I did terribly in the exam. I had a major brain fade.”",
+          "name": "ep-210705-meaning",
+          "title": "What does “lit” mean?",
           "isRequired": true,
           "choices": [
-            "a boast disguised as modesty or a complaint",
-            "a stressful cycle of competition and work",
-            "something that makes you feel second-hand embarrassment",
-            "a momentary inability to think or remember"
+            "exciting and excellent",
+            "unacceptable or inappropriate",
+            "unhappy or discouraged",
+            "extremely lazy"
           ],
-          "correctAnswer": "a momentary inability to think or remember"
+          "correctAnswer": "exciting and excellent"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190121-meaning",
-          "title": "What does “small talk” mean in the episode?",
+          "name": "ep-210628-meaning",
+          "title": "What does “yikes!” mean?",
           "isRequired": true,
           "choices": [
-            "persuade someone who is reluctant",
-            "disappear suddenly without a trace",
-            "light conversation about everyday subjects",
-            "do what feels right for you"
+            "an exclamation of shock or alarm",
+            "an article presented as a list",
+            "the hardest part of a job",
+            "a break from using digital devices"
           ],
-          "correctAnswer": "light conversation about everyday subjects"
+          "correctAnswer": "an exclamation of shock or alarm"
         }
       ]
     }

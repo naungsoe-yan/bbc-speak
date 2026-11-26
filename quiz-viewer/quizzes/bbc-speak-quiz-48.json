@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 48 (2022–2023)",
-  "description": "Choose one answer per question. Episodes from 2022 and 2023.",
+  "title": "The English We Speak — Quiz 48 (2026)",
+  "description": "Choose one answer per question. Vocabulary from 2026.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220801-context",
-          "title": "Which expression completes this example? “The test was ____, and I got full marks.” Hint — something very easy to do.",
+          "name": "ep-260727-meaning",
+          "title": "What does “one size fits all” mean?",
           "isRequired": true,
           "choices": [
-            "a legend in one's lifetime",
-            "a big ask",
-            "a sting in the tail",
-            "a doddle"
+            "an environment where people hear only views like their own",
+            "someone who uses discarded goods or food to avoid waste",
+            "the same solution or approach is intended to suit everyone",
+            "someone who stands out for a particular trait or skill"
           ],
-          "correctAnswer": "a doddle"
+          "correctAnswer": "the same solution or approach is intended to suit everyone"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220117-meaning",
-          "title": "What does “as sick as a parrot” mean in the episode?",
+          "name": "ep-260720-meaning",
+          "title": "Which expression has this meaning? “a small secondary activity that takes you away from your main task”",
           "isRequired": true,
           "choices": [
-            "very disappointed",
-            "extremely lazy",
-            "extremely unlikely",
-            "lacking original ideas"
+            "clever clogs",
+            "it's the thought that counts",
+            "the gift that keeps on giving",
+            "side quest"
           ],
-          "correctAnswer": "very disappointed"
+          "correctAnswer": "side quest"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220110-meaning",
-          "title": "What does “eke out” mean in the episode?",
+          "name": "ep-260713-meaning",
+          "title": "What does “passing ships” mean?",
           "isRequired": true,
           "choices": [
-            "stretch a limited supply so that it lasts",
-            "make more fuss about something than it deserves",
-            "ask questions to find out what someone thinks",
-            "be ignored or fail to get a response"
+            "a state of intense, effortless concentration on a task",
+            "people whose paths briefly cross without much opportunity to connect",
+            "the same solution or approach is intended to suit everyone",
+            "a phrase that can express annoyance when said sarcastically"
           ],
-          "correctAnswer": "stretch a limited supply so that it lasts"
+          "correctAnswer": "people whose paths briefly cross without much opportunity to connect"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220711-context",
-          "title": "Which expression completes this example? “I need to ____ on my revision – I've got an exam tomorrow.” Hint — increase your commitment to a position or course of action.",
+          "name": "ep-260706-meaning",
+          "title": "What does “understood the assignment” mean?",
           "isRequired": true,
           "choices": [
-            "shoot off",
-            "try it on",
-            "give it some welly!",
-            "double down"
+            "did exactly what the situation called for, often impressively",
+            "try to win someone's approval for your own benefit",
+            "pleasure at not having to take part in something",
+            "appear or become noticeable, usually said of a problem"
           ],
-          "correctAnswer": "double down"
+          "correctAnswer": "did exactly what the situation called for, often impressively"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220103-meaning",
-          "title": "Which expression has this meaning? “I understand and you don't need to explain further”",
+          "name": "ep-260629-meaning",
+          "title": "Which expression has this meaning? “close to discovering a useful idea or explanation”",
           "isRequired": true,
           "choices": [
-            "it's the story of my life",
-            "it leaves a bad taste in your mouth",
-            "say no more",
-            "it happens to the best of us"
+            "zhuzh",
+            "onto something",
+            "FOMO",
+            "curry favour"
           ],
-          "correctAnswer": "say no more"
+          "correctAnswer": "onto something"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220704-context",
-          "title": "What does “game face” mean in this example? “You could tell by his game face that he was going to win!”",
+          "name": "ep-260622-meaning",
+          "title": "What does “sell yourself short” mean?",
           "isRequired": true,
           "choices": [
-            "an environment where people hear only views like their own",
-            "a teasing claim that you have done better than someone else",
-            "a determined expression that shows you are ready to compete",
-            "a person who can do many different kinds of work"
+            "suddenly start talking angrily or at length",
+            "annoyed or bitter, especially after a disappointment",
+            "underestimate your own ability or value",
+            "in a comfortable or favourable position"
           ],
-          "correctAnswer": "a determined expression that shows you are ready to compete"
+          "correctAnswer": "underestimate your own ability or value"
         },
         {
           "type": "radiogroup",
-          "name": "ep-231226-meaning",
-          "title": "Which expression has this meaning? “shine brightly or suddenly look very happy”",
+          "name": "ep-260615-meaning",
+          "title": "What does “wrap it up” mean?",
           "isRequired": true,
           "choices": [
-            "let sleeping dogs lie",
-            "be at a loss",
-            "have a good nose for something",
-            "light up like a Christmas tree"
+            "discovered in the act of doing something wrong",
+            "in a phase of life focused on travelling",
+            "bring an activity or discussion to an end",
+            "being cut off from other experiences or opinions"
           ],
-          "correctAnswer": "light up like a Christmas tree"
+          "correctAnswer": "bring an activity or discussion to an end"
         },
         {
           "type": "radiogroup",
-          "name": "ep-231219-meaning",
-          "title": "What does “I don't buy it” mean in the episode?",
+          "name": "ep-260608-meaning",
+          "title": "Which expression has this meaning? “suggest different ideas and see which ones people accept”",
           "isRequired": true,
           "choices": [
-            "I don't believe that explanation",
-            "there is no doubt or alternative interpretation",
-            "that's typical of what always happens to me",
-            "I will help or support you"
+            "have a lot of plates spinning",
+            "throw ideas at the wall",
+            "understood the assignment",
+            "blow the cobwebs away"
           ],
-          "correctAnswer": "I don't believe that explanation"
+          "correctAnswer": "throw ideas at the wall"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230529-context",
-          "title": "What does “level up” mean in this example? “Our team needs to level up if we stand any chance of beating our opponents at the weekend.”",
+          "name": "ep-260601-meaning",
+          "title": "What does “like a moth to a flame” mean?",
           "isRequired": true,
           "choices": [
-            "have a real possibility of succeeding",
-            "influential people who can help you",
-            "improve or reach a higher standard",
-            "make a subtle or indirect criticism"
+            "high and low points",
+            "achieve the needed result",
+            "strongly attracted to something that could be harmful",
+            "excellent or exciting"
           ],
-          "correctAnswer": "improve or reach a higher standard"
+          "correctAnswer": "strongly attracted to something that could be harmful"
         },
         {
           "type": "radiogroup",
-          "name": "ep-231211-meaning",
-          "title": "What does “touch grass” mean in the episode?",
+          "name": "ep-260525-meaning",
+          "title": "What does “gatekeep” mean?",
           "isRequired": true,
           "choices": [
-            "notice how people feel and adapt your behaviour to the situation",
-            "perform above the level expected for your size or status",
-            "take a break from the internet and spend time in the real world",
-            "force something into a place or situation where it doesn't naturally fit"
+            "control who gets access to information, resources or a group",
+            "while something is happening, with little or no advance preparation",
+            "time off spent doing something similar to your usual work",
+            "busy and moving from one activity or place to another"
           ],
-          "correctAnswer": "take a break from the internet and spend time in the real world"
+          "correctAnswer": "control who gets access to information, resources or a group"
         }
       ]
     }

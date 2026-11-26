@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 31 (2020)",
-  "description": "Choose one answer per question. Episodes from 2020.",
+  "title": "The English We Speak — Quiz 31 (2023)",
+  "description": "Choose one answer per question. Vocabulary from 2023.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-200210-meaning",
-          "title": "What does “peacocking” mean in the episode?",
+          "name": "ep-231204-meaning",
+          "title": "Which expression has this meaning? “I won't participate”",
           "isRequired": true,
           "choices": [
-            "dressing or acting to attract attention",
-            "exactly or directly in a place",
-            "confused and unsure what to do",
-            "lying unused for a long time"
+            "thereby hangs a tale",
+            "I'm out",
+            "there's nothing to it",
+            "you can't go wrong with"
           ],
-          "correctAnswer": "dressing or acting to attract attention"
+          "correctAnswer": "I'm out"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200907-context",
-          "title": "What does “vanilla” mean in this example? “I thought his performance in the movie was very vanilla – he's normally amazing.”",
+          "name": "ep-231127-meaning",
+          "title": "What does “plan B” mean?",
           "isRequired": true,
           "choices": [
-            "take control of a situation",
-            "ordinary and lacking excitement",
-            "fight with every effort available",
-            "without planning or order"
+            "a sceptical reaction to assurances someone may not keep",
+            "a boast disguised as modesty or a complaint",
+            "an alternative to use if the original plan fails",
+            "a trip that combines work and a holiday"
           ],
-          "correctAnswer": "ordinary and lacking excitement"
+          "correctAnswer": "an alternative to use if the original plan fails"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200203-meaning",
-          "title": "What does “kick something into the long grass” mean in the episode?",
+          "name": "ep-231120-meaning",
+          "title": "What does “sound out” mean?",
           "isRequired": true,
           "choices": [
-            "assume something is true or certain",
-            "become very enthusiastic about an activity",
-            "keep something secret or under control",
-            "postpone dealing with a difficult matter"
+            "ask questions to find out what someone thinks",
+            "mock someone sharply, often in a humorous way",
+            "try to get away with something unreasonable or dishonest",
+            "have no evidence or justification for your position"
           ],
-          "correctAnswer": "postpone dealing with a difficult matter"
+          "correctAnswer": "ask questions to find out what someone thinks"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200127-meaning",
-          "title": "Which expression has this meaning? “a stressful cycle of competition and work”",
+          "name": "ep-231114-meaning",
+          "title": "Which expression has this meaning? “unreliable and likely to disappear quickly”",
           "isRequired": true,
           "choices": [
-            "-core",
-            "hot take",
-            "rat race",
-            "cringe"
+            "fly-by-night",
+            "ghosting",
+            "gathering dust",
+            "couch surfing"
           ],
-          "correctAnswer": "rat race"
+          "correctAnswer": "fly-by-night"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200824-context",
-          "title": "Which expression completes this example? “Trade tariffs were a ____ in the negotiations.” Hint — an issue that prevents agreement.",
+          "name": "ep-231107-meaning",
+          "title": "What does “one-up” mean?",
           "isRequired": true,
           "choices": [
-            "serial returner",
-            "GOAT",
-            "pet hate",
-            "sticking point"
+            "give away reusable things for free",
+            "discuss work in a social setting",
+            "do what feels right for you",
+            "do something to outdo another person"
           ],
-          "correctAnswer": "sticking point"
+          "correctAnswer": "do something to outdo another person"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-200120-meaning",
-          "title": "What does “microworker” mean in the episode?",
+          "name": "ep-231031-meaning",
+          "title": "What does “tread on someone's toes” mean?",
           "isRequired": true,
           "choices": [
-            "a problem that is yours to deal with",
-            "a trip that combines work and a holiday",
-            "a person paid for doing very small tasks",
-            "an expression of pleasure when something has gone well"
+            "avoid restarting an old argument or problem",
+            "keep someone alert and ready to respond",
+            "interfere with someone's responsibilities or offend them",
+            "make someone feel strong sympathy or affection"
           ],
-          "correctAnswer": "a person paid for doing very small tasks"
+          "correctAnswer": "interfere with someone's responsibilities or offend them"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200113-meaning",
-          "title": "What does “serial returner” mean in the episode?",
+          "name": "ep-231024-meaning",
+          "title": "Which expression has this meaning? “complicated reasoning used to justify or explain something”",
           "isRequired": true,
           "choices": [
-            "a demanding or difficult request",
-            "someone who repeatedly returns purchases",
-            "nothing especially good or impressive",
-            "a chance to begin again"
+            "living in a bubble",
+            "mental gymnastics",
+            "up to my eyes in",
+            "brick by brick"
           ],
-          "correctAnswer": "someone who repeatedly returns purchases"
+          "correctAnswer": "mental gymnastics"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200817-context",
-          "title": "What does “flatten the curve” mean in this example? “We need to flatten the curve to prevent too many admissions into hospital.”",
+          "name": "ep-231017-meaning",
+          "title": "What does “call dibs” mean?",
           "isRequired": true,
           "choices": [
-            "irritation or restlessness caused by being stuck indoors",
-            "share news so that everyone hears it",
-            "slow the rate at which a disease spreads",
-            "delay or postpone something until a later date"
+            "take a comment very seriously or be deeply affected by it",
+            "claim the right to have or do something before anyone else",
+            "almost at the same time, often when making a contradictory statement",
+            "put more effort or force into what you are doing"
           ],
-          "correctAnswer": "slow the rate at which a disease spreads"
+          "correctAnswer": "claim the right to have or do something before anyone else"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200106-meaning",
-          "title": "Which expression has this meaning? “speak confidently as if you know how to do something”",
+          "name": "ep-231010-meaning",
+          "title": "What does “run for the hills” mean?",
           "isRequired": true,
           "choices": [
-            "talk the talk",
-            "quiet quitting",
-            "from pillar to post",
-            "bite the bullet"
+            "that unpleasant outcome should help you learn a lesson",
+            "aware of a secret or participating in a plan",
+            "get away from a situation as fast as possible",
+            "to be honest about what I'm about to say"
           ],
-          "correctAnswer": "talk the talk"
+          "correctAnswer": "get away from a situation as fast as possible"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200727-context",
-          "title": "What does “new normal” mean in this example? “The new normal means working from home more and not going into the office.”",
+          "name": "ep-231003-meaning",
+          "title": "Which expression has this meaning? “working hard on something”",
           "isRequired": true,
           "choices": [
-            "a changed situation that has become usual",
-            "someone celebrated for their achievements while still alive",
-            "a basic mobile phone with few features",
-            "the hardest part of a job"
+            "lit",
+            "out of order",
+            "no cap",
+            "hard at it"
           ],
-          "correctAnswer": "a changed situation that has become usual"
+          "correctAnswer": "hard at it"
         }
       ]
     }

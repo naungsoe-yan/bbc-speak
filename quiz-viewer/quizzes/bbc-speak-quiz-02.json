@@ -1,6 +1,6 @@
 {
   "title": "The English We Speak — Quiz 02 (2017)",
-  "description": "Choose one answer per question. Episodes from 2017.",
+  "description": "Choose one answer per question. Vocabulary from 2017.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,117 +8,8 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-171120-meaning",
-          "title": "Which expression has this meaning? “a lively party”",
-          "isRequired": true,
-          "choices": [
-            "a fresh start",
-            "a knees-up",
-            "a walk in the park",
-            "a flying start"
-          ],
-          "correctAnswer": "a knees-up"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-171113-meaning",
-          "title": "What does “put someone on the map” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "avoid socialising or sharing much about yourself",
-            "make someone or a place well known",
-            "release information a little at a time",
-            "decide to stop an activity for now"
-          ],
-          "correctAnswer": "make someone or a place well known"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-170808-context",
-          "title": "Which expression completes this example? “Just ____ and I'll tell you how to get here.” Hint — call me on the phone.",
-          "isRequired": true,
-          "choices": [
-            "give us a bell",
-            "no ifs or buts",
-            "mind your Ps and Qs",
-            "happy-go-lucky"
-          ],
-          "correctAnswer": "give us a bell"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-171106-meaning",
-          "title": "What does “down in the dumps” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "exciting and excellent",
-            "very thick fog",
-            "unhappy or discouraged",
-            "very unpleasant or disgusting"
-          ],
-          "correctAnswer": "unhappy or discouraged"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-170801-context",
-          "title": "What does “echo chamber” mean in this example? “Yeah well you should try moving away from your echo chamber and listening to people who don't agree with you!”",
-          "isRequired": true,
-          "choices": [
-            "the essential aim or most important thing in a situation",
-            "a humorous way to refer to laughter or amusement online",
-            "the same solution or approach is intended to suit everyone",
-            "an environment where people hear only views like their own"
-          ],
-          "correctAnswer": "an environment where people hear only views like their own"
-        }
-      ]
-    },
-    {
-      "name": "questions-6-to-10",
-      "elements": [
-        {
-          "type": "radiogroup",
-          "name": "ep-171030-meaning",
-          "title": "Which expression has this meaning? “a polite interruption or a reaction to something surprising or rude”",
-          "isRequired": true,
-          "choices": [
-            "a bright spark",
-            "freegan",
-            "an uphill task",
-            "excuse me!"
-          ],
-          "correctAnswer": "excuse me!"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-171023-meaning",
-          "title": "What does “a sting in the tail” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "an exclamation of shock or alarm",
-            "a competitor who defeats a much stronger opponent",
-            "an unpleasant surprise at the end",
-            "a feeling something is true without clear proof"
-          ],
-          "correctAnswer": "an unpleasant surprise at the end"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-170725-context",
-          "title": "What does “snowflake” mean in this example? “A so-called friend of mine deleted a comment I made on his social media page just because I didn't agree with him. What a snowflake.”",
-          "isRequired": true,
-          "choices": [
-            "an unrealistic fantasy world",
-            "a fussy or old-fashioned person",
-            "an additional skill or ability",
-            "someone regarded as overly sensitive"
-          ],
-          "correctAnswer": "someone regarded as overly sensitive"
-        },
-        {
-          "type": "radiogroup",
           "name": "ep-171016-meaning",
-          "title": "What does “so done with” mean in the episode?",
+          "title": "What does “so done with” mean?",
           "isRequired": true,
           "choices": [
             "has an unusually strong or distinctive emotional effect",
@@ -130,16 +21,125 @@
         },
         {
           "type": "radiogroup",
-          "name": "ep-170711-context",
-          "title": "What does “wet weekend” mean in this example? “My cousin's a bit of a wet weekend, he's got no personality and nothing to say.”",
+          "name": "ep-171009-meaning",
+          "title": "Which expression has this meaning? “a humorous way to refer to laughter or amusement online”",
           "isRequired": true,
           "choices": [
-            "someone stylish, confident or admirable",
-            "a very talented young person",
-            "everyone is needed to help",
-            "a dull or disappointing time"
+            "wet weekend",
+            "lolz",
+            "plan B",
+            "bad hair day"
           ],
-          "correctAnswer": "a dull or disappointing time"
+          "correctAnswer": "lolz"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171002-meaning",
+          "title": "What does “have a go” mean?",
+          "isRequired": true,
+          "choices": [
+            "criticise someone, or try doing something",
+            "improve or reach a higher standard",
+            "deal with things gradually in manageable stages",
+            "protect, support or mentor someone less experienced"
+          ],
+          "correctAnswer": "criticise someone, or try doing something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170925-meaning",
+          "title": "What does “about” mean?",
+          "isRequired": true,
+          "choices": [
+            "perform extremely well",
+            "trick someone playfully",
+            "without planning or order",
+            "nearby or around"
+          ],
+          "correctAnswer": "nearby or around"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170918-meaning",
+          "title": "Which expression has this meaning? “improvise without preparing”",
+          "isRequired": true,
+          "choices": [
+            "top-notch",
+            "hot under the collar",
+            "spill the tea",
+            "wing it"
+          ],
+          "correctAnswer": "wing it"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-170911-meaning",
+          "title": "What does “pot luck” mean?",
+          "isRequired": true,
+          "choices": [
+            "a person who annoys others by showing off how clever they are",
+            "a chance choice made in the hope that it turns out well",
+            "a sarcastic way to say you are unimpressed, or a matter of importance",
+            "the amount of plastic an individual or activity uses or discards"
+          ],
+          "correctAnswer": "a chance choice made in the hope that it turns out well"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170904-meaning",
+          "title": "What does “it beats me” mean?",
+          "isRequired": true,
+          "choices": [
+            "that's typical of what always happens to me",
+            "I don't know or understand the answer",
+            "it's excellent, particularly when said about music",
+            "this is a reliably good choice"
+          ],
+          "correctAnswer": "I don't know or understand the answer"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170829-meaning",
+          "title": "Which expression has this meaning? “dishonest tricks or suspicious behaviour”",
+          "isRequired": true,
+          "choices": [
+            "bide your time",
+            "jiggery-pokery",
+            "take the wheel",
+            "oomph"
+          ],
+          "correctAnswer": "jiggery-pokery"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170822-meaning",
+          "title": "What does “left, right, and centre” mean?",
+          "isRequired": true,
+          "choices": [
+            "everywhere or in large numbers",
+            "give up and admit defeat",
+            "your best level of performance",
+            "take control of a situation"
+          ],
+          "correctAnswer": "everywhere or in large numbers"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170815-meaning",
+          "title": "What does “donkey's years” mean?",
+          "isRequired": true,
+          "choices": [
+            "the pressure is on",
+            "a fussy or old-fashioned person",
+            "something worth thinking about",
+            "a very long time"
+          ],
+          "correctAnswer": "a very long time"
         }
       ]
     }

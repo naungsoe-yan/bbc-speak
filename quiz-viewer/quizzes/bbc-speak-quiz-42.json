@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 42 (2022)",
-  "description": "Choose one answer per question. Episodes from 2022.",
+  "title": "The English We Speak — Quiz 42 (2025)",
+  "description": "Choose one answer per question. Vocabulary from 2025.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-221010-meaning",
-          "title": "What does “feast your eyes” mean in the episode?",
+          "name": "ep-251103-meaning",
+          "title": "What does “-coded” mean?",
           "isRequired": true,
           "choices": [
-            "your best level of performance",
-            "look at something especially pleasing",
-            "regret after making a purchase",
-            "everywhere or in large numbers"
+            "publicly mention someone to praise or thank them",
+            "extremely busy with or deeply involved in something",
+            "being cut off from other experiences or opinions",
+            "suggesting the traits or style associated with something"
           ],
-          "correctAnswer": "look at something especially pleasing"
+          "correctAnswer": "suggesting the traits or style associated with something"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220328-context",
-          "title": "Which expression completes this example? “He said he was finally going to apologise! ____!” Hint — a doubtful response meaning that something is unlikely to happen.",
+          "name": "ep-251027-meaning",
+          "title": "Which expression has this meaning? “do something very badly”",
           "isRequired": true,
           "choices": [
-            "That'll be the day",
-            "echo chamber",
-            "frontliner",
-            "climate emergency"
+            "skedaddle",
+            "make a pig's ear of something",
+            "feel seen",
+            "off the cuff"
           ],
-          "correctAnswer": "That'll be the day"
+          "correctAnswer": "make a pig's ear of something"
         },
         {
           "type": "radiogroup",
-          "name": "ep-2201003-meaning",
-          "title": "Which expression has this meaning? “slow or stop an activity or process”",
+          "name": "ep-251020-meaning",
+          "title": "What does “-core” mean?",
           "isRequired": true,
           "choices": [
-            "bang on about something",
-            "crank up",
-            "put the brakes on",
-            "put someone on the map"
+            "a suffix naming a style or aesthetic",
+            "something with both good and bad parts",
+            "a temporary leave of absence from work",
+            "a small gift or token of appreciation"
           ],
-          "correctAnswer": "put the brakes on"
+          "correctAnswer": "a suffix naming a style or aesthetic"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220926-meaning",
-          "title": "What does “second-guess” mean in the episode?",
+          "name": "ep-251013-meaning",
+          "title": "What does “cook” mean?",
           "isRequired": true,
           "choices": [
-            "accept the bad parts of life along with the good",
-            "get in the way of the way I like to do things",
-            "two people with essentially the same traits but different outward styles",
-            "doubt a decision or try to anticipate what someone will do"
+            "perform well or be allowed to continue confidently with an idea",
+            "become easy from this point onward, or get steadily worse",
+            "face a difficult or unpleasant task you have been avoiding",
+            "take the credit or attention someone else was about to receive"
           ],
-          "correctAnswer": "doubt a decision or try to anticipate what someone will do"
+          "correctAnswer": "perform well or be allowed to continue confidently with an idea"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220321-context",
-          "title": "What does “gathering dust” mean in this example? “You can have my old pictures. They're just gathering dust.”",
+          "name": "ep-251006-meaning",
+          "title": "Which expression has this meaning? “a particular neighbourhood or part of the country”",
           "isRequired": true,
           "choices": [
-            "unreliable and likely to disappear quickly",
-            "lying unused for a long time",
-            "in an agitated and confused state",
-            "perfectly styled or looking just right"
+            "a legend in one's lifetime",
+            "a hunch",
+            "a necessary evil",
+            "neck of the woods"
           ],
-          "correctAnswer": "lying unused for a long time"
+          "correctAnswer": "neck of the woods"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220919-meaning",
-          "title": "What does “ins and outs” mean in the episode?",
+          "name": "ep-250929-meaning",
+          "title": "What does “teething problems” mean?",
           "isRequired": true,
           "choices": [
-            "content meant to motivate people to exercise",
-            "protect, support or mentor someone less experienced",
-            "be good at detecting or finding something",
-            "all the details of how something works"
+            "manage many activities or responsibilities at the same time",
+            "if the description applies to you, accept it",
+            "try to get away with something unreasonable or dishonest",
+            "minor difficulties at the beginning of a new project"
           ],
-          "correctAnswer": "all the details of how something works"
+          "correctAnswer": "minor difficulties at the beginning of a new project"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220912-meaning",
-          "title": "Which expression has this meaning? “partly yes and partly no”",
+          "name": "ep-250922-meaning",
+          "title": "What does “no leg to stand on” mean?",
           "isRequired": true,
           "choices": [
-            "not half",
-            "skew-whiff",
-            "no cap",
-            "yes and no"
+            "be ignored or fail to get a response",
+            "adapt to what happens instead of resisting it",
+            "so enjoyable to eat that you want more",
+            "have no evidence or justification for your position"
           ],
-          "correctAnswer": "yes and no"
+          "correctAnswer": "have no evidence or justification for your position"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220314-context",
-          "title": "What does “easier said than done” mean in this example? “I'm trying to lose weight but it's easier said than done.”",
+          "name": "ep-250915-meaning",
+          "title": "Which expression shows that you like and agree with what someone has just suggested?",
           "isRequired": true,
           "choices": [
-            "talk for too long without making a clear point",
-            "take as much advantage of a situation as possible",
-            "anxiety about being without access to a mobile phone",
-            "more difficult to do than it is to suggest"
+            "have a lot of plates spinning",
+            "speak someone's language",
+            "that'll teach you!",
+            "in on it"
           ],
-          "correctAnswer": "more difficult to do than it is to suggest"
+          "correctAnswer": "speak someone's language"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220905-meaning",
-          "title": "What does “eat your words” mean in the episode?",
+          "name": "ep-250908-meaning",
+          "title": "What does “ate” mean?",
           "isRequired": true,
           "choices": [
-            "persuade someone to help or join in",
-            "talk at length about something, often boringly",
-            "avoid socialising or sharing much about yourself",
-            "admit that something you said was wrong"
+            "did something exceptionally well",
+            "do something very badly",
+            "from the very beginning",
+            "achieve the needed result"
           ],
-          "correctAnswer": "admit that something you said was wrong"
+          "correctAnswer": "did something exceptionally well"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220307-context",
-          "title": "Which expression completes this example? “The woman I saw him with at the theatre wasn't his wife – ____!” Hint — the situation is becoming more complicated or intriguing.",
+          "name": "ep-250901-meaning",
+          "title": "What does “muddle along” mean?",
           "isRequired": true,
           "choices": [
-            "the best of both worlds",
-            "the heat is on",
-            "the plot thickens",
-            "humblebrag"
+            "try to win someone's approval for your own benefit",
+            "keep sending someone elsewhere instead of resolving their issue",
+            "manage many activities or responsibilities at the same time",
+            "get by without a clear plan or much progress"
           ],
-          "correctAnswer": "the plot thickens"
+          "correctAnswer": "get by without a clear plan or much progress"
         }
       ]
     }

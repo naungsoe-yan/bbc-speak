@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 32 (2021)",
-  "description": "Choose one answer per question. Episodes from 2021.",
+  "title": "The English We Speak — Quiz 32 (2023)",
+  "description": "Choose one answer per question. Vocabulary from 2023.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-211227-meaning",
-          "title": "Which expression has this meaning? “look smart after making an effort with your appearance”",
+          "name": "ep-230926-meaning",
+          "title": "What does “each to their own” mean?",
           "isRequired": true,
           "choices": [
-            "scrub up well",
-            "muddle along",
-            "throw ideas at the wall",
-            "run for the hills"
+            "different people are entitled to different preferences",
+            "make something look livelier or more stylish",
+            "deal with things gradually in manageable stages",
+            "share news so that everyone hears it"
           ],
-          "correctAnswer": "scrub up well"
+          "correctAnswer": "different people are entitled to different preferences"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211220-meaning",
-          "title": "What does “you shouldn't have” mean in the episode?",
+          "name": "ep-230919-meaning",
+          "title": "What does “fill your boots” mean?",
           "isRequired": true,
           "choices": [
-            "the amount of plastic an individual or activity uses or discards",
-            "a polite response when someone gives you an unexpected gift",
-            "an environment where people hear only views like their own",
-            "the essential aim or most important thing in a situation"
+            "slow the rate at which a disease spreads",
+            "tedious or more trouble than it is worth",
+            "take or enjoy as much as you want",
+            "if the description applies to you, accept it"
           ],
-          "correctAnswer": "a polite response when someone gives you an unexpected gift"
+          "correctAnswer": "take or enjoy as much as you want"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210705-context",
-          "title": "What does “lit” mean in this example? “John's new car is lit! It's so amazing!”",
+          "name": "ep-230912-meaning",
+          "title": "Which expression has this meaning? “I am in the same situation as you”",
           "isRequired": true,
           "choices": [
-            "absolutely not",
-            "exciting and excellent",
-            "exactly what is needed",
-            "very unlikely to happen"
+            "the joke is on you",
+            "now you're talking",
+            "join the club",
+            "I'll give you that"
           ],
-          "correctAnswer": "exciting and excellent"
+          "correctAnswer": "join the club"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211213-meaning",
-          "title": "What does “not looking too clever” mean in the episode?",
+          "name": "ep-230905-meaning",
+          "title": "What does “go with the flow” mean?",
           "isRequired": true,
           "choices": [
-            "deliberately delay progress on something",
-            "slightly annoyed or offended",
-            "exactly or directly in a place",
-            "looking or feeling unwell"
+            "adapt to what happens instead of resisting it",
+            "allow someone to do things independently without supervision",
+            "talk for too long without making a clear point",
+            "causes an intense feeling of fear or excitement"
           ],
-          "correctAnswer": "looking or feeling unwell"
+          "correctAnswer": "adapt to what happens instead of resisting it"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211206-meaning",
-          "title": "Which expression has this meaning? “be concerned by what you have heard”",
+          "name": "ep-230828-meaning",
+          "title": "What does “cakeism” mean?",
           "isRequired": true,
           "choices": [
-            "not like the sound of something",
-            "not see hide nor hair",
-            "try one's patience",
-            "take one for the team"
+            "wanting two advantages that cannot both be had",
+            "publicly mention someone to praise or thank them",
+            "in a situation beyond your ability or experience",
+            "discovered in the act of doing something wrong"
           ],
-          "correctAnswer": "not like the sound of something"
+          "correctAnswer": "wanting two advantages that cannot both be had"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210628-context",
-          "title": "What does “Yikes” mean in this example? “I've got a football match tomorrow, and I haven't done any training. Yikes!”",
+          "name": "ep-230821-meaning",
+          "title": "Which expression has this meaning? “release information a little at a time”",
           "isRequired": true,
           "choices": [
-            "something that makes you feel second-hand embarrassment",
-            "an exclamation of shock or alarm",
-            "an expression of admiration or congratulations",
-            "the contrasting aspect of a situation"
+            "drip feed",
+            "dabble in",
+            "soft skills",
+            "put someone on the map"
           ],
-          "correctAnswer": "an exclamation of shock or alarm"
+          "correctAnswer": "drip feed"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211129-meaning",
-          "title": "What does “I'll give you that” mean in the episode?",
+          "name": "ep-230814-meaning",
+          "title": "What does “scatterbrain” mean?",
           "isRequired": true,
           "choices": [
-            "it won't be believed or accepted",
-            "there is a story behind that",
-            "I admit you are right about that point",
-            "that's a much better idea or suggestion"
+            "a basic mobile phone with few features",
+            "an odd but fairly harmless personal trait",
+            "a person who is forgetful or disorganised",
+            "someone who walks distracted by a smartphone"
           ],
-          "correctAnswer": "I admit you are right about that point"
+          "correctAnswer": "a person who is forgetful or disorganised"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211122-meaning",
-          "title": "What does “another string to your bow” mean in the episode?",
+          "name": "ep-230807-meaning",
+          "title": "What does “be in with a shout” mean?",
           "isRequired": true,
           "choices": [
-            "everyone is needed to help",
-            "an additional skill or ability",
-            "something very easy to do",
-            "a chance to begin again"
+            "have a real possibility of succeeding",
+            "do what feels right for you",
+            "wander or spend time without much purpose",
+            "aware of and informed about something"
           ],
-          "correctAnswer": "an additional skill or ability"
+          "correctAnswer": "have a real possibility of succeeding"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210621-context",
-          "title": "What does “YOLO” mean in this example? “I decided to buy that new car! I know it's expensive, but YOLO!”",
+          "name": "ep-230731-meaning",
+          "title": "Which expression has this meaning? “exactly right for the situation”",
           "isRequired": true,
           "choices": [
-            "a momentary inability to think or remember",
-            "something with both good and bad parts",
-            "a strong, often controversial opinion expressed quickly",
-            "a reminder that you only live once"
+            "warts and all",
+            "skew-whiff",
+            "on point",
+            "on fire"
           ],
-          "correctAnswer": "a reminder that you only live once"
+          "correctAnswer": "on point"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211115-meaning",
-          "title": "Which expression has this meaning? “respond sharply to criticism”",
+          "name": "ep-230724-meaning",
+          "title": "What does “kiss something goodbye” mean?",
           "isRequired": true,
           "choices": [
-            "make a pig's ear of something",
-            "clap back",
-            "jog your memory",
-            "peaks and troughs"
+            "try something on a small scale for the first time",
+            "accept that you will lose something or cannot have it",
+            "while something is happening, with little or no advance preparation",
+            "become easy from this point onward, or get steadily worse"
           ],
-          "correctAnswer": "clap back"
+          "correctAnswer": "accept that you will lose something or cannot have it"
         }
       ]
     }

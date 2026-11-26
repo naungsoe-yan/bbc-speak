@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 19 (2019)",
-  "description": "Choose one answer per question. Episodes from 2019.",
+  "title": "The English We Speak — Quiz 19 (2020)",
+  "description": "Choose one answer per question. Vocabulary from 2020.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-190715-meaning",
-          "title": "Which expression has this meaning? “select only the most favourable or useful items”",
+          "name": "ep-200330-meaning",
+          "title": "Which expression has this meaning? “having your message read without receiving a reply”",
           "isRequired": true,
           "choices": [
-            "no leg to stand on",
-            "cherry-pick",
-            "leave to one's own devices",
-            "have in your locker"
+            "up to my eyes in",
+            "-coded",
+            "mental gymnastics",
+            "left on read"
           ],
-          "correctAnswer": "cherry-pick"
+          "correctAnswer": "left on read"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190121-context",
-          "title": "What does “small talk” mean in this example? “I'm shy and not very good at small talk. That's why I hate going to parties.”",
+          "name": "ep-200323-meaning",
+          "title": "What does “sheeple” mean?",
           "isRequired": true,
           "choices": [
-            "stop yourself from saying something",
-            "light conversation about everyday subjects",
-            "disappear suddenly without a trace",
-            "without any objections or excuses"
+            "an angry or dramatic disagreement",
+            "a chance to begin again",
+            "people who follow others unthinkingly",
+            "an additional skill or ability"
           ],
-          "correctAnswer": "light conversation about everyday subjects"
+          "correctAnswer": "people who follow others unthinkingly"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190708-meaning",
-          "title": "What does “fight tooth and nail” mean in the episode?",
+          "name": "ep-200316-meaning",
+          "title": "What does “hater” mean?",
           "isRequired": true,
           "choices": [
-            "about to experience something enjoyable",
-            "fight with every effort available",
-            "light conversation about everyday subjects",
-            "send a brief electronic message"
+            "something with both good and bad parts",
+            "an attractive quality of energy or style",
+            "someone who expresses strong dislike or hostility",
+            "someone with a great deal of experience"
           ],
-          "correctAnswer": "fight with every effort available"
+          "correctAnswer": "someone who expresses strong dislike or hostility"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190701-meaning",
-          "title": "What does “it's a small world” mean in the episode?",
+          "name": "ep-200309-meaning",
+          "title": "Which expression has this meaning? “discuss work in a social setting”",
           "isRequired": true,
           "choices": [
-            "the person or thing you usually rely on",
-            "a remark when an unexpected connection turns up",
-            "a person paid for doing very small tasks",
-            "the situation is becoming more complicated or intriguing"
+            "hang in there",
+            "talk shop",
+            "talk through your hat",
+            "you do you"
           ],
-          "correctAnswer": "a remark when an unexpected connection turns up"
+          "correctAnswer": "talk shop"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190107-context",
-          "title": "What does “be all downhill” mean in this example? “Once I've completed this final assignment, it'll be all downhill until I get my qualification.”",
+          "name": "ep-200302-meaning",
+          "title": "What does “snackable” mean?",
           "isRequired": true,
           "choices": [
-            "get easier from this point onward",
-            "increase the intensity or level of something",
-            "make a subtle or indirect criticism",
-            "have a real possibility of succeeding"
+            "leave quickly or avoid an obligation",
+            "easy to consume in short pieces",
+            "have a real possibility of succeeding",
+            "keep going through a difficult situation"
           ],
-          "correctAnswer": "get easier from this point onward"
+          "correctAnswer": "easy to consume in short pieces"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-190624-meaning",
-          "title": "Which expression has this meaning? “disappear suddenly without a trace”",
+          "name": "ep-200224-meaning",
+          "title": "What does “a memory like a sieve” mean?",
           "isRequired": true,
           "choices": [
-            "rinse repeat",
-            "vanish into thin air",
-            "around the clock",
-            "throw in the towel"
+            "a very poor memory",
+            "people who follow others unthinkingly",
+            "nothing especially good or impressive",
+            "a definite refusal"
           ],
-          "correctAnswer": "vanish into thin air"
+          "correctAnswer": "a very poor memory"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190730-context",
-          "title": "What does “crunch time” mean in this example? “The team are doing well but come crunch time, will they score that vital goal?”",
+          "name": "ep-200217-meaning",
+          "title": "Which expression has this meaning? “anxiety about being without access to a mobile phone”",
           "isRequired": true,
           "choices": [
-            "something with both good and bad parts",
-            "a small gift or token of appreciation",
-            "the decisive period when action is needed",
-            "someone whose work provides an essential service"
+            "scrub up well",
+            "let the dust settle",
+            "nomophobia",
+            "milk it"
           ],
-          "correctAnswer": "the decisive period when action is needed"
+          "correctAnswer": "nomophobia"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190617-meaning",
-          "title": "What does “get the short straw” mean in the episode?",
+          "name": "ep-200210-meaning",
+          "title": "What does “peacocking” mean?",
           "isRequired": true,
           "choices": [
-            "what you first said was already enough to convince me",
-            "be left with the least desirable outcome or task",
-            "suggest different ideas and see which ones people accept",
-            "pleasure at not having to take part in something"
+            "dressing or acting to attract attention",
+            "exactly or directly in a place",
+            "confused and unsure what to do",
+            "lying unused for a long time"
           ],
-          "correctAnswer": "be left with the least desirable outcome or task"
+          "correctAnswer": "dressing or acting to attract attention"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190610-meaning",
-          "title": "What does “soft skills” mean in the episode?",
+          "name": "ep-200203-meaning",
+          "title": "What does “kick something into the long grass” mean?",
           "isRequired": true,
           "choices": [
-            "has an unusually strong or distinctive emotional effect",
-            "interpersonal abilities such as communication and teamwork",
-            "all the details of how something works",
-            "talk about a subject for too long"
+            "assume something is true or certain",
+            "become very enthusiastic about an activity",
+            "keep something secret or under control",
+            "postpone dealing with a difficult matter"
           ],
-          "correctAnswer": "interpersonal abilities such as communication and teamwork"
+          "correctAnswer": "postpone dealing with a difficult matter"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191230-context",
-          "title": "Which expression completes this example? “It's time for me to get rid of my old boots and buy a new pair. ____!” Hint — replace old things or habits with new ones.",
+          "name": "ep-200127-meaning",
+          "title": "Which expression has this meaning? “a stressful cycle of competition and work”",
           "isRequired": true,
           "choices": [
-            "long",
-            "sound out",
-            "cherry-pick",
-            "Out with the old, in with the new"
+            "-core",
+            "hot take",
+            "rat race",
+            "cringe"
           ],
-          "correctAnswer": "Out with the old, in with the new"
+          "correctAnswer": "rat race"
         }
       ]
     }

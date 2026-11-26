@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 50 (2023)",
-  "description": "Choose one answer per question. Episodes from 2023.",
+  "title": "The English We Speak — Quiz 50 (2026)",
+  "description": "Choose one answer per question. Vocabulary from 2026.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-231024-meaning",
-          "title": "Which expression has this meaning? “complicated reasoning used to justify or explain something”",
+          "name": "ep-260309-meaning",
+          "title": "What does “cut corners” mean?",
           "isRequired": true,
           "choices": [
-            "living in a bubble",
-            "mental gymnastics",
-            "up to my eyes in",
-            "brick by brick"
+            "accept that you will lose something or cannot have it",
+            "take shortcuts that save effort at the expense of quality",
+            "time off spent doing something similar to your usual work",
+            "accept the bad parts of life along with the good"
           ],
-          "correctAnswer": "mental gymnastics"
+          "correctAnswer": "take shortcuts that save effort at the expense of quality"
         },
         {
           "type": "radiogroup",
-          "name": "ep-231017-meaning",
-          "title": "What does “call dibs” mean in the episode?",
+          "name": "ep-260302-meaning",
+          "title": "What does “short-change” mean?",
           "isRequired": true,
           "choices": [
-            "take a comment very seriously or be deeply affected by it",
-            "claim the right to have or do something before anyone else",
-            "almost at the same time, often when making a contradictory statement",
-            "put more effort or force into what you are doing"
+            "to be honest about what I'm about to say",
+            "manage many activities or responsibilities at the same time",
+            "leave quickly, often to avoid paying or being caught",
+            "give someone less than they deserve or were promised"
           ],
-          "correctAnswer": "claim the right to have or do something before anyone else"
+          "correctAnswer": "give someone less than they deserve or were promised"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230403-context",
-          "title": "What does “wiggle room” mean in this example? “I'm afraid I don't have much wiggle room in my schedule to meet you today.”",
+          "name": "ep-260223-meaning",
+          "title": "Which expression has this meaning? “experience a difficult period”",
           "isRequired": true,
           "choices": [
-            "be careful to behave politely",
-            "call me on the phone",
-            "take control of a situation",
-            "room for adjustments or negotiation"
+            "mind your Ps and Qs",
+            "go with the flow",
+            "jiggery-pokery",
+            "go through a rough patch"
           ],
-          "correctAnswer": "room for adjustments or negotiation"
+          "correctAnswer": "go through a rough patch"
         },
         {
           "type": "radiogroup",
-          "name": "ep-231010-meaning",
-          "title": "What does “run for the hills” mean in the episode?",
+          "name": "ep-260216-meaning",
+          "title": "What does “learn the hard way” mean?",
           "isRequired": true,
           "choices": [
-            "that unpleasant outcome should help you learn a lesson",
-            "aware of a secret or participating in a plan",
-            "get away from a situation as fast as possible",
-            "to be honest about what I'm about to say"
+            "as much as you want, without changing the outcome",
+            "try to win someone's approval for your own benefit",
+            "learn by experiencing the unpleasant consequences of a mistake",
+            "give someone less than they deserve or were promised"
           ],
-          "correctAnswer": "get away from a situation as fast as possible"
+          "correctAnswer": "learn by experiencing the unpleasant consequences of a mistake"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230327-context",
-          "title": "What does “It's the story of my life” mean in this example? “I applied for the promotion at work but didn't get it – again. It's the story of my life.”",
+          "name": "ep-260209-meaning",
+          "title": "What does “a big ask” mean?",
           "isRequired": true,
           "choices": [
-            "it creates a lingering unpleasant feeling or impression",
-            "that's typical of what always happens to me",
-            "I am in the same situation as you",
-            "I don't know or understand the answer"
+            "an unexpectedly upsetting or unsettling experience",
+            "a demanding or difficult request",
+            "an issue that prevents agreement",
+            "the greatest of all time"
           ],
-          "correctAnswer": "that's typical of what always happens to me"
+          "correctAnswer": "a demanding or difficult request"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-231003-meaning",
-          "title": "Which expression has this meaning? “working hard on something”",
+          "name": "ep-260202-meaning",
+          "title": "Which expression has this meaning? “a situation that makes you embarrassed or frustrated at an obvious mistake”",
           "isRequired": true,
           "choices": [
-            "lit",
-            "out of order",
-            "no cap",
-            "hard at it"
+            "a bright spark",
+            "stomping ground",
+            "facepalm moment",
+            "clever clogs"
           ],
-          "correctAnswer": "hard at it"
+          "correctAnswer": "facepalm moment"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230926-meaning",
-          "title": "What does “each to their own” mean in the episode?",
+          "name": "ep-260126-meaning",
+          "title": "What does “shoot off” mean?",
           "isRequired": true,
           "choices": [
-            "different people are entitled to different preferences",
-            "make something look livelier or more stylish",
-            "deal with things gradually in manageable stages",
-            "share news so that everyone hears it"
+            "support or imagine two people as a romantic couple",
+            "take shortcuts that save effort at the expense of quality",
+            "leave quickly, often because you need to be somewhere else",
+            "doubt a decision or try to anticipate what someone will do"
           ],
-          "correctAnswer": "different people are entitled to different preferences"
+          "correctAnswer": "leave quickly, often because you need to be somewhere else"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230313-context",
-          "title": "What does “caught red-handed” mean in this example? “Jorge was caught red-handed having a sneak peek of his presents before his birthday!”",
+          "name": "ep-260119-meaning",
+          "title": "What does “hot on the heels” mean?",
           "isRequired": true,
           "choices": [
-            "suggesting the traits or style associated with something",
-            "being cut off from other experiences or opinions",
-            "discovered in the act of doing something wrong",
-            "in a situation beyond your ability or experience"
+            "gradually and systematically, one part at a time",
+            "coming very soon after something else",
+            "honestly, without lying or exaggerating",
+            "discovered in the act of doing something wrong"
           ],
-          "correctAnswer": "discovered in the act of doing something wrong"
+          "correctAnswer": "coming very soon after something else"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230919-meaning",
-          "title": "What does “fill your boots” mean in the episode?",
+          "name": "ep-260112-meaning",
+          "title": "Which expression has this meaning? “deliberately doing things that make you look cool or impressive”",
           "isRequired": true,
           "choices": [
-            "slow the rate at which a disease spreads",
-            "tedious or more trouble than it is worth",
-            "take or enjoy as much as you want",
-            "if the description applies to you, accept it"
+            "onboarding",
+            "in over my head",
+            "mental gymnastics",
+            "aura farming"
           ],
-          "correctAnswer": "take or enjoy as much as you want"
+          "correctAnswer": "aura farming"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230912-meaning",
-          "title": "Which expression has this meaning? “I am in the same situation as you”",
+          "name": "ep-260105-meaning",
+          "title": "What does “lock in” mean?",
           "isRequired": true,
           "choices": [
-            "the joke is on you",
-            "now you're talking",
-            "join the club",
-            "I'll give you that"
+            "fear of missing an enjoyable or important experience",
+            "talk nonsense or speak without knowing the facts",
+            "replace old things or habits with new ones",
+            "focus completely on what you need to do"
           ],
-          "correctAnswer": "join the club"
+          "correctAnswer": "focus completely on what you need to do"
         }
       ]
     }

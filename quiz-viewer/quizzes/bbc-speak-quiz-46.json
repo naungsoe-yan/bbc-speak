@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 46 (2022)",
-  "description": "Choose one answer per question. Episodes from 2022.",
+  "title": "The English We Speak — Quiz 46 (2025–2026)",
+  "description": "Choose one answer per question. Vocabulary from 2025 and 2026.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220418-meaning",
-          "title": "Which expression has this meaning? “a sceptical reaction to assurances someone may not keep”",
+          "name": "ep-250120-meaning",
+          "title": "Which expression has this meaning? “come to realise or understand something”",
           "isRequired": true,
           "choices": [
-            "a bit of a stretch",
-            "promises, promises",
-            "vibe",
-            "climate emergency"
+            "bitten by the bug",
+            "wishy-washy",
+            "twig",
+            "drop"
           ],
-          "correctAnswer": "promises, promises"
+          "correctAnswer": "twig"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221017-context",
-          "title": "What does “sitting pretty” mean in this example? “The rent on this flat is really cheap, so we're sitting pretty.”",
+          "name": "ep-250113-meaning",
+          "title": "What does “mooch” mean?",
           "isRequired": true,
           "choices": [
-            "in a comfortable or favourable position",
-            "coming very soon after something else",
-            "confused and unsure what to do",
-            "much less good than something else"
+            "that is your responsibility or your fault",
+            "avoid restarting an old argument or problem",
+            "take a casual interest in an activity",
+            "wander or spend time without much purpose"
           ],
-          "correctAnswer": "in a comfortable or favourable position"
+          "correctAnswer": "wander or spend time without much purpose"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220411-meaning",
-          "title": "What does “not see hide nor hair” mean in the episode?",
+          "name": "ep-250106-meaning",
+          "title": "What does “by the book” mean?",
           "isRequired": true,
           "choices": [
-            "see no sign of someone or something",
-            "all the details of how something works",
-            "avoid socialising or sharing much about yourself",
-            "be unsure what to say or do"
+            "very special, luxurious treatment",
+            "strictly following the rules",
+            "partly yes and partly no",
+            "crooked or out of alignment"
           ],
-          "correctAnswer": "see no sign of someone or something"
+          "correctAnswer": "strictly following the rules"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220404-meaning",
-          "title": "What does “curate's egg” mean in the episode?",
+          "name": "ep-261123-meaning",
+          "title": "Which expression has this meaning? “someone who is often present in a particular place or setting”",
           "isRequired": true,
           "choices": [
-            "someone or something that spoils the fun",
-            "a momentary inability to think or remember",
-            "a stressful cycle of competition and work",
-            "something with both good and bad parts"
+            "a regular fixture",
+            "a thing",
+            "a bright spark",
+            "a slippery slope"
           ],
-          "correctAnswer": "something with both good and bad parts"
+          "correctAnswer": "a regular fixture"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221010-context",
-          "title": "What does “feast your eyes” mean in this example? “This is the best room in the hotel – feast your eyes on the amazing view.”",
+          "name": "ep-261116-meaning",
+          "title": "What does “in for a treat” mean?",
           "isRequired": true,
           "choices": [
-            "take control of a situation",
+            "about to experience something enjoyable",
             "regret after making a purchase",
-            "look at something especially pleasing",
-            "influential people who can help you"
+            "disappear suddenly without a trace",
+            "everywhere or in large numbers"
           ],
-          "correctAnswer": "look at something especially pleasing"
+          "correctAnswer": "about to experience something enjoyable"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220328-meaning",
-          "title": "Which expression has this meaning? “a doubtful response meaning that something is unlikely to happen”",
+          "name": "ep-261109-meaning",
+          "title": "What does “you had me at …” mean?",
           "isRequired": true,
           "choices": [
-            "non-starter",
-            "that'll be the day",
-            "moonshot",
-            "nothingburger"
+            "increase your commitment to a position or course of action",
+            "what you first said was already enough to convince me",
+            "become easy from this point onward, or get steadily worse",
+            "control who gets access to information, resources or a group"
           ],
-          "correctAnswer": "that'll be the day"
+          "correctAnswer": "what you first said was already enough to convince me"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220321-meaning",
-          "title": "What does “gathering dust” mean in the episode?",
+          "name": "ep-261102-meaning",
+          "title": "Which expression has this meaning? “enthusiastic about or supportive of something”",
           "isRequired": true,
           "choices": [
-            "willing to take part in something",
-            "lying unused for a long time",
-            "coming very soon after something else",
-            "everything available, including all the extras"
+            "twiddle your thumbs",
+            "take it as a given",
+            "kick something into the long grass",
+            "here for it"
           ],
-          "correctAnswer": "lying unused for a long time"
+          "correctAnswer": "here for it"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220926-context",
-          "title": "What does “second-guess” mean in this example? “I had to second-guess what my manager was planning and make my own decisions.”",
+          "name": "ep-261026-meaning",
+          "title": "What does “in the same breath” mean?",
           "isRequired": true,
           "choices": [
-            "avoid socialising or sharing much about yourself",
-            "try to predict what customers will choose",
-            "take a casual interest in an activity",
-            "interpersonal abilities such as communication and teamwork"
+            "make a fresh start by changing a bad habit or behaviour",
+            "notice how people feel and adapt your behaviour to the situation",
+            "increase your commitment to a position or course of action",
+            "almost at the same time, often when making a contradictory statement"
           ],
-          "correctAnswer": "try to predict what customers will choose"
+          "correctAnswer": "almost at the same time, often when making a contradictory statement"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220314-meaning",
-          "title": "What does “easier said than done” mean in the episode?",
+          "name": "ep-261019-meaning",
+          "title": "What does “leave to one's own devices” mean?",
           "isRequired": true,
           "choices": [
-            "more difficult to do than it is to suggest",
-            "as much as you want, without changing the outcome",
-            "to be honest about what I'm about to say",
-            "get by without a clear plan or much progress"
+            "make a lot of money with apparent ease",
+            "have no evidence or justification for your position",
+            "allow someone to do things independently without supervision",
+            "tell someone extensive details about your personal history"
           ],
-          "correctAnswer": "more difficult to do than it is to suggest"
+          "correctAnswer": "allow someone to do things independently without supervision"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220919-context",
-          "title": "What does “ins and outs” mean in this example? “Tell me the ins and outs of the backstory behind the film.”",
+          "name": "ep-261012-meaning",
+          "title": "Which expression has this meaning? “test how much annoyance someone can tolerate”",
           "isRequired": true,
           "choices": [
-            "discuss work in a social setting",
-            "protect, support or mentor someone less experienced",
-            "all the details of how something works",
-            "relax and behave without your usual restraints"
+            "not like the sound of something",
+            "try one's patience",
+            "light up like a Christmas tree",
+            "try it on"
           ],
-          "correctAnswer": "all the details of how something works"
+          "correctAnswer": "try one's patience"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 29 (2020)",
-  "description": "Choose one answer per question. Episodes from 2020.",
+  "title": "The English We Speak — Quiz 29 (2022)",
+  "description": "Choose one answer per question. Vocabulary from 2022.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-201207-context",
-          "title": "Which expression completes this example? “I downloaded an app to help me with ____.” Hint — identifying people who may have been exposed to an infection.",
+          "name": "ep-220425-meaning",
+          "title": "What does “bad hair day” mean?",
           "isRequired": true,
           "choices": [
-            "contact tracing",
-            "shout-out",
-            "up to my eyes in",
-            "-coded"
+            "people whose paths briefly cross without much opportunity to connect",
+            "an extremely ambitious project with an uncertain chance of success",
+            "a day when you feel or look below your best",
+            "a humorous way to refer to laughter or amusement online"
           ],
-          "correctAnswer": "contact tracing"
+          "correctAnswer": "a day when you feel or look below your best"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200504-meaning",
-          "title": "What does “live for something” mean in the episode?",
+          "name": "ep-220418-meaning",
+          "title": "Which expression has this meaning? “a sceptical reaction to assurances someone may not keep”",
           "isRequired": true,
           "choices": [
-            "be extremely enthusiastic about something",
-            "sit around with nothing to do",
-            "wait patiently for an opportunity",
-            "cheerful and free from worry"
+            "a bit of a stretch",
+            "promises, promises",
+            "vibe",
+            "climate emergency"
           ],
-          "correctAnswer": "be extremely enthusiastic about something"
+          "correctAnswer": "promises, promises"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200427-meaning",
-          "title": "What does “cabin fever” mean in the episode?",
+          "name": "ep-220411-meaning",
+          "title": "What does “not see hide nor hair” mean?",
           "isRequired": true,
           "choices": [
-            "adapt to what happens instead of resisting it",
-            "try doing something, or criticise or attack someone",
-            "irritation or restlessness caused by being stuck indoors",
-            "take or enjoy as much as you want"
+            "see no sign of someone or something",
+            "all the details of how something works",
+            "avoid socialising or sharing much about yourself",
+            "be unsure what to say or do"
           ],
-          "correctAnswer": "irritation or restlessness caused by being stuck indoors"
+          "correctAnswer": "see no sign of someone or something"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201123-context",
-          "title": "What does “sharenting” mean in this example? “He needs to stop sharenting – I see so many photos of his daughter.”",
+          "name": "ep-220404-meaning",
+          "title": "What does “curate's egg” mean?",
           "isRequired": true,
           "choices": [
-            "share news so that everyone hears it",
-            "parents sharing details about their children online",
-            "persist until a difficult period is over",
-            "content meant to motivate people to exercise"
+            "someone or something that spoils the fun",
+            "a momentary inability to think or remember",
+            "a stressful cycle of competition and work",
+            "something with both good and bad parts"
           ],
-          "correctAnswer": "parents sharing details about their children online"
+          "correctAnswer": "something with both good and bad parts"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200420-meaning",
-          "title": "Which expression has this meaning? “talk about a subject for too long”",
+          "name": "ep-220328-meaning",
+          "title": "Which expression has this meaning? “a doubtful response meaning that something is unlikely to happen”",
           "isRequired": true,
           "choices": [
-            "bang on about something",
-            "light up like a Christmas tree",
-            "let loose",
-            "tug at the heartstrings"
+            "non-starter",
+            "that'll be the day",
+            "moonshot",
+            "nothingburger"
           ],
-          "correctAnswer": "bang on about something"
+          "correctAnswer": "that'll be the day"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-201116-context",
-          "title": "Which expression completes this example? “The shop has starting using paper bags to reduce its ____.” Hint — the amount of plastic an individual or activity uses or discards.",
+          "name": "ep-220321-meaning",
+          "title": "What does “gathering dust” mean?",
           "isRequired": true,
           "choices": [
-            "a bright spark",
-            "skeleton crew",
-            "plastic footprint",
-            "a regular fixture"
+            "willing to take part in something",
+            "lying unused for a long time",
+            "coming very soon after something else",
+            "everything available, including all the extras"
           ],
-          "correctAnswer": "plastic footprint"
+          "correctAnswer": "lying unused for a long time"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200413-meaning",
-          "title": "What does “fire” mean in the episode?",
+          "name": "ep-220314-meaning",
+          "title": "What does “easier said than done” mean?",
           "isRequired": true,
           "choices": [
-            "nearby or around",
-            "excellent or exciting",
-            "hard physical effort",
-            "angry or embarrassed"
+            "more difficult to do than it is to suggest",
+            "as much as you want, without changing the outcome",
+            "to be honest about what I'm about to say",
+            "get by without a clear plan or much progress"
           ],
-          "correctAnswer": "excellent or exciting"
+          "correctAnswer": "more difficult to do than it is to suggest"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200406-meaning",
-          "title": "What does “running on fumes” mean in the episode?",
+          "name": "ep-220307-meaning",
+          "title": "Which expression has this meaning? “the situation is becoming more complicated or intriguing”",
           "isRequired": true,
           "choices": [
-            "pursuing the wrong explanation or course of action",
-            "publicly rejected or boycotted for something deemed unacceptable",
-            "having your message read without receiving a reply",
-            "continuing with almost no energy or resources left"
+            "the CEO of",
+            "the plot thickens",
+            "the gift that keeps on giving",
+            "workation"
           ],
-          "correctAnswer": "continuing with almost no energy or resources left"
+          "correctAnswer": "the plot thickens"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201102-context",
-          "title": "What does “listicle” mean in this example? “Don't read that listicle. It's just clickbait!”",
+          "name": "ep-220228-meaning",
+          "title": "What does “all at sea” mean?",
           "isRequired": true,
           "choices": [
-            "an article presented as a list",
-            "an unpleasant surprise at the end",
-            "the hardest part of a job",
-            "something badly arranged or messed up"
+            "in a comfortable or favourable position",
+            "dressing or acting to attract attention",
+            "understand how a situation really works",
+            "confused and unsure what to do"
           ],
-          "correctAnswer": "an article presented as a list"
+          "correctAnswer": "confused and unsure what to do"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200330-meaning",
-          "title": "Which expression has this meaning? “having your message read without receiving a reply”",
+          "name": "ep-220221-meaning",
+          "title": "What does “don't mind me” mean?",
           "isRequired": true,
           "choices": [
-            "up to my eyes in",
-            "-coded",
-            "mental gymnastics",
-            "left on read"
+            "content meant to motivate people to exercise",
+            "make something look livelier or more stylish",
+            "reduce the level or intensity of something",
+            "please carry on without worrying about me"
           ],
-          "correctAnswer": "left on read"
+          "correctAnswer": "please carry on without worrying about me"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 25 (2020)",
-  "description": "Choose one answer per question. Episodes from 2020.",
+  "title": "The English We Speak — Quiz 25 (2021–2022)",
+  "description": "Choose one answer per question. Vocabulary from 2021 and 2022.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-200615-context",
-          "title": "What does “furlough” mean in this example? “The company decided to furlough workers while the business wasn't operating.”",
+          "name": "ep-210201-meaning",
+          "title": "What does “slap-bang” mean?",
           "isRequired": true,
           "choices": [
-            "irritation or restlessness caused by being stuck indoors",
-            "put workers on a temporary leave of absence",
-            "adapt to what happens instead of resisting it",
-            "be ignored or fail to get a response"
+            "exactly or directly in a place",
+            "lying unused for a long time",
+            "coming very soon after something else",
+            "being cut off from other experiences or opinions"
           ],
-          "correctAnswer": "put workers on a temporary leave of absence"
+          "correctAnswer": "exactly or directly in a place"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201026-meaning",
-          "title": "Which expression has this meaning? “compulsively scrolling through bad news”",
+          "name": "ep-210125-meaning",
+          "title": "Which expression has this meaning? “posting about distress online to attract sympathy or attention”",
           "isRequired": true,
           "choices": [
-            "on fleek",
-            "on point",
-            "not looking too clever",
-            "doomscrolling"
+            "left on read",
+            "sadfishing",
+            "shout-out",
+            "barking up the wrong tree"
           ],
-          "correctAnswer": "doomscrolling"
+          "correctAnswer": "sadfishing"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201019-meaning",
-          "title": "What does “crowdsourcing” mean in the episode?",
+          "name": "ep-210118-meaning",
+          "title": "What does “mic drop” mean?",
           "isRequired": true,
           "choices": [
-            "suggesting the traits or style associated with something",
-            "deliberately doing things that make you look cool or impressive",
-            "getting contributions or ideas from a large group of people",
-            "combining remote work with work at a shared workplace"
+            "a course of action that can lead to increasingly serious consequences",
+            "people whose paths briefly cross without much opportunity to connect",
+            "a gesture or remark that ends a performance or argument decisively",
+            "the amount of plastic an individual or activity uses or discards"
           ],
-          "correctAnswer": "getting contributions or ideas from a large group of people"
+          "correctAnswer": "a gesture or remark that ends a performance or argument decisively"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200608-context",
-          "title": "What does “spill the tea” mean in this example? “Come on, spill the tea. Tell me what you know about Derek!”",
+          "name": "ep-210111-meaning",
+          "title": "What does “tone deaf” mean?",
           "isRequired": true,
           "choices": [
-            "share the latest gossip",
-            "room for adjustments or negotiation",
-            "hand over money reluctantly",
-            "leave in a hurry"
+            "react angrily like a child who can't get their way",
+            "insensitive to how other people feel about a situation",
+            "talk for too long without making a clear point",
+            "try to win someone's approval for your own benefit"
           ],
-          "correctAnswer": "share the latest gossip"
+          "correctAnswer": "insensitive to how other people feel about a situation"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201012-meaning",
-          "title": "What does “one step at a time” mean in the episode?",
+          "name": "ep-210104-meaning",
+          "title": "Which expression has this meaning? “your best level of performance”",
           "isRequired": true,
           "choices": [
-            "accept a disadvantage to help your group",
-            "increase the intensity or level of something",
-            "causes an intense feeling of fear or excitement",
-            "deal with things gradually in manageable stages"
+            "small talk",
+            "jiggery-pokery",
+            "live for something",
+            "a-game"
           ],
-          "correctAnswer": "deal with things gradually in manageable stages"
+          "correctAnswer": "a-game"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-200601-context",
-          "title": "What does “flexing” mean in this example? “She can't stop flexing about her new house, but it's actually not that nice.”",
+          "name": "ep-2201226-meaning",
+          "title": "Which expression has this meaning? “an improvement over the way things were before”",
           "isRequired": true,
           "choices": [
-            "continuing with almost no energy or resources left",
-            "showing off what you have or what you can do",
-            "bring an activity or discussion to an end",
-            "programming that shows ordinary or slow events over a long period"
+            "a blow",
+            "buzzkill",
+            "change for the better",
+            "it's a small world"
           ],
-          "correctAnswer": "showing off what you have or what you can do"
+          "correctAnswer": "change for the better"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201005-meaning",
-          "title": "Which expression has this meaning? “basic and ordinary”",
+          "name": "ep-2201219-meaning",
+          "title": "What does “the gift that keeps on giving” mean?",
           "isRequired": true,
           "choices": [
-            "play a blinder",
-            "bog-standard",
-            "cough up",
-            "dad dancing"
+            "something presented as important that turns out to be insignificant",
+            "something that continues bringing benefits or amusement long after it starts",
+            "a polite interruption or a reaction to something surprising or rude",
+            "an extremely ambitious project with an uncertain chance of success"
           ],
-          "correctAnswer": "bog-standard"
+          "correctAnswer": "something that continues bringing benefits or amusement long after it starts"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200928-meaning",
-          "title": "What does “a wake-up call” mean in the episode?",
+          "name": "ep-2201212-meaning",
+          "title": "What does “quiet quitting” mean?",
           "isRequired": true,
           "choices": [
-            "someone working directly where a difficult situation is taking place",
-            "the situation is becoming more complicated or intriguing",
-            "a phrase that can express annoyance when said sarcastically",
-            "an event that makes you realise action is needed"
+            "do what your job requires without taking on extra work",
+            "become easy from this point onward, or get steadily worse",
+            "do something for the experience or the story it will make",
+            "while something is happening, with little or no advance preparation"
           ],
-          "correctAnswer": "an event that makes you realise action is needed"
+          "correctAnswer": "do what your job requires without taking on extra work"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200525-context",
-          "title": "What does “salty” mean in this example? “He was so salty yesterday when nobody wanted to go to lunch with him.”",
+          "name": "ep-2201205-meaning",
+          "title": "Which expression has this meaning? “keep going through a difficult situation”",
           "isRequired": true,
           "choices": [
-            "being cut off from other experiences or opinions",
-            "annoyed or bitter, especially after a disappointment",
-            "dressing or acting to attract attention",
-            "gradually and systematically, one part at a time"
+            "off the scale",
+            "hang in there",
+            "that's on you",
+            "friends in high places"
           ],
-          "correctAnswer": "annoyed or bitter, especially after a disappointment"
+          "correctAnswer": "hang in there"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200921-meaning",
-          "title": "What does “climate emergency” mean in the episode?",
+          "name": "ep-221128-meaning",
+          "title": "What does “bite your tongue” mean?",
           "isRequired": true,
           "choices": [
-            "a situation in which climate change requires urgent action",
-            "a person who can do many different kinds of work",
-            "a phrase that can express annoyance when said sarcastically",
-            "a day when you feel or look below your best"
+            "discuss work in a social setting",
+            "stop yourself from saying something",
+            "desperate for attention or approval",
+            "without any objections or excuses"
           ],
-          "correctAnswer": "a situation in which climate change requires urgent action"
+          "correctAnswer": "stop yourself from saying something"
         }
       ]
     }

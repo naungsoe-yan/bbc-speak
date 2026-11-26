@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 49 (2023)",
-  "description": "Choose one answer per question. Episodes from 2023.",
+  "title": "The English We Speak — Quiz 49 (2026)",
+  "description": "Choose one answer per question. Vocabulary from 2026.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-231204-meaning",
-          "title": "Which expression has this meaning? “I won't participate”",
+          "name": "ep-260518-meaning",
+          "title": "Which expression has this meaning? “in a situation that is too difficult to handle”",
           "isRequired": true,
           "choices": [
-            "thereby hangs a tale",
-            "I'm out",
-            "there's nothing to it",
-            "you can't go wrong with"
+            "in over my head",
+            "running on fumes",
+            "in my travel era",
+            "blended working"
           ],
-          "correctAnswer": "I'm out"
+          "correctAnswer": "in over my head"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230522-context",
-          "title": "Which expression completes this example? “You need to ____ if you want to work here. Don't be late again.” Hint — start doing what is expected or adapt to the way things are done.",
+          "name": "ep-260511-meaning",
+          "title": "What does “a hunch” mean?",
           "isRequired": true,
           "choices": [
-            "talk the talk",
-            "get with the programme",
-            "cut corners",
-            "get the short straw"
+            "a trip that combines work and a holiday",
+            "an improvement over the way things were before",
+            "a temporary leave of absence from work",
+            "a feeling something is true without clear proof"
           ],
-          "correctAnswer": "get with the programme"
+          "correctAnswer": "a feeling something is true without clear proof"
         },
         {
           "type": "radiogroup",
-          "name": "ep-231127-meaning",
-          "title": "What does “plan B” mean in the episode?",
+          "name": "ep-260504-meaning",
+          "title": "What does “take it as a given” mean?",
           "isRequired": true,
           "choices": [
-            "a sceptical reaction to assurances someone may not keep",
-            "a boast disguised as modesty or a complaint",
-            "an alternative to use if the original plan fails",
-            "a trip that combines work and a holiday"
+            "assume something is true or certain",
+            "postpone dealing with a difficult matter",
+            "do something to outdo another person",
+            "about to experience something enjoyable"
           ],
-          "correctAnswer": "an alternative to use if the original plan fails"
+          "correctAnswer": "assume something is true or certain"
         },
         {
           "type": "radiogroup",
-          "name": "ep-231120-meaning",
-          "title": "What does “sound out” mean in the episode?",
+          "name": "ep-260427-meaning",
+          "title": "Which expression has this meaning? “react quickly and effectively to an unexpected situation”",
           "isRequired": true,
           "choices": [
-            "ask questions to find out what someone thinks",
-            "mock someone sharply, often in a humorous way",
-            "try to get away with something unreasonable or dishonest",
-            "have no evidence or justification for your position"
+            "each to their own",
+            "FOMO",
+            "have a pop",
+            "think on your feet"
           ],
-          "correctAnswer": "ask questions to find out what someone thinks"
+          "correctAnswer": "think on your feet"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230515-context",
-          "title": "What does “shout-out” mean in this example? “My teacher gave me a shout-out in the classroom because I got a high mark in the exam.”",
+          "name": "ep-260420-meaning",
+          "title": "What does “can't see the wood for the trees” mean?",
           "isRequired": true,
           "choices": [
-            "continuing with almost no energy or resources left",
-            "publicly mention someone to praise or thank them",
-            "gradually and systematically, one part at a time",
-            "having your message read without receiving a reply"
+            "be so focused on details that you miss the overall situation",
+            "perform well or be allowed to continue confidently with an idea",
+            "do something for the experience or the story it will make",
+            "make a bold decision to do something you have hesitated about"
           ],
-          "correctAnswer": "publicly mention someone to praise or thank them"
+          "correctAnswer": "be so focused on details that you miss the overall situation"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-231114-meaning",
-          "title": "Which expression has this meaning? “unreliable and likely to disappear quickly”",
+          "name": "ep-260413-meaning",
+          "title": "What does “yap” mean?",
           "isRequired": true,
           "choices": [
-            "fly-by-night",
-            "ghosting",
-            "gathering dust",
-            "couch surfing"
-          ],
-          "correctAnswer": "fly-by-night"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-230508-context",
-          "title": "What does “fitspiration” mean in this example? “Watching the Olympics on TV has given me the fitspiration to start running again.”",
-          "isRequired": true,
-          "choices": [
-            "make someone feel strong sympathy or affection",
-            "slow the rate at which a disease spreads",
-            "delay or postpone something until a later date",
-            "content meant to motivate people to exercise"
-          ],
-          "correctAnswer": "content meant to motivate people to exercise"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-231107-meaning",
-          "title": "What does “one-up” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "give away reusable things for free",
+            "admit that something you said was wrong",
+            "talk a lot, often about unimportant things",
             "discuss work in a social setting",
-            "do what feels right for you",
-            "do something to outdo another person"
+            "persist until a difficult period is over"
           ],
-          "correctAnswer": "do something to outdo another person"
+          "correctAnswer": "talk a lot, often about unimportant things"
         },
         {
           "type": "radiogroup",
-          "name": "ep-231031-meaning",
-          "title": "What does “tread on someone's toes” mean in the episode?",
+          "name": "ep-260406-meaning",
+          "title": "Which expression has this meaning? “a state of intense, effortless concentration on a task”",
           "isRequired": true,
           "choices": [
-            "avoid restarting an old argument or problem",
-            "keep someone alert and ready to respond",
-            "interfere with someone's responsibilities or offend them",
-            "make someone feel strong sympathy or affection"
+            "flow state",
+            "plan B",
+            "carbon footprint",
+            "happy days"
           ],
-          "correctAnswer": "interfere with someone's responsibilities or offend them"
+          "correctAnswer": "flow state"
         },
         {
           "type": "radiogroup",
-          "name": "ep-230410-context",
-          "title": "Which expression completes this example? “Please, don't ____, but I've lost your keys.” Hint — suddenly start talking angrily or at length.",
+          "name": "ep-260330-meaning",
+          "title": "What does “got you” mean?",
           "isRequired": true,
           "choices": [
-            "in my travel era",
-            "go off on one",
-            "not a patch on something",
-            "hot on the heels"
+            "I will help or support you",
+            "it suggests a particular atmosphere or style",
+            "it is very easy to do",
+            "this is a reliably good choice"
           ],
-          "correctAnswer": "go off on one"
+          "correctAnswer": "I will help or support you"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260323-meaning",
+          "title": "“They won one match. Calling them the best team in the country is a bit of a stretch.” What does “a bit of a stretch” mean here?",
+          "isRequired": true,
+          "choices": [
+            "a difficult task that requires a lot of effort",
+            "a phrase that can express annoyance when said sarcastically",
+            "a situation in which climate change requires urgent action",
+            "a claim that exaggerates what the evidence shows"
+          ],
+          "correctAnswer": "a claim that exaggerates what the evidence shows"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260316-meaning",
+          "title": "Which expression has this meaning? “delay dealing with a problem by pushing it into the future”",
+          "isRequired": true,
+          "choices": [
+            "do it for the plot",
+            "cook",
+            "steal someone's thunder",
+            "kick the can down the road"
+          ],
+          "correctAnswer": "kick the can down the road"
         }
       ]
     }

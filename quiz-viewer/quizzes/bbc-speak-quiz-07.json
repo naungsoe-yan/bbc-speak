@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 07 (2017–2018)",
-  "description": "Choose one answer per question. Episodes from 2017 and 2018.",
+  "title": "The English We Speak — Quiz 07 (2018)",
+  "description": "Choose one answer per question. Vocabulary from 2018.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-170822-context",
-          "title": "What does “left, right, and centre” mean in this example? “You can't miss that new film; they've been promoting it left, right, and centre.”",
+          "name": "ep-180702-meaning",
+          "title": "Which expression has this meaning? “my mistake”",
           "isRequired": true,
           "choices": [
-            "release or make something newly available",
-            "do something very badly",
-            "everywhere or in large numbers",
-            "be extremely enthusiastic about something"
+            "step on it",
+            "my bad",
+            "off base",
+            "smash it"
           ],
-          "correctAnswer": "everywhere or in large numbers"
+          "correctAnswer": "my bad"
         },
         {
           "type": "radiogroup",
-          "name": "ep-170425-meaning",
-          "title": "Which expression has this meaning? “a person who can do many different kinds of work”",
+          "name": "ep-180625-meaning",
+          "title": "What does “have a good nose for something” mean?",
           "isRequired": true,
           "choices": [
-            "lolz",
-            "happy days",
-            "jack-of-all-trades",
-            "eat your heart out"
+            "admit that something you said was wrong",
+            "please carry on without worrying about me",
+            "different people are entitled to different preferences",
+            "be good at detecting or finding something"
           ],
-          "correctAnswer": "jack-of-all-trades"
+          "correctAnswer": "be good at detecting or finding something"
         },
         {
           "type": "radiogroup",
-          "name": "ep-170815-context",
-          "title": "What does “donkey's years” mean in this example? “I'm so bored; I've been doing this job for donkey's years!”",
+          "name": "ep-180618-meaning",
+          "title": "What does “friends in high places” mean?",
           "isRequired": true,
           "choices": [
-            "someone regarded as overly sensitive",
-            "a very long time",
-            "an unrealistic fantasy world",
-            "an angry or dramatic disagreement"
+            "influential people who can help you",
+            "give away reusable things for free",
+            "discuss work in a social setting",
+            "keep going through a difficult situation"
           ],
-          "correctAnswer": "a very long time"
+          "correctAnswer": "influential people who can help you"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181231-meaning",
-          "title": "Which expression has this meaning? “an angry or dramatic disagreement”",
+          "name": "ep-180611-meaning",
+          "title": "Which expression has this meaning? “a problem in which each solution depends on something the problem prevents”",
           "isRequired": true,
           "choices": [
-            "digital detox",
-            "fireworks",
-            "the flip side",
-            "a walk in the park"
+            "catch-22",
+            "facepalm moment",
+            "a bright spark",
+            "stomping ground"
           ],
-          "correctAnswer": "fireworks"
+          "correctAnswer": "catch-22"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181224-meaning",
-          "title": "What does “have all your Christmases come at once” mean in the episode?",
+          "name": "ep-180604-meaning",
+          "title": "What does “let the dust settle” mean?",
           "isRequired": true,
           "choices": [
-            "have no evidence or justification for your position",
-            "mock someone sharply, often in a humorous way",
-            "experience several wonderful things at the same time",
-            "react quickly and effectively to an unexpected situation"
+            "wait for a disturbance or dispute to calm down",
+            "insensitive to how other people feel about a situation",
+            "try to get away with something unreasonable or dishonest",
+            "that unpleasant outcome should help you learn a lesson"
           ],
-          "correctAnswer": "experience several wonderful things at the same time"
+          "correctAnswer": "wait for a disturbance or dispute to calm down"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180507-context",
-          "title": "What does “small change” mean in this example? “Where I sit on the plane is small change to me, as long as we arrive on time.”",
+          "name": "ep-180528-meaning",
+          "title": "What does “nothing to shout about” mean?",
           "isRequired": true,
           "choices": [
-            "something trivial compared with something else",
-            "a person who is forgetful or disorganised",
-            "a badly done piece of work",
-            "a suffix meaning approximately or somewhat"
+            "nothing especially good or impressive",
+            "a very talented young person",
+            "an inexperienced person or beginner",
+            "an additional skill or ability"
           ],
-          "correctAnswer": "something trivial compared with something else"
+          "correctAnswer": "nothing especially good or impressive"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181217-meaning",
-          "title": "What does “it's the thought that counts” mean in the episode?",
+          "name": "ep-180521-meaning",
+          "title": "Which expression has this meaning? “avoid restarting an old argument or problem”",
           "isRequired": true,
           "choices": [
-            "someone who is often present in a particular place or setting",
-            "the amount of plastic an individual or activity uses or discards",
-            "the care behind a gift matters more than the gift itself",
-            "people whose paths briefly cross without much opportunity to connect"
+            "let loose",
+            "let sleeping dogs lie",
+            "let the dust settle",
+            "let something slide"
           ],
-          "correctAnswer": "the care behind a gift matters more than the gift itself"
+          "correctAnswer": "let sleeping dogs lie"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181210-meaning",
-          "title": "Which expression has this meaning? “a break from using digital devices”",
+          "name": "ep-180514-meaning",
+          "title": "What does “bleed someone dry” mean?",
           "isRequired": true,
           "choices": [
-            "lo and behold",
-            "digital detox",
-            "fib",
-            "-core"
+            "admit that something you said was wrong",
+            "take all of someone's money or resources",
+            "make someone or a place well known",
+            "accept a disadvantage to help your group"
           ],
-          "correctAnswer": "digital detox"
+          "correctAnswer": "take all of someone's money or resources"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180430-context",
-          "title": "Which expression completes this example? “You lent some money to Dan and he didn't pay you back – ____!” Hint — that unpleasant outcome should help you learn a lesson.",
+          "name": "ep-180507-meaning",
+          "title": "What does “small change” mean?",
           "isRequired": true,
           "choices": [
-            "throw ideas at the wall",
-            "easier said than done",
-            "that'll teach you",
-            "come full circle"
+            "a very long time",
+            "the pressure is on",
+            "an unrealistic fantasy world",
+            "something trivial or insignificant"
           ],
-          "correctAnswer": "that'll teach you"
+          "correctAnswer": "something trivial or insignificant"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181203-meaning",
-          "title": "What does “it leaves a bad taste in your mouth” mean in the episode?",
+          "name": "ep-180430-meaning",
+          "title": "Which expression has this meaning? “that unpleasant outcome should help you learn a lesson”",
           "isRequired": true,
           "choices": [
-            "I don't know or understand the answer",
-            "even capable people make mistakes or have bad luck",
-            "it is a normal part of the situation or job",
-            "it creates a lingering unpleasant feeling or impression"
+            "tone deaf",
+            "step into the shoes",
+            "muddle along",
+            "that'll teach you!"
           ],
-          "correctAnswer": "it creates a lingering unpleasant feeling or impression"
+          "correctAnswer": "that'll teach you!"
         }
       ]
     }

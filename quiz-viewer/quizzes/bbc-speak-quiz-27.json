@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 27 (2020)",
-  "description": "Choose one answer per question. Episodes from 2020.",
+  "title": "The English We Speak — Quiz 27 (2022)",
+  "description": "Choose one answer per question. Vocabulary from 2022.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-200803-meaning",
-          "title": "Which expression has this meaning? “publicly rejected or boycotted for something deemed unacceptable”",
+          "name": "ep-220912-meaning",
+          "title": "Which expression has this meaning? “partly yes and partly no”",
           "isRequired": true,
           "choices": [
-            "up to my eyes in",
-            "living in a bubble",
-            "mental gymnastics",
-            "cancelled"
+            "not half",
+            "skew-whiff",
+            "no cap",
+            "yes and no"
           ],
-          "correctAnswer": "cancelled"
+          "correctAnswer": "yes and no"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200406-context",
-          "title": "What does “running on fumes” mean in this example? “I was running on fumes yesterday. I couldn't concentrate in the meeting.”",
+          "name": "ep-220905-meaning",
+          "title": "What does “eat your words” mean?",
           "isRequired": true,
           "choices": [
-            "continuing with almost no energy or resources left",
-            "gradually and systematically, one part at a time",
-            "bring an activity or discussion to an end",
-            "pursuing the wrong explanation or course of action"
+            "persuade someone to help or join in",
+            "talk at length about something, often boringly",
+            "avoid socialising or sharing much about yourself",
+            "admit that something you said was wrong"
           ],
-          "correctAnswer": "continuing with almost no energy or resources left"
+          "correctAnswer": "admit that something you said was wrong"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200727-meaning",
-          "title": "What does “new normal” mean in the episode?",
+          "name": "ep-220829-meaning",
+          "title": "What does “bug someone” mean?",
           "isRequired": true,
           "choices": [
-            "someone with a great deal of experience",
-            "a person who is forgetful or disorganised",
-            "an appealing quality of liveliness or flavour",
-            "a changed situation that has become usual"
+            "nearby or around",
+            "annoy someone",
+            "hurry up",
+            "perform extremely well"
           ],
-          "correctAnswer": "a changed situation that has become usual"
+          "correctAnswer": "annoy someone"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200720-meaning",
-          "title": "What does “a slippery slope” mean in the episode?",
+          "name": "ep-220822-meaning",
+          "title": "Which expression has this meaning? “without planning or order”",
           "isRequired": true,
           "choices": [
-            "a gesture or remark that ends a performance or argument decisively",
-            "a course of action that can lead to increasingly serious consequences",
-            "an extremely ambitious project with an uncertain chance of success",
-            "a problem in which each solution depends on something the problem prevents"
+            "jog your memory",
+            "on the table",
+            "willy-nilly",
+            "ate"
           ],
-          "correctAnswer": "a course of action that can lead to increasingly serious consequences"
+          "correctAnswer": "willy-nilly"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200309-context",
-          "title": "Which expression completes this example? “We've been at work all day, let's all have some fun and not ____… please!” Hint — discuss work in a social setting.",
+          "name": "ep-220815-meaning",
+          "title": "What does “gnarly” mean?",
           "isRequired": true,
           "choices": [
-            "talk through your hat",
-            "you do you",
-            "friends in high places",
-            "talk shop"
+            "strictly following the rules",
+            "disorganised or scattered everywhere",
+            "very unpleasant or disgusting",
+            "uninformed about what is happening"
           ],
-          "correctAnswer": "talk shop"
+          "correctAnswer": "very unpleasant or disgusting"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-200713-meaning",
-          "title": "Which expression has this meaning? “make a subtle or indirect criticism”",
+          "name": "ep-220808-meaning",
+          "title": "What does “smash it” mean?",
           "isRequired": true,
           "choices": [
-            "extra",
-            "throw in the towel",
-            "throw shade",
-            "one-up"
+            "respond sharply to criticism",
+            "do extremely well",
+            "exaggerate praise or emotion",
+            "drawn irresistibly towards something"
           ],
-          "correctAnswer": "throw shade"
+          "correctAnswer": "do extremely well"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200706-meaning",
-          "title": "What does “bite the bullet” mean in the episode?",
+          "name": "ep-220801-meaning",
+          "title": "Which expression has this meaning? “something very easy to do”",
           "isRequired": true,
           "choices": [
-            "face a difficult or unpleasant task you have been avoiding",
-            "while something is happening, with little or no advance preparation",
-            "be unable to identify exactly what feels wrong or different",
-            "time off spent doing something similar to your usual work"
+            "a doddle",
+            "a fresh start",
+            "a shock to the system",
+            "a sting in the tail"
           ],
-          "correctAnswer": "face a difficult or unpleasant task you have been avoiding"
+          "correctAnswer": "a doddle"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200217-context",
-          "title": "What does “nomophobia” mean in this example? “My phone is being fixed and I'm feeling quite anxious – maybe I've got nomophobia?!”",
+          "name": "ep-220725-meaning",
+          "title": "What does “it's now or never” mean?",
           "isRequired": true,
           "choices": [
-            "did exactly what the situation called for, often impressively",
-            "suggest different ideas and see which ones people accept",
-            "neither too much nor too little, but just right",
-            "anxiety about being without access to a mobile phone"
+            "I don't believe that explanation",
+            "I understand and you don't need to explain further",
+            "it's excellent, particularly when said about music",
+            "this is your only chance to act"
           ],
-          "correctAnswer": "anxiety about being without access to a mobile phone"
+          "correctAnswer": "this is your only chance to act"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200629-meaning",
-          "title": "What does “blended working” mean in the episode?",
+          "name": "ep-220718-meaning",
+          "title": "What does “happy days” mean?",
           "isRequired": true,
           "choices": [
-            "combining remote work with work at a shared workplace",
-            "in a phase of life focused on travelling",
-            "discovered in the act of doing something wrong",
-            "complicated reasoning used to justify or explain something"
+            "an expression of pleasure when something has gone well",
+            "a disappointing or boring time, or a dull person",
+            "a sceptical reaction to assurances someone may not keep",
+            "the amount of greenhouse-gas emissions linked to an activity"
           ],
-          "correctAnswer": "combining remote work with work at a shared workplace"
+          "correctAnswer": "an expression of pleasure when something has gone well"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200127-context",
-          "title": "Which expression completes this example? “People complain about the ____, but if you earn enough, you can retire at 50!” Hint — a stressful cycle of competition and work.",
+          "name": "ep-220711-meaning",
+          "title": "Which expression has this meaning? “increase your commitment to a position or course of action”",
           "isRequired": true,
           "choices": [
-            "-core",
-            "rat race",
-            "moment of truth",
-            "zing"
+            "double down",
+            "dip your toe into",
+            "come full circle",
+            "take the rough with the smooth"
           ],
-          "correctAnswer": "rat race"
+          "correctAnswer": "double down"
         }
       ]
     }

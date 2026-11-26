@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 21 (2019)",
-  "description": "Choose one answer per question. Episodes from 2019.",
+  "title": "The English We Speak — Quiz 21 (2021)",
+  "description": "Choose one answer per question. Vocabulary from 2021.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-190415-meaning",
-          "title": "What does “give someone the runaround” mean in the episode?",
+          "name": "ep-211108-meaning",
+          "title": "What does “talk through your hat” mean?",
           "isRequired": true,
           "choices": [
-            "get some fresh air or activity to feel refreshed",
-            "to be honest about what I'm about to say",
-            "keep sending someone elsewhere instead of resolving their issue",
-            "be left with the least desirable outcome or task"
+            "meet a series of difficult or inconvenient requirements",
+            "tedious or more trouble than it is worth",
+            "so enjoyable to eat that you want more",
+            "talk nonsense or speak without knowing the facts"
           ],
-          "correctAnswer": "keep sending someone elsewhere instead of resolving their issue"
+          "correctAnswer": "talk nonsense or speak without knowing the facts"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191028-context",
-          "title": "What does “ghosting” mean in this example? “Keiko wanted to break up with her boyfriend but didn't want to upset him. So when he suddenly started ghosting her, she actually felt relieved.”",
+          "name": "ep-211101-meaning",
+          "title": "What does “quote … unquote” mean?",
           "isRequired": true,
           "choices": [
-            "lying unused for a long time",
-            "in a comfortable or favourable position",
-            "underestimate your own ability or value",
-            "suddenly cutting off contact without explanation"
+            "two people with essentially the same traits but different outward styles",
+            "words spoken aloud to mark where a quotation begins and ends",
+            "notice how people feel and adapt your behaviour to the situation",
+            "do something for the experience or the story it will make"
           ],
-          "correctAnswer": "suddenly cutting off contact without explanation"
+          "correctAnswer": "words spoken aloud to mark where a quotation begins and ends"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190408-meaning",
-          "title": "What does “laughing all the way to the bank” mean in the episode?",
+          "name": "ep-211025-meaning",
+          "title": "Which expression has this meaning? “much less good than something else”",
           "isRequired": true,
           "choices": [
-            "experience several wonderful things at the same time",
-            "react quickly and effectively to an unexpected situation",
-            "make a lot of money with apparent ease",
-            "have no evidence or justification for your position"
+            "slow-walk",
+            "not looking too clever",
+            "not a patch on something",
+            "couch surfing"
           ],
-          "correctAnswer": "make a lot of money with apparent ease"
+          "correctAnswer": "not a patch on something"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190401-meaning",
-          "title": "Which expression has this meaning? “you are the one who ends up looking foolish”",
+          "name": "ep-211018-meaning",
+          "title": "What does “no cap” mean?",
           "isRequired": true,
           "choices": [
-            "say less",
-            "it won't wash",
-            "it beats me",
-            "the joke is on you"
+            "definitely or very much so",
+            "crooked or out of alignment",
+            "disorganised or scattered everywhere",
+            "honestly, without lying or exaggerating"
           ],
-          "correctAnswer": "the joke is on you"
+          "correctAnswer": "honestly, without lying or exaggerating"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191021-context",
-          "title": "What does “slow TV” mean in this example? “Michala's company specialises in making slow TV. She says business is great right now!”",
+          "name": "ep-211011-meaning",
+          "title": "What does “moreish” mean?",
           "isRequired": true,
           "choices": [
-            "discovered in the act of doing something wrong",
-            "very large collections of data that can be analysed for patterns",
-            "identifying people who may have been exposed to an infection",
-            "programming that shows ordinary or slow events over a long period"
+            "communicate in a way someone understands or relates to",
+            "allow someone to do things independently without supervision",
+            "so enjoyable to eat that you want more",
+            "select only the most favourable or useful items"
           ],
-          "correctAnswer": "programming that shows ordinary or slow events over a long period"
+          "correctAnswer": "so enjoyable to eat that you want more"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-190325-meaning",
-          "title": "What does “keep a lid on it” mean in the episode?",
+          "name": "ep-211004-meaning",
+          "title": "Which expression has this meaning? “someone celebrated for their achievements while still alive”",
           "isRequired": true,
           "choices": [
-            "assume something is true or certain",
-            "organise yourself and start behaving more effectively",
-            "keep something secret or under control",
-            "enthusiastic about or supportive of something"
+            "a taste of your own medicine",
+            "a hunch",
+            "a blow",
+            "a legend in one's lifetime"
           ],
-          "correctAnswer": "keep something secret or under control"
+          "correctAnswer": "a legend in one's lifetime"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191014-context",
-          "title": "What does “tiger mother” mean in this example? “I never got to relax as a child. My tiger mother had me up at 7am practising the violin every Saturday and Sunday.”",
+          "name": "ep-210927-meaning",
+          "title": "What does “live rent-free in one's head” mean?",
           "isRequired": true,
           "choices": [
-            "a day when you feel or look below your best",
-            "a highly demanding parent who pushes a child to succeed",
-            "a humorous way to refer to laughter or amusement online",
-            "the amount of plastic an individual or activity uses or discards"
+            "reduce the level or intensity of something",
+            "slow or stop an activity or process",
+            "stay in someone's thoughts without any effort",
+            "talk about a subject for too long"
           ],
-          "correctAnswer": "a highly demanding parent who pushes a child to succeed"
+          "correctAnswer": "stay in someone's thoughts without any effort"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190318-meaning",
-          "title": "What does “pull the wool over someone's eyes” mean in the episode?",
+          "name": "ep-210920-meaning",
+          "title": "What does “now you're talking” mean?",
           "isRequired": true,
           "choices": [
-            "deceive someone",
-            "stop talking",
-            "hurry up",
-            "do extremely well"
+            "it won't be believed or accepted",
+            "I am in the same situation as you",
+            "that's a much better idea or suggestion",
+            "you are the one who ends up looking foolish"
           ],
-          "correctAnswer": "deceive someone"
+          "correctAnswer": "that's a much better idea or suggestion"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190311-meaning",
-          "title": "Which expression has this meaning? “accept the bad parts of life along with the good”",
+          "name": "ep-210913-meaning",
+          "title": "Which expression has this meaning? “has an unusually strong or distinctive emotional effect”",
           "isRequired": true,
           "choices": [
-            "take the biscuit",
-            "take the rough with the smooth",
-            "take it as a given",
-            "take the plunge"
+            "make a song and dance about something",
+            "onto something",
+            "no leg to stand on",
+            "hits different"
           ],
-          "correctAnswer": "take the rough with the smooth"
+          "correctAnswer": "hits different"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191007-context",
-          "title": "What does “buzzkill” mean in this example? “My holiday was amazing, but on the way back my plane was delayed for over six hours. That was a major buzzkill!”",
+          "name": "ep-210906-meaning",
+          "title": "What does “extra” mean?",
           "isRequired": true,
           "choices": [
-            "a temporary leave of absence from work",
-            "a momentary inability to think or remember",
-            "someone or something that spoils the fun",
-            "an extremely high level of excitement or activity"
+            "over the top or unnecessarily dramatic",
+            "enthusiastic about or supportive of something",
+            "beyond the usual range or level",
+            "easy to consume in short pieces"
           ],
-          "correctAnswer": "someone or something that spoils the fun"
+          "correctAnswer": "over the top or unnecessarily dramatic"
         }
       ]
     }

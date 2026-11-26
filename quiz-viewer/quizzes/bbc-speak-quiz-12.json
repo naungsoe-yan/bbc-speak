@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 12 (2018)",
-  "description": "Choose one answer per question. Episodes from 2018.",
+  "title": "The English We Speak — Quiz 12 (2019)",
+  "description": "Choose one answer per question. Vocabulary from 2019.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180521-meaning",
-          "title": "Which expression has this meaning? “avoid restarting an old argument or problem”",
+          "name": "ep-190722-meaning",
+          "title": "What does “milk it” mean?",
           "isRequired": true,
           "choices": [
-            "let loose",
-            "let sleeping dogs lie",
-            "let the dust settle",
-            "let something slide"
+            "try to get away with something unreasonable or dishonest",
+            "take as much advantage of a situation as possible",
+            "aware of a secret or participating in a plan",
+            "speak confidently as if you know how to do something"
           ],
-          "correctAnswer": "let sleeping dogs lie"
+          "correctAnswer": "take as much advantage of a situation as possible"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181126-context",
-          "title": "What does “pea-souper” mean in this example? “It looks like our flight is delayed until this pea-souper clears.”",
+          "name": "ep-190715-meaning",
+          "title": "Which expression has this meaning? “select only the most favourable or useful items”",
           "isRequired": true,
           "choices": [
-            "slightly annoyed or offended",
-            "working hard on something",
-            "very thick fog",
-            "exciting and excellent"
+            "no leg to stand on",
+            "cherry-pick",
+            "leave to one's own devices",
+            "have in your locker"
           ],
-          "correctAnswer": "very thick fog"
+          "correctAnswer": "cherry-pick"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180514-meaning",
-          "title": "What does “bleed someone dry” mean in the episode?",
+          "name": "ep-190708-meaning",
+          "title": "What does “fight tooth and nail” mean?",
           "isRequired": true,
           "choices": [
-            "admit that something you said was wrong",
-            "take all of someone's money or resources",
-            "make someone or a place well known",
-            "accept a disadvantage to help your group"
+            "about to experience something enjoyable",
+            "fight with every effort available",
+            "light conversation about everyday subjects",
+            "send a brief electronic message"
           ],
-          "correctAnswer": "take all of someone's money or resources"
+          "correctAnswer": "fight with every effort available"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180507-meaning",
-          "title": "What does “small change” mean in the episode?",
+          "name": "ep-190701-meaning",
+          "title": "What does “it's a small world” mean?",
           "isRequired": true,
           "choices": [
-            "a very long time",
-            "the pressure is on",
-            "an unrealistic fantasy world",
-            "something trivial or insignificant"
+            "the person or thing you usually rely on",
+            "a remark when an unexpected connection turns up",
+            "a person paid for doing very small tasks",
+            "the situation is becoming more complicated or intriguing"
           ],
-          "correctAnswer": "something trivial or insignificant"
+          "correctAnswer": "a remark when an unexpected connection turns up"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181112-context",
-          "title": "What does “a walk in the park” mean in this example? “I've been studying for so long, this exam should be a walk in the park.”",
+          "name": "ep-190624-meaning",
+          "title": "Which expression has this meaning? “disappear suddenly without a trace”",
           "isRequired": true,
           "choices": [
-            "an inexperienced person or beginner",
-            "a very good beginning",
-            "someone regarded as overly sensitive",
-            "something easy to do"
+            "rinse repeat",
+            "vanish into thin air",
+            "around the clock",
+            "throw in the towel"
           ],
-          "correctAnswer": "something easy to do"
+          "correctAnswer": "vanish into thin air"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180430-meaning",
-          "title": "Which expression has this meaning? “that unpleasant outcome should help you learn a lesson”",
+          "name": "ep-190617-meaning",
+          "title": "What does “get the short straw” mean?",
           "isRequired": true,
           "choices": [
-            "tone deaf",
-            "step into the shoes",
-            "muddle along",
-            "that'll teach you!"
+            "what you first said was already enough to convince me",
+            "be left with the least desirable outcome or task",
+            "suggest different ideas and see which ones people accept",
+            "pleasure at not having to take part in something"
           ],
-          "correctAnswer": "that'll teach you!"
+          "correctAnswer": "be left with the least desirable outcome or task"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181105-context",
-          "title": "What does “dumbphone” mean in this example? “I'm sick of being bullied by my smartphone. I'm going to join the dumbphone revolution!”",
+          "name": "ep-190610-meaning",
+          "title": "What does “soft skills” mean?",
           "isRequired": true,
           "choices": [
-            "a basic mobile phone with few features",
-            "something so familiar that it feels automatic",
-            "someone or something that spoils the fun",
-            "a suffix meaning approximately or somewhat"
+            "has an unusually strong or distinctive emotional effect",
+            "interpersonal abilities such as communication and teamwork",
+            "all the details of how something works",
+            "talk about a subject for too long"
           ],
-          "correctAnswer": "a basic mobile phone with few features"
+          "correctAnswer": "interpersonal abilities such as communication and teamwork"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180423-meaning",
-          "title": "What does “an old hand” mean in the episode?",
+          "name": "ep-190603-meaning",
+          "title": "Which expression has this meaning? “a sarcastic way to say you are unimpressed, or a matter of importance”",
           "isRequired": true,
           "choices": [
-            "an attractive quality of energy or style",
-            "something with both good and bad parts",
-            "an unpleasant thing that is nevertheless needed",
-            "someone with a great deal of experience"
+            "a slippery slope",
+            "pot luck",
+            "big deal",
+            "facepalm moment"
           ],
-          "correctAnswer": "someone with a great deal of experience"
+          "correctAnswer": "big deal"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180416-meaning",
-          "title": "What does “out of the loop” mean in the episode?",
+          "name": "ep-190527-meaning",
+          "title": "What does “clever clogs” mean?",
           "isRequired": true,
           "choices": [
-            "uninformed about what is happening",
-            "crooked or out of alignment",
-            "underestimate your own ability or value",
-            "exactly or directly in a place"
+            "an expression of disbelief or of certainty that something will not happen",
+            "a course of action that can lead to increasingly serious consequences",
+            "a person who annoys others by showing off how clever they are",
+            "a polite interruption or a reaction to something surprising or rude"
           ],
-          "correctAnswer": "uninformed about what is happening"
+          "correctAnswer": "a person who annoys others by showing off how clever they are"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181008-context",
-          "title": "What does “skew-whiff” mean in this example? “This table is skew-whiff. One of the legs must be too short.”",
+          "name": "ep-190520-meaning",
+          "title": "What does “couch surfing” mean?",
           "isRequired": true,
           "choices": [
-            "very unlikely to happen",
-            "crooked or out of alignment",
-            "including the faults and imperfections",
-            "compulsively scrolling through bad news"
+            "perfectly styled or looking just right",
+            "staying temporarily in other people's homes",
+            "everything available, including all the extras",
+            "in a comfortable or favourable position"
           ],
-          "correctAnswer": "crooked or out of alignment"
+          "correctAnswer": "staying temporarily in other people's homes"
         }
       ]
     }

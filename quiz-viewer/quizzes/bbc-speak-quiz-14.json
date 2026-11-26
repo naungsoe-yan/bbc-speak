@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 14 (2018)",
-  "description": "Choose one answer per question. Episodes from 2018.",
+  "title": "The English We Speak — Quiz 14 (2019)",
+  "description": "Choose one answer per question. Vocabulary from 2019.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180806-context",
-          "title": "What does “ping” mean in this example? “I'll ping you over the address of the party and hopefully I'll see you there later.”",
+          "name": "ep-190304-meaning",
+          "title": "What does “hard-nosed” mean?",
           "isRequired": true,
           "choices": [
-            "send a brief electronic message",
-            "persuade someone who is reluctant",
-            "cheerful and free from worry",
-            "wait patiently for an opportunity"
+            "tough and practical",
+            "invent or devise a plan",
+            "mistaken or inaccurate",
+            "sulky or bad-tempered"
           ],
-          "correctAnswer": "send a brief electronic message"
+          "correctAnswer": "tough and practical"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180219-meaning",
-          "title": "What does “whizz-kid” mean in the episode?",
+          "name": "ep-190225-meaning",
+          "title": "What does “have a soft spot” mean?",
           "isRequired": true,
           "choices": [
-            "an additional skill or ability",
-            "a very talented young person",
+            "feel particular affection for someone or something",
+            "be unsure what to say or do",
+            "that is your responsibility or your fault",
+            "take a casual interest in an activity"
+          ],
+          "correctAnswer": "feel particular affection for someone or something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190218-meaning",
+          "title": "Which expression has this meaning? “make more fuss about something than it deserves”",
+          "isRequired": true,
+          "choices": [
+            "talk through your hat",
+            "make a song and dance about something",
+            "make a pig's ear of something",
+            "rub it in"
+          ],
+          "correctAnswer": "make a song and dance about something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190211-meaning",
+          "title": "What does “giant killer” mean?",
+          "isRequired": true,
+          "choices": [
+            "the same unpleasant treatment you have given others",
+            "an expression of pleasure when something has gone well",
+            "a remark when an unexpected connection turns up",
+            "a competitor who defeats a much stronger opponent"
+          ],
+          "correctAnswer": "a competitor who defeats a much stronger opponent"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190204-meaning",
+          "title": "What does “a shock to the system” mean?",
+          "isRequired": true,
+          "choices": [
+            "everyone is needed to help",
             "the contrasting aspect of a situation",
-            "a demanding or difficult request"
+            "an inexperienced person or beginner",
+            "an unexpectedly upsetting or unsettling experience"
           ],
-          "correctAnswer": "a very talented young person"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-180212-meaning",
-          "title": "What does “the best of both worlds” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "the amount of greenhouse-gas emissions linked to an activity",
-            "someone who uses discarded goods or food to avoid waste",
-            "a difficult task that requires a lot of effort",
-            "the advantages of two different situations at the same time"
-          ],
-          "correctAnswer": "the advantages of two different situations at the same time"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-180716-context",
-          "title": "What does “a necessary evil” mean in this example? “For me, exams are a necessary evil – you have to do them to get a place at university.”",
-          "isRequired": true,
-          "choices": [
-            "a momentary inability to think or remember",
-            "an unpleasant thing that is nevertheless needed",
-            "a suffix naming a style or aesthetic",
-            "an odd but fairly harmless personal trait"
-          ],
-          "correctAnswer": "an unpleasant thing that is nevertheless needed"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-180205-meaning",
-          "title": "Which expression has this meaning? “extremely lazy”",
-          "isRequired": true,
-          "choices": [
-            "as sick as a parrot",
-            "miffed",
-            "bone idle",
-            "telling porkies"
-          ],
-          "correctAnswer": "bone idle"
+          "correctAnswer": "an unexpectedly upsetting or unsettling experience"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180709-context",
-          "title": "What does “if the cap fits” mean in this example? “You say your teacher thinks you're lazy because you never do your homework? Well, if the cap fits!”",
+          "name": "ep-190128-meaning",
+          "title": "Which expression has this meaning? “from one place or person to another, often without success”",
           "isRequired": true,
           "choices": [
-            "focus completely on what you need to do",
-            "make a lot of money with apparent ease",
-            "causes a strong feeling of disgust or discomfort",
-            "if the description applies to you, accept it"
+            "gatekeep",
+            "blow the cobwebs away",
+            "from pillar to post",
+            "try it on"
           ],
-          "correctAnswer": "if the description applies to you, accept it"
+          "correctAnswer": "from pillar to post"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180129-meaning",
-          "title": "What does “cut a long story short” mean in the episode?",
+          "name": "ep-190121-meaning",
+          "title": "What does “small talk” mean?",
           "isRequired": true,
           "choices": [
-            "delay or postpone something until a later date",
-            "give only the main points of a story",
-            "guide someone through a process step by step",
-            "have a skill or resource available to use"
+            "persuade someone who is reluctant",
+            "disappear suddenly without a trace",
+            "light conversation about everyday subjects",
+            "do what feels right for you"
           ],
-          "correctAnswer": "give only the main points of a story"
+          "correctAnswer": "light conversation about everyday subjects"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180122-meaning",
-          "title": "What does “just the ticket” mean in the episode?",
+          "name": "ep-190114-meaning",
+          "title": "What does “a bright spark” mean?",
           "isRequired": true,
           "choices": [
-            "shocked or very surprised",
-            "looking or feeling unwell",
-            "very unlikely to happen",
-            "exactly what is needed"
+            "the advantages of two different situations at the same time",
+            "a gesture or remark that ends a performance or argument decisively",
+            "a warning that an important plot detail is about to be revealed",
+            "a clever person, or sarcastically someone who had an unwise idea"
           ],
-          "correctAnswer": "exactly what is needed"
+          "correctAnswer": "a clever person, or sarcastically someone who had an unwise idea"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180702-context",
-          "title": "Which expression completes this example? “It was me who lost the car keys – ____ – I'm sure they'll turn up somewhere.” Hint — my mistake.",
+          "name": "ep-190107-meaning",
+          "title": "Which expression has this meaning? “become easy from this point onward, or get steadily worse”",
           "isRequired": true,
           "choices": [
-            "zip it!",
-            "pull the wool over someone's eyes",
-            "my bad",
-            "win hands down"
+            "kiss something goodbye",
+            "take the biscuit",
+            "be in with a shout",
+            "be all downhill"
           ],
-          "correctAnswer": "my bad"
+          "correctAnswer": "be all downhill"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180115-meaning",
-          "title": "Which expression has this meaning? “fear of missing an enjoyable or important experience”",
+          "name": "ep-190820-meaning",
+          "title": "What does “take the biscuit” mean?",
           "isRequired": true,
           "choices": [
-            "make a song and dance about something",
-            "sound out",
-            "hits different",
-            "FOMO"
+            "put more effort or force into what you are doing",
+            "accept that you will lose something or cannot have it",
+            "be the most surprising or unreasonable example of its kind",
+            "accept the bad parts of life along with the good"
           ],
-          "correctAnswer": "FOMO"
+          "correctAnswer": "be the most surprising or unreasonable example of its kind"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "title": "The English We Speak — Quiz 08 (2018)",
-  "description": "Choose one answer per question. Episodes from 2018.",
+  "description": "Choose one answer per question. Vocabulary from 2018.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-181126-meaning",
-          "title": "What does “pea-souper” mean in the episode?",
+          "name": "ep-180423-meaning",
+          "title": "What does “an old hand” mean?",
           "isRequired": true,
           "choices": [
-            "unacceptable or inappropriate",
-            "strictly following the rules",
-            "extremely good or impressive",
-            "very thick fog"
-          ],
-          "correctAnswer": "very thick fog"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-180423-context",
-          "title": "What does “an old hand” mean in this example? “Miguel is an old hand at map reading, so let's make him the leader on our mountain trek.”",
-          "isRequired": true,
-          "choices": [
-            "someone with a great deal of experience",
             "an attractive quality of energy or style",
-            "something so familiar that it feels automatic",
-            "a reminder that you only live once"
+            "something with both good and bad parts",
+            "an unpleasant thing that is nevertheless needed",
+            "someone with a great deal of experience"
           ],
           "correctAnswer": "someone with a great deal of experience"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181119-meaning",
-          "title": "Which expression has this meaning? “give up and admit defeat”",
+          "name": "ep-180416-meaning",
+          "title": "What does “out of the loop” mean?",
           "isRequired": true,
           "choices": [
-            "take the wheel",
-            "fight tooth and nail",
-            "throw shade",
-            "throw in the towel"
-          ],
-          "correctAnswer": "throw in the towel"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-180416-context",
-          "title": "What does “out of the loop” mean in this example? “I've been out of the loop since I went on holiday. I didn't know Geeta and Bilal had got engaged!”",
-          "isRequired": true,
-          "choices": [
-            "compulsively scrolling through bad news",
-            "honestly, without lying or exaggerating",
             "uninformed about what is happening",
-            "exactly right for the situation"
+            "crooked or out of alignment",
+            "underestimate your own ability or value",
+            "exactly or directly in a place"
           ],
           "correctAnswer": "uninformed about what is happening"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181112-meaning",
-          "title": "What does “a walk in the park” mean in the episode?",
+          "name": "ep-180409-meaning",
+          "title": "Which expression has this meaning? “keep reminding someone of an embarrassing or upsetting fact”",
           "isRequired": true,
           "choices": [
-            "a very poor memory",
-            "a very talented young person",
-            "nothing particularly impressive",
-            "something easy to do"
+            "not gonna lie",
+            "rub it in",
+            "have a lot of plates spinning",
+            "blow the cobwebs away"
           ],
-          "correctAnswer": "something easy to do"
+          "correctAnswer": "rub it in"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180402-meaning",
+          "title": "What does “smombie” mean?",
+          "isRequired": true,
+          "choices": [
+            "someone whose work provides an essential service",
+            "an unpleasant thing that is nevertheless needed",
+            "someone who walks distracted by a smartphone",
+            "an odd but fairly harmless personal trait"
+          ],
+          "correctAnswer": "someone who walks distracted by a smartphone"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180326-meaning",
+          "title": "What does “freegan” mean?",
+          "isRequired": true,
+          "choices": [
+            "someone who uses discarded goods or food to avoid waste",
+            "a highly demanding parent who pushes a child to succeed",
+            "a confident remark that may soon turn out to be wrong",
+            "a state of intense, effortless concentration on a task"
+          ],
+          "correctAnswer": "someone who uses discarded goods or food to avoid waste"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-181105-meaning",
-          "title": "What does “dumbphone” mean in the episode?",
+          "name": "ep-180319-meaning",
+          "title": "Which expression has this meaning? “pursuing the wrong explanation or course of action”",
           "isRequired": true,
           "choices": [
-            "a changed situation that has become usual",
-            "a basic mobile phone with few features",
-            "an expression of admiration or congratulations",
-            "a small gift or token of appreciation"
+            "in my travel era",
+            "living in a bubble",
+            "barking up the wrong tree",
+            "salty"
           ],
-          "correctAnswer": "a basic mobile phone with few features"
+          "correctAnswer": "barking up the wrong tree"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180409-context",
-          "title": "Which expression completes this example? “Don't ____. I know you beat me at tennis but you don't have to keep mentioning the score.” Hint — keep reminding someone of an embarrassing or upsetting fact.",
+          "name": "ep-180312-meaning",
+          "title": "What does “cloud cuckoo land” mean?",
           "isRequired": true,
           "choices": [
-            "productivity theatre",
-            "sack something off",
-            "curry favour",
-            "rub it in"
+            "something very easy to do",
+            "a very poor memory",
+            "an unrealistic fantasy world",
+            "something that especially annoys you"
           ],
-          "correctAnswer": "rub it in"
+          "correctAnswer": "an unrealistic fantasy world"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181029-meaning",
-          "title": "Which expression has this meaning? “absolutely not”",
+          "name": "ep-180305-meaning",
+          "title": "What does “a taste of your own medicine” mean?",
           "isRequired": true,
           "choices": [
-            "no fear",
-            "as sick as a parrot",
-            "no cap",
-            "a million to one"
+            "the situation is becoming more complicated or intriguing",
+            "a reminder that you only live once",
+            "something with both good and bad parts",
+            "the same unpleasant treatment you have given others"
           ],
-          "correctAnswer": "no fear"
+          "correctAnswer": "the same unpleasant treatment you have given others"
         },
         {
           "type": "radiogroup",
-          "name": "ep-181022-meaning",
-          "title": "What does “something to chew on” mean in the episode?",
+          "name": "ep-180226-meaning",
+          "title": "Which expression has this meaning? “cheerful and free from worry”",
           "isRequired": true,
           "choices": [
-            "something trivial or insignificant",
-            "something worth thinking about",
-            "a very long time",
-            "nothing especially good or impressive"
+            "left, right, and centre",
+            "give us a bell",
+            "vanish into thin air",
+            "happy-go-lucky"
           ],
-          "correctAnswer": "something worth thinking about"
+          "correctAnswer": "happy-go-lucky"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180326-context",
-          "title": "What does “freegan” mean in this example? “Thrown away food isn't rubbish, it's free food! That's why I'm a freegan.”",
+          "name": "ep-180219-meaning",
+          "title": "What does “whizz-kid” mean?",
           "isRequired": true,
           "choices": [
-            "someone who uses discarded goods or food to avoid waste",
-            "a highly demanding parent who pushes a child to succeed",
-            "someone working directly where a difficult situation is taking place",
-            "the feeling or atmosphere of a person or place"
+            "an additional skill or ability",
+            "a very talented young person",
+            "the contrasting aspect of a situation",
+            "a demanding or difficult request"
           ],
-          "correctAnswer": "someone who uses discarded goods or food to avoid waste"
+          "correctAnswer": "a very talented young person"
         }
       ]
     }

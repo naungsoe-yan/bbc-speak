@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 24 (2020)",
-  "description": "Choose one answer per question. Episodes from 2020.",
+  "title": "The English We Speak — Quiz 24 (2021)",
+  "description": "Choose one answer per question. Vocabulary from 2021.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-201214-meaning",
-          "title": "What does “on fleek” mean in the episode?",
+          "name": "ep-210412-meaning",
+          "title": "What does “have a lot of plates spinning” mean?",
           "isRequired": true,
           "choices": [
-            "exactly or directly in a place",
-            "perfectly styled or looking just right",
-            "much less good than something else",
-            "confused and unsure what to do"
+            "return to a point similar to where things began",
+            "did exactly what the situation called for, often impressively",
+            "manage many activities or responsibilities at the same time",
+            "communicate in a way someone understands or relates to"
           ],
-          "correctAnswer": "perfectly styled or looking just right"
+          "correctAnswer": "manage many activities or responsibilities at the same time"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201207-meaning",
-          "title": "Which expression has this meaning? “identifying people who may have been exposed to an infection”",
+          "name": "ep-210405-meaning",
+          "title": "What does “pizzazz” mean?",
           "isRequired": true,
           "choices": [
-            "slow TV",
-            "contact tracing",
-            "running on fumes",
-            "flexing"
+            "a feeling something is true without clear proof",
+            "an unexpectedly upsetting or unsettling experience",
+            "an attractive quality of energy or style",
+            "a changed situation that has become usual"
           ],
-          "correctAnswer": "contact tracing"
+          "correctAnswer": "an attractive quality of energy or style"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200706-context",
-          "title": "What does “bite the bullet” mean in this example? “If I'm going to get fit, I'll have to bite the bullet and start going to the gym. Urghh!”",
+          "name": "ep-210329-meaning",
+          "title": "Which expression has this meaning? “extra energy, strength or impact”",
           "isRequired": true,
           "choices": [
-            "keep reminding someone of an embarrassing or upsetting fact",
-            "put more effort or force into what you are doing",
-            "accept that you will lose something or cannot have it",
-            "face a difficult or unpleasant task you have been avoiding"
+            "mind your Ps and Qs",
+            "feast your eyes",
+            "around the clock",
+            "oomph"
           ],
-          "correctAnswer": "face a difficult or unpleasant task you have been avoiding"
+          "correctAnswer": "oomph"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201130-meaning",
-          "title": "What does “key worker” mean in the episode?",
+          "name": "ep-210322-meaning",
+          "title": "What does “snap up” mean?",
           "isRequired": true,
           "choices": [
-            "a reminder that you only live once",
-            "a suffix naming a style or aesthetic",
-            "a slang intensifier meaning very or completely",
-            "someone whose work provides an essential service"
+            "buy or take something quickly before others get it",
+            "minor difficulties at the beginning of a new project",
+            "decide not to act on a mistake or offence",
+            "neither too much nor too little, but just right"
           ],
-          "correctAnswer": "someone whose work provides an essential service"
+          "correctAnswer": "buy or take something quickly before others get it"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201123-meaning",
-          "title": "What does “sharenting” mean in the episode?",
+          "name": "ep-210315-meaning",
+          "title": "What does “nothingburger” mean?",
           "isRequired": true,
           "choices": [
-            "interfere with someone's responsibilities or offend them",
-            "interpersonal abilities such as communication and teamwork",
-            "take all of someone's money or resources",
-            "parents sharing details about their children online"
+            "the same solution or approach is intended to suit everyone",
+            "a phrase that can express annoyance when said sarcastically",
+            "something presented as important that turns out to be insignificant",
+            "the amount of greenhouse-gas emissions linked to an activity"
           ],
-          "correctAnswer": "parents sharing details about their children online"
+          "correctAnswer": "something presented as important that turns out to be insignificant"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-200629-context",
-          "title": "What does “blended working” mean in this example? “New technology has helped me with blended working. I can now do many of my tasks at home.”",
+          "name": "ep-210308-meaning",
+          "title": "Which expression has this meaning? “extremely good or impressive”",
           "isRequired": true,
           "choices": [
-            "in a phase of life focused on travelling",
-            "complicated reasoning used to justify or explain something",
-            "combining remote work with work at a shared workplace",
-            "having your message read without receiving a reply"
+            "all over the shop",
+            "awesomesauce",
+            "on point",
+            "slow-walk"
           ],
-          "correctAnswer": "combining remote work with work at a shared workplace"
+          "correctAnswer": "awesomesauce"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201116-meaning",
-          "title": "Which expression has this meaning? “the amount of plastic an individual or activity uses or discards”",
+          "name": "ep-210301-meaning",
+          "title": "What does “clout” mean?",
           "isRequired": true,
           "choices": [
-            "skeleton crew",
-            "plastic footprint",
-            "catch-22",
-            "a bright spark"
+            "basic and ordinary",
+            "leave in a hurry",
+            "high and low points",
+            "influence, power or status"
           ],
-          "correctAnswer": "plastic footprint"
+          "correctAnswer": "influence, power or status"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200622-context",
-          "title": "What does “JOMO” mean in this example? “Climbing a mountain and not checking my emails was pure JOMO.”",
+          "name": "ep-210222-meaning",
+          "title": "What does “GOAT” mean?",
           "isRequired": true,
           "choices": [
-            "mock someone sharply, often in a humorous way",
-            "manage many activities or responsibilities at the same time",
-            "try something on a small scale for the first time",
-            "pleasure at not having to take part in something"
+            "the greatest of all time",
+            "a very poor memory",
+            "an issue that prevents agreement",
+            "a very good beginning"
           ],
-          "correctAnswer": "pleasure at not having to take part in something"
+          "correctAnswer": "the greatest of all time"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201109-meaning",
-          "title": "What does “spoiler alert!” mean in the episode?",
+          "name": "ep-210215-meaning",
+          "title": "Which expression has this meaning? “a trip that combines work and a holiday”",
           "isRequired": true,
           "choices": [
-            "the amount of plastic an individual or activity uses or discards",
-            "a warning that an important plot detail is about to be revealed",
-            "a place where you often spend time or used to spend time",
-            "someone who is often present in a particular place or setting"
+            "neck of the woods",
+            "workation",
+            "it's a small world",
+            "go-to"
           ],
-          "correctAnswer": "a warning that an important plot detail is about to be revealed"
+          "correctAnswer": "workation"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201102-meaning",
-          "title": "What does “listicle” mean in the episode?",
+          "name": "ep-210208-meaning",
+          "title": "What does “moonshot” mean?",
           "isRequired": true,
           "choices": [
-            "a badly done piece of work",
-            "an exclamation of shock or alarm",
-            "a break from using digital devices",
-            "an article presented as a list"
+            "something presented as important that turns out to be insignificant",
+            "a determined expression that shows you are ready to compete",
+            "people whose paths briefly cross without much opportunity to connect",
+            "an extremely ambitious project with an uncertain chance of success"
           ],
-          "correctAnswer": "an article presented as a list"
+          "correctAnswer": "an extremely ambitious project with an uncertain chance of success"
         }
       ]
     }

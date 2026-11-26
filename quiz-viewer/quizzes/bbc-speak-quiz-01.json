@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 01 (2017)",
+  "description": "Choose one answer per question. Vocabulary from 2017.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-171225-list",
+          "title": "‘We packed a tent, sleeping bags, a torch, ____.’ Which phrase suggests that we packed other similar things?",
+          "isRequired": true,
+          "choices": [
+            "in that order",
+            "for a change",
+            "just in case",
+            "all that jazz"
+          ],
+          "correctAnswer": "all that jazz"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171218-candour",
+          "title": "A friend says, ‘Not gonna lie, I found that film boring.’ What does the opening phrase signal?",
+          "isRequired": true,
+          "choices": [
+            "They are unsure how they feel.",
+            "They are repeating someone else’s opinion.",
+            "They are asking for your opinion.",
+            "They are about to give a candid opinion."
+          ],
+          "correctAnswer": "They are about to give a candid opinion."
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171211-interview",
+          "title": "A colleague says, ‘I need to up my interview game.’ What do they want to do?",
+          "isRequired": true,
+          "choices": [
+            "Start scheduling more interviews",
+            "Get better at interviews",
+            "Ask someone else to interview them",
+            "Find an interview about gaming"
+          ],
+          "correctAnswer": "Get better at interviews"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171204-grant",
+          "title": "‘We got the grant, and I want to shout it from the rooftops!’ What does the speaker want to do?",
+          "isRequired": true,
+          "choices": [
+            "Ask for a larger grant",
+            "Share the good news widely",
+            "Wait until the news is confirmed",
+            "Keep the news within the team"
+          ],
+          "correctAnswer": "Share the good news widely"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171127-refresh",
+          "title": "‘Let’s go for a run to blow away the cobwebs.’ Why is the speaker suggesting a run?",
+          "isRequired": true,
+          "choices": [
+            "To prove they are the fastest runner",
+            "To publicise a new running event",
+            "To feel refreshed and more alert",
+            "To tidy up before visitors arrive"
+          ],
+          "correctAnswer": "To feel refreshed and more alert"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-171120-meaning",
+          "title": "Which expression has this meaning? “a lively party”",
+          "isRequired": true,
+          "choices": [
+            "a fresh start",
+            "a knees-up",
+            "a walk in the park",
+            "a flying start"
+          ],
+          "correctAnswer": "a knees-up"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171113-meaning",
+          "title": "What does “put someone on the map” mean?",
+          "isRequired": true,
+          "choices": [
+            "avoid socialising or sharing much about yourself",
+            "make someone or a place well known",
+            "release information a little at a time",
+            "decide to stop an activity for now"
+          ],
+          "correctAnswer": "make someone or a place well known"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171106-meaning",
+          "title": "What does “down in the dumps” mean?",
+          "isRequired": true,
+          "choices": [
+            "exciting and excellent",
+            "very thick fog",
+            "unhappy or discouraged",
+            "very unpleasant or disgusting"
+          ],
+          "correctAnswer": "unhappy or discouraged"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171030-meaning",
+          "title": "Which expression has this meaning? “a polite interruption or a reaction to something surprising or rude”",
+          "isRequired": true,
+          "choices": [
+            "a bright spark",
+            "freegan",
+            "an uphill task",
+            "excuse me!"
+          ],
+          "correctAnswer": "excuse me!"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171023-meaning",
+          "title": "What does “a sting in the tail” mean?",
+          "isRequired": true,
+          "choices": [
+            "an exclamation of shock or alarm",
+            "a competitor who defeats a much stronger opponent",
+            "an unpleasant surprise at the end",
+            "a feeling something is true without clear proof"
+          ],
+          "correctAnswer": "an unpleasant surprise at the end"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 39 (2021)",
-  "description": "Choose one answer per question. Episodes from 2021.",
+  "title": "The English We Speak — Quiz 39 (2024)",
+  "description": "Choose one answer per question. Vocabulary from 2024.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210222-meaning",
-          "title": "What does “GOAT” mean in the episode?",
+          "name": "ep-240527-meaning",
+          "title": "What does “wishy-washy” mean?",
           "isRequired": true,
           "choices": [
-            "the greatest of all time",
-            "a very poor memory",
-            "an issue that prevents agreement",
-            "a very good beginning"
+            "vague, weak or undefined",
+            "do what feels right for you",
+            "become very enthusiastic about an activity",
+            "easy to consume in short pieces"
           ],
-          "correctAnswer": "the greatest of all time"
+          "correctAnswer": "vague, weak or undefined"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210215-meaning",
-          "title": "Which expression has this meaning? “a trip that combines work and a holiday”",
+          "name": "ep-240520-meaning",
+          "title": "What does “shook” mean?",
           "isRequired": true,
           "choices": [
-            "neck of the woods",
-            "workation",
-            "it's a small world",
-            "go-to"
+            "shocked or very surprised",
+            "strictly following the rules",
+            "partly yes and partly no",
+            "having one success after another"
           ],
-          "correctAnswer": "workation"
+          "correctAnswer": "shocked or very surprised"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210823-context",
-          "title": "Which expression completes this example? “I was just thinking about my uncle when, ____, he rang.” Hint — an expression introducing a surprising discovery.",
+          "name": "ep-240513-meaning",
+          "title": "Which expression has this meaning? “relax and behave without your usual restraints”",
           "isRequired": true,
           "choices": [
-            "scatterbrain",
-            "fib",
-            "lo and behold",
-            "GOAT"
+            "let loose",
+            "let sleeping dogs lie",
+            "get your act together",
+            "let something slide"
           ],
-          "correctAnswer": "lo and behold"
+          "correctAnswer": "let loose"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210208-meaning",
-          "title": "What does “moonshot” mean in the episode?",
+          "name": "ep-240506-meaning",
+          "title": "What does “zing” mean?",
           "isRequired": true,
           "choices": [
-            "something presented as important that turns out to be insignificant",
-            "a determined expression that shows you are ready to compete",
-            "people whose paths briefly cross without much opportunity to connect",
-            "an extremely ambitious project with an uncertain chance of success"
+            "a changed situation that has become usual",
+            "a person who is forgetful or disorganised",
+            "something with both good and bad parts",
+            "an appealing quality of liveliness or flavour"
           ],
-          "correctAnswer": "an extremely ambitious project with an uncertain chance of success"
+          "correctAnswer": "an appealing quality of liveliness or flavour"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210816-context",
-          "title": "What does “bigwig” mean in this example? “A local bigwig has given her support for building a by-pass around the town.”",
+          "name": "ep-240429-meaning",
+          "title": "What does “do the trick” mean?",
           "isRequired": true,
           "choices": [
-            "an issue that prevents agreement",
-            "a break from using digital devices",
-            "a suffix meaning approximately or somewhat",
-            "a powerful or important person"
+            "do something exceptionally well",
+            "do extremely well",
+            "achieve the needed result",
+            "without preparation or rehearsal"
           ],
-          "correctAnswer": "a powerful or important person"
+          "correctAnswer": "achieve the needed result"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210201-meaning",
-          "title": "What does “slap-bang” mean in the episode?",
+          "name": "ep-240422-meaning",
+          "title": "Which expression has this meaning? “an odd but fairly harmless personal trait”",
           "isRequired": true,
           "choices": [
-            "exactly or directly in a place",
-            "lying unused for a long time",
-            "coming very soon after something else",
-            "being cut off from other experiences or opinions"
+            "cringe",
+            "beige flag",
+            "furlough",
+            "hot take"
           ],
-          "correctAnswer": "exactly or directly in a place"
+          "correctAnswer": "beige flag"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210125-meaning",
-          "title": "Which expression has this meaning? “posting about distress online to attract sympathy or attention”",
+          "name": "ep-240416-meaning",
+          "title": "What does “lay it on thick” mean?",
           "isRequired": true,
           "choices": [
-            "left on read",
-            "sadfishing",
-            "shout-out",
-            "barking up the wrong tree"
+            "hand over money reluctantly",
+            "exaggerate praise or emotion",
+            "awkward, unfashionable dance moves",
+            "without preparation or rehearsal"
           ],
-          "correctAnswer": "sadfishing"
+          "correctAnswer": "exaggerate praise or emotion"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210809-context",
-          "title": "What does “cringe” mean in this example? “When my uncle starts dancing – it's really cringe.”",
+          "name": "ep-240409-meaning",
+          "title": "What does “telling porkies” mean?",
           "isRequired": true,
           "choices": [
-            "something that makes you feel second-hand embarrassment",
-            "a person who is forgetful or disorganised",
-            "a slang intensifier meaning very or completely",
-            "a basic mobile phone with few features"
+            "absolutely not",
+            "telling lies",
+            "extremely lazy",
+            "compulsively scrolling through bad news"
           ],
-          "correctAnswer": "something that makes you feel second-hand embarrassment"
+          "correctAnswer": "telling lies"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210118-meaning",
-          "title": "What does “mic drop” mean in the episode?",
+          "name": "ep-240402-meaning",
+          "title": "Which expression has this meaning? “aware of a secret or participating in a plan”",
           "isRequired": true,
           "choices": [
-            "a course of action that can lead to increasingly serious consequences",
-            "people whose paths briefly cross without much opportunity to connect",
-            "a gesture or remark that ends a performance or argument decisively",
-            "the amount of plastic an individual or activity uses or discards"
+            "snap up",
+            "rear its head",
+            "JOMO",
+            "in on it"
           ],
-          "correctAnswer": "a gesture or remark that ends a performance or argument decisively"
+          "correctAnswer": "in on it"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210111-meaning",
-          "title": "What does “tone deaf” mean in the episode?",
+          "name": "ep-240325-meaning",
+          "title": "What does “walk someone through” mean?",
           "isRequired": true,
           "choices": [
-            "react angrily like a child who can't get their way",
-            "insensitive to how other people feel about a situation",
-            "talk for too long without making a clear point",
-            "try to win someone's approval for your own benefit"
+            "do something that creates difficulties for yourself later",
+            "guide someone through a process step by step",
+            "allow someone to do things independently without supervision",
+            "minor difficulties at the beginning of a new project"
           ],
-          "correctAnswer": "insensitive to how other people feel about a situation"
+          "correctAnswer": "guide someone through a process step by step"
         }
       ]
     }

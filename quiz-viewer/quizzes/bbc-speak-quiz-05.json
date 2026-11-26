@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 05 (2017)",
-  "description": "Choose one answer per question. Episodes from 2017.",
+  "title": "The English We Speak — Quiz 05 (2018)",
+  "description": "Choose one answer per question. Vocabulary from 2018.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-170718-meaning",
-          "title": "Which expression has this meaning? “the pressure is on”",
+          "name": "ep-181203-meaning",
+          "title": "What does “it leaves a bad taste in your mouth” mean?",
           "isRequired": true,
           "choices": [
-            "the flip side",
-            "small change",
-            "the plot thickens",
-            "the heat is on"
+            "I don't know or understand the answer",
+            "even capable people make mistakes or have bad luck",
+            "it is a normal part of the situation or job",
+            "it creates a lingering unpleasant feeling or impression"
           ],
-          "correctAnswer": "the heat is on"
+          "correctAnswer": "it creates a lingering unpleasant feeling or impression"
         },
         {
           "type": "radiogroup",
-          "name": "ep-171106-context",
-          "title": "What does “down in the dumps” mean in this example? “Oh it's Monday again, no wonder I feel so down in the dumps.”",
+          "name": "ep-181126-meaning",
+          "title": "What does “pea-souper” mean?",
           "isRequired": true,
           "choices": [
-            "very special, luxurious treatment",
-            "unhappy or discouraged",
-            "having one success after another",
-            "telling lies"
+            "unacceptable or inappropriate",
+            "strictly following the rules",
+            "extremely good or impressive",
+            "very thick fog"
           ],
-          "correctAnswer": "unhappy or discouraged"
+          "correctAnswer": "very thick fog"
         },
         {
           "type": "radiogroup",
-          "name": "ep-170711-meaning",
-          "title": "What does “wet weekend” mean in the episode?",
+          "name": "ep-181119-meaning",
+          "title": "Which expression has this meaning? “give up and admit defeat”",
           "isRequired": true,
           "choices": [
-            "the amount of greenhouse-gas emissions linked to an activity",
-            "a feeling something is true without clear proof",
-            "an improvement over the way things were before",
-            "a disappointing or boring time, or a dull person"
+            "take the wheel",
+            "fight tooth and nail",
+            "throw shade",
+            "throw in the towel"
           ],
-          "correctAnswer": "a disappointing or boring time, or a dull person"
+          "correctAnswer": "throw in the towel"
         },
         {
           "type": "radiogroup",
-          "name": "ep-171023-context",
-          "title": "What does “a sting in the tail” mean in this example? “I love her new book – the story is funny and romantic – but there's a sting in the tail when someone dies.”",
+          "name": "ep-181112-meaning",
+          "title": "What does “a walk in the park” mean?",
           "isRequired": true,
           "choices": [
+            "a very poor memory",
+            "a very talented young person",
+            "nothing particularly impressive",
+            "something easy to do"
+          ],
+          "correctAnswer": "something easy to do"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181105-meaning",
+          "title": "What does “dumbphone” mean?",
+          "isRequired": true,
+          "choices": [
+            "a changed situation that has become usual",
+            "a basic mobile phone with few features",
             "an expression of admiration or congratulations",
-            "an exclamation of shock or alarm",
-            "an unpleasant surprise at the end",
-            "a break from using digital devices"
+            "a small gift or token of appreciation"
           ],
-          "correctAnswer": "an unpleasant surprise at the end"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-170704-meaning",
-          "title": "What does “no picnic” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "a chance to begin again",
-            "an angry or dramatic disagreement",
-            "something difficult or unpleasant",
-            "a very poor memory"
-          ],
-          "correctAnswer": "something difficult or unpleasant"
+          "correctAnswer": "a basic mobile phone with few features"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-170627-meaning",
-          "title": "Which expression has this meaning? “time off spent doing something similar to your usual work”",
+          "name": "ep-181029-meaning",
+          "title": "Which expression has this meaning? “absolutely not”",
           "isRequired": true,
           "choices": [
-            "punch above your weight",
-            "on the fly",
-            "you had me at …",
-            "a busman's holiday"
+            "no fear",
+            "as sick as a parrot",
+            "no cap",
+            "a million to one"
           ],
-          "correctAnswer": "a busman's holiday"
+          "correctAnswer": "no fear"
         },
         {
           "type": "radiogroup",
-          "name": "ep-171016-context",
-          "title": "What does “so done with” mean in this example? “I need a new job. I'm so done with delivering pizza.”",
+          "name": "ep-181022-meaning",
+          "title": "What does “something to chew on” mean?",
           "isRequired": true,
           "choices": [
-            "no longer willing to put up with something",
-            "delay or postpone something until a later date",
-            "decide to stop an activity for now",
-            "ask questions to find out what someone thinks"
-          ],
-          "correctAnswer": "no longer willing to put up with something"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-170620-meaning",
-          "title": "What does “fuddy-duddy” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "a fussy or old-fashioned person",
-            "an expression of admiration or congratulations",
-            "an angry or dramatic disagreement",
-            "a chance to begin again"
-          ],
-          "correctAnswer": "a fussy or old-fashioned person"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-171009-context",
-          "title": "What does “lolz” mean in this example? “I'm going to convince everyone I'm an astronaut, just for the lolz.”",
-          "isRequired": true,
-          "choices": [
-            "a person who can do many different kinds of work",
-            "a humorous way to refer to laughter or amusement online",
-            "something presented as important that turns out to be insignificant",
-            "the smallest group of people needed to keep something running"
-          ],
-          "correctAnswer": "a humorous way to refer to laughter or amusement online"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-170613-meaning",
-          "title": "What does “no great shakes” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "nothing particularly impressive",
-            "an additional skill or ability",
+            "something trivial or insignificant",
+            "something worth thinking about",
             "a very long time",
-            "someone stylish, confident or admirable"
+            "nothing especially good or impressive"
           ],
-          "correctAnswer": "nothing particularly impressive"
+          "correctAnswer": "something worth thinking about"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181015-meaning",
+          "title": "What does “waffle on” mean?",
+          "isRequired": true,
+          "choices": [
+            "aware of a secret or participating in a plan",
+            "talk for too long without making a clear point",
+            "suggest different ideas and see which ones people accept",
+            "support or imagine two people as a romantic couple"
+          ],
+          "correctAnswer": "talk for too long without making a clear point"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181008-meaning",
+          "title": "Which expression has this meaning? “crooked or out of alignment”",
+          "isRequired": true,
+          "choices": [
+            "out of the loop",
+            "savage",
+            "miffed",
+            "skew-whiff"
+          ],
+          "correctAnswer": "skew-whiff"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181001-meaning",
+          "title": "What does “play a blinder” mean?",
+          "isRequired": true,
+          "choices": [
+            "hard physical effort",
+            "awkward, unfashionable dance moves",
+            "trick someone playfully",
+            "perform extremely well"
+          ],
+          "correctAnswer": "perform extremely well"
         }
       ]
     }

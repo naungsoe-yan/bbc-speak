@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 33 (2021)",
-  "description": "Choose one answer per question. Episodes from 2021.",
+  "title": "The English We Speak — Quiz 33 (2023)",
+  "description": "Choose one answer per question. Vocabulary from 2023.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210607-context",
-          "title": "What does “noob” mean in this example? “I can't believe I called her the wrong name! I'm such a noob.”",
+          "name": "ep-230717-meaning",
+          "title": "What does “productivity theatre” mean?",
           "isRequired": true,
           "choices": [
-            "an inexperienced person or beginner",
-            "an exclamation of shock or alarm",
-            "someone who repeatedly returns purchases",
-            "a very long time"
+            "get by without a clear plan or much progress",
+            "activity designed to create the appearance of being productive",
+            "decide not to act on a mistake or offence",
+            "wait for a disturbance or dispute to calm down"
           ],
-          "correctAnswer": "an inexperienced person or beginner"
+          "correctAnswer": "activity designed to create the appearance of being productive"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211108-meaning",
-          "title": "What does “talk through your hat” mean in the episode?",
+          "name": "ep-230710-meaning",
+          "title": "Which expression has this meaning? “something that especially annoys you”",
+          "isRequired": true,
+          "choices": [
+            "bigwig",
+            "fireworks",
+            "pet hate",
+            "cool cat"
+          ],
+          "correctAnswer": "pet hate"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230703-meaning",
+          "title": "What does “on the table” mean?",
+          "isRequired": true,
+          "choices": [
+            "available for consideration or discussion",
+            "criticise someone, or try doing something",
+            "look at something especially pleasing",
+            "wait patiently for an opportunity"
+          ],
+          "correctAnswer": "available for consideration or discussion"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230626-meaning",
+          "title": "What does “jump through hoops” mean?",
           "isRequired": true,
           "choices": [
             "meet a series of difficult or inconvenient requirements",
-            "tedious or more trouble than it is worth",
-            "so enjoyable to eat that you want more",
-            "talk nonsense or speak without knowing the facts"
+            "causes a strong feeling of disgust or discomfort",
+            "irritation or restlessness caused by being stuck indoors",
+            "select only the most favourable or useful items"
           ],
-          "correctAnswer": "talk nonsense or speak without knowing the facts"
+          "correctAnswer": "meet a series of difficult or inconvenient requirements"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211101-meaning",
-          "title": "What does “quote … unquote” mean in the episode?",
+          "name": "ep-230612-meaning",
+          "title": "Which expression has this meaning? “a confident remark that may soon turn out to be wrong”",
           "isRequired": true,
           "choices": [
-            "two people with essentially the same traits but different outward styles",
-            "words spoken aloud to mark where a quotation begins and ends",
-            "notice how people feel and adapt your behaviour to the situation",
-            "do something for the experience or the story it will make"
+            "famous last words",
+            "it's the thought that counts",
+            "non-starter",
+            "clever clogs"
           ],
-          "correctAnswer": "words spoken aloud to mark where a quotation begins and ends"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-210531-context",
-          "title": "What does “adulting” mean in this example? “Paying the bills is boring but a necessary part of adulting.”",
-          "isRequired": true,
-          "choices": [
-            "very large collections of data that can be analysed for patterns",
-            "combining remote work with work at a shared workplace",
-            "gradually and systematically, one part at a time",
-            "doing the everyday tasks and taking the responsibilities of an adult"
-          ],
-          "correctAnswer": "doing the everyday tasks and taking the responsibilities of an adult"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-211025-meaning",
-          "title": "Which expression has this meaning? “much less good than something else”",
-          "isRequired": true,
-          "choices": [
-            "slow-walk",
-            "not looking too clever",
-            "not a patch on something",
-            "couch surfing"
-          ],
-          "correctAnswer": "not a patch on something"
+          "correctAnswer": "famous last words"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-211018-meaning",
-          "title": "What does “no cap” mean in the episode?",
+          "name": "ep-230605-meaning",
+          "title": "What does “hard pass” mean?",
           "isRequired": true,
           "choices": [
-            "definitely or very much so",
-            "crooked or out of alignment",
-            "disorganised or scattered everywhere",
-            "honestly, without lying or exaggerating"
+            "a definite refusal",
+            "an unrealistic fantasy world",
+            "something trivial or insignificant",
+            "the pressure is on"
           ],
-          "correctAnswer": "honestly, without lying or exaggerating"
+          "correctAnswer": "a definite refusal"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210510-context",
-          "title": "Which expression completes this example? “He's such an amazing singer – he is ____ singing!” Hint — someone especially good at or strongly associated with something.",
+          "name": "ep-230529-meaning",
+          "title": "What does “level up” mean?",
           "isRequired": true,
           "choices": [
-            "the more the merrier",
-            "the plot thickens",
-            "the CEO of",
-            "the name of the game"
+            "improve or reach a higher standard",
+            "take all of someone's money or resources",
+            "give up and admit defeat",
+            "postpone dealing with a difficult matter"
           ],
-          "correctAnswer": "the CEO of"
+          "correctAnswer": "improve or reach a higher standard"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211011-meaning",
-          "title": "What does “moreish” mean in the episode?",
+          "name": "ep-230522-meaning",
+          "title": "Which expression has this meaning? “start doing what is expected or adapt to the way things are done”",
           "isRequired": true,
           "choices": [
-            "communicate in a way someone understands or relates to",
-            "allow someone to do things independently without supervision",
-            "so enjoyable to eat that you want more",
-            "select only the most favourable or useful items"
+            "cash in on something",
+            "get with the programme",
+            "shoehorn something in",
+            "get the short straw"
           ],
-          "correctAnswer": "so enjoyable to eat that you want more"
+          "correctAnswer": "get with the programme"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210503-context",
-          "title": "What does “zip it” mean in this example? “I had to ask her to zip it – nobody else could say what they thought.”",
+          "name": "ep-230515-meaning",
+          "title": "What does “shout-out” mean?",
           "isRequired": true,
           "choices": [
-            "stop talking",
-            "angry or embarrassed",
-            "my mistake",
-            "improve your performance"
+            "wanting two advantages that cannot both be had",
+            "bring an activity or discussion to an end",
+            "having your message read without receiving a reply",
+            "publicly mention someone to praise or thank them"
           ],
-          "correctAnswer": "stop talking"
+          "correctAnswer": "publicly mention someone to praise or thank them"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211004-meaning",
-          "title": "Which expression has this meaning? “someone celebrated for their achievements while still alive”",
+          "name": "ep-230508-meaning",
+          "title": "What does “fitspiration” mean?",
           "isRequired": true,
           "choices": [
-            "a taste of your own medicine",
-            "a hunch",
-            "a blow",
-            "a legend in one's lifetime"
+            "content meant to motivate people to exercise",
+            "feel particular affection for someone or something",
+            "be concerned by what you have heard",
+            "avoid socialising or sharing much about yourself"
           ],
-          "correctAnswer": "a legend in one's lifetime"
+          "correctAnswer": "content meant to motivate people to exercise"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 16 (2019)",
-  "description": "Choose one answer per question. Episodes from 2019.",
+  "title": "The English We Speak — Quiz 16 (2020)",
+  "description": "Choose one answer per question. Vocabulary from 2020.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-191202-meaning",
-          "title": "What does “dad dancing” mean in the episode?",
+          "name": "ep-201026-meaning",
+          "title": "Which expression has this meaning? “compulsively scrolling through bad news”",
           "isRequired": true,
           "choices": [
-            "awkward, unfashionable dance moves",
-            "without any objections or excuses",
-            "exaggerate praise or emotion",
-            "share the latest gossip"
+            "on fleek",
+            "on point",
+            "not looking too clever",
+            "doomscrolling"
           ],
-          "correctAnswer": "awkward, unfashionable dance moves"
+          "correctAnswer": "doomscrolling"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191125-meaning",
-          "title": "What does “big data” mean in the episode?",
+          "name": "ep-201019-meaning",
+          "title": "What does “crowdsourcing” mean?",
           "isRequired": true,
           "choices": [
-            "very large collections of data that can be analysed for patterns",
-            "showing off what you have or what you can do",
-            "slightly, quietly, or without making a big deal of it",
-            "deliberately doing things that make you look cool or impressive"
+            "suggesting the traits or style associated with something",
+            "deliberately doing things that make you look cool or impressive",
+            "getting contributions or ideas from a large group of people",
+            "combining remote work with work at a shared workplace"
           ],
-          "correctAnswer": "very large collections of data that can be analysed for patterns"
+          "correctAnswer": "getting contributions or ideas from a large group of people"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190715-context",
-          "title": "What does “cherry-pick” mean in this example? “We need to cherry-pick the best food for our new restaurant – we really want to impress our customers.”",
+          "name": "ep-201012-meaning",
+          "title": "What does “one step at a time” mean?",
           "isRequired": true,
           "choices": [
-            "talk nonsense or speak without knowing the facts",
-            "take or enjoy as much as you want",
-            "select only the most favourable or useful items",
-            "has an unusually strong or distinctive emotional effect"
+            "accept a disadvantage to help your group",
+            "increase the intensity or level of something",
+            "causes an intense feeling of fear or excitement",
+            "deal with things gradually in manageable stages"
           ],
-          "correctAnswer": "select only the most favourable or useful items"
+          "correctAnswer": "deal with things gradually in manageable stages"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191118-meaning",
-          "title": "Which expression has this meaning? “perform above the level expected for your size or status”",
+          "name": "ep-201005-meaning",
+          "title": "Which expression has this meaning? “basic and ordinary”",
           "isRequired": true,
           "choices": [
-            "from pillar to post",
-            "dip your toe into",
-            "punch above your weight",
-            "you had me at …"
+            "play a blinder",
+            "bog-standard",
+            "cough up",
+            "dad dancing"
           ],
-          "correctAnswer": "punch above your weight"
+          "correctAnswer": "bog-standard"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191111-meaning",
-          "title": "What does “social media influencer” mean in the episode?",
+          "name": "ep-200928-meaning",
+          "title": "What does “a wake-up call” mean?",
           "isRequired": true,
           "choices": [
-            "a person who can do many different kinds of work",
-            "someone who can shape people's opinions through social media",
-            "a difficult task that requires a lot of effort",
-            "a sceptical reaction to assurances someone may not keep"
+            "someone working directly where a difficult situation is taking place",
+            "the situation is becoming more complicated or intriguing",
+            "a phrase that can express annoyance when said sarcastically",
+            "an event that makes you realise action is needed"
           ],
-          "correctAnswer": "someone who can shape people's opinions through social media"
+          "correctAnswer": "an event that makes you realise action is needed"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-190708-context",
-          "title": "What does “fight tooth and nail” mean in this example? “We're going to fight tooth and nail to stop them building a new motorway going right past our house.”",
+          "name": "ep-200921-meaning",
+          "title": "What does “climate emergency” mean?",
           "isRequired": true,
           "choices": [
-            "fight with every effort available",
-            "take control of a situation",
-            "dishonest tricks or suspicious behaviour",
-            "all day and all night"
+            "a situation in which climate change requires urgent action",
+            "a person who can do many different kinds of work",
+            "a phrase that can express annoyance when said sarcastically",
+            "a day when you feel or look below your best"
           ],
-          "correctAnswer": "fight with every effort available"
+          "correctAnswer": "a situation in which climate change requires urgent action"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191104-meaning",
-          "title": "What does “goldilocks” mean in the episode?",
+          "name": "ep-200914-meaning",
+          "title": "Which expression has this meaning? “desperate for attention or approval”",
           "isRequired": true,
           "choices": [
-            "decide not to act on a mistake or offence",
-            "neither too much nor too little, but just right",
-            "keep sending someone elsewhere instead of resolving their issue",
-            "get some fresh air or activity to feel refreshed"
+            "fight tooth and nail",
+            "thirsty",
+            "jiggery-pokery",
+            "around the clock"
           ],
-          "correctAnswer": "neither too much nor too little, but just right"
+          "correctAnswer": "thirsty"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191028-meaning",
-          "title": "Which expression has this meaning? “suddenly cutting off contact without explanation”",
+          "name": "ep-200907-meaning",
+          "title": "What does “vanilla” mean?",
           "isRequired": true,
           "choices": [
-            "ghosting",
-            "know the score",
-            "sell yourself short",
-            "on fleek"
+            "hand over money reluctantly",
+            "ordinary and lacking excitement",
+            "persuade someone who is reluctant",
+            "look at something especially pleasing"
           ],
-          "correctAnswer": "ghosting"
+          "correctAnswer": "ordinary and lacking excitement"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190610-context",
-          "title": "What does “soft skills” mean in this example? “The recruitment company are looking for someone with soft skills to fill the vacancy.”",
+          "name": "ep-200831-meaning",
+          "title": "What does “roast” mean?",
           "isRequired": true,
           "choices": [
-            "be unsure what to say or do",
-            "persist until a difficult period is over",
-            "interpersonal abilities such as communication and teamwork",
-            "keep someone alert and ready to respond"
+            "has an unusually strong or distinctive emotional effect",
+            "mock someone sharply, often in a humorous way",
+            "take or enjoy as much as you want",
+            "talk nonsense or speak without knowing the facts"
           ],
-          "correctAnswer": "interpersonal abilities such as communication and teamwork"
+          "correctAnswer": "mock someone sharply, often in a humorous way"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191021-meaning",
-          "title": "What does “slow TV” mean in the episode?",
+          "name": "ep-200824-meaning",
+          "title": "Which expression has this meaning? “an issue that prevents agreement”",
           "isRequired": true,
           "choices": [
-            "very large collections of data that can be analysed for patterns",
-            "programming that shows ordinary or slow events over a long period",
-            "combining remote work with work at a shared workplace",
-            "getting contributions or ideas from a large group of people"
+            "sticking point",
+            "cool cat",
+            "nothing to shout about",
+            "all hands on deck"
           ],
-          "correctAnswer": "programming that shows ordinary or slow events over a long period"
+          "correctAnswer": "sticking point"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 35 (2021)",
-  "description": "Choose one answer per question. Episodes from 2021.",
+  "title": "The English We Speak — Quiz 35 (2023–2024)",
+  "description": "Choose one answer per question. Vocabulary from 2023 and 2024.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210816-meaning",
-          "title": "What does “bigwig” mean in the episode?",
+          "name": "ep-230220-meaning",
+          "title": "What does “slow-walk” mean?",
           "isRequired": true,
           "choices": [
-            "a powerful or important person",
-            "something very easy to do",
-            "an unrealistic fantasy world",
-            "everyone is needed to help"
+            "exactly right for the situation",
+            "partly yes and partly no",
+            "including the faults and imperfections",
+            "deliberately delay progress on something"
           ],
-          "correctAnswer": "a powerful or important person"
+          "correctAnswer": "deliberately delay progress on something"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210809-meaning",
-          "title": "What does “cringe” mean in the episode?",
+          "name": "ep-230213-meaning",
+          "title": "What does “take something to heart” mean?",
           "isRequired": true,
           "choices": [
-            "an unpleasant thing that is nevertheless needed",
-            "a stressful cycle of competition and work",
-            "a reminder that you only live once",
-            "something that makes you feel second-hand embarrassment"
+            "be so focused on details that you miss the overall situation",
+            "take a comment very seriously or be deeply affected by it",
+            "put more effort or force into what you are doing",
+            "notice how people feel and adapt your behaviour to the situation"
           ],
-          "correctAnswer": "something that makes you feel second-hand embarrassment"
+          "correctAnswer": "take a comment very seriously or be deeply affected by it"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210308-context",
-          "title": "What does “Awesomesauce” mean in this example? “Hey! I got top grades in all my exams. Awesomesauce!”",
+          "name": "ep-230206-meaning",
+          "title": "Which expression has this meaning? “understand how a situation really works”",
           "isRequired": true,
           "choices": [
-            "slightly annoyed or offended",
-            "disorganised or scattered everywhere",
-            "honestly, without lying or exaggerating",
-            "extremely good or impressive"
+            "sell yourself short",
+            "know the score",
+            "all at sea",
+            "on fire"
           ],
-          "correctAnswer": "extremely good or impressive"
+          "correctAnswer": "know the score"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210802-meaning",
-          "title": "Which expression has this meaning? “a way to single out a particular feature or detail”",
+          "name": "ep-230130-meaning",
+          "title": "What does “jog your memory” mean?",
           "isRequired": true,
           "choices": [
-            "the best of both worlds",
-            "it’s the … for me",
-            "freegan",
-            "jack-of-all-trades"
+            "provoke disagreement or trouble",
+            "help you remember something",
+            "share the latest gossip",
+            "drawn irresistibly towards something"
           ],
-          "correctAnswer": "it’s the … for me"
+          "correctAnswer": "help you remember something"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210301-context",
-          "title": "What does “clout” mean in this example? “Derek used his clout to sell the new perfume to his millions of followers.”",
+          "name": "ep-230123-meaning",
+          "title": "What does “a flying start” mean?",
           "isRequired": true,
           "choices": [
-            "without planning or order",
-            "mistaken or inaccurate",
-            "hand over money reluctantly",
-            "influence, power or status"
+            "an unpleasant surprise at the end",
+            "a lively party",
+            "a very good beginning",
+            "a powerful or important person"
           ],
-          "correctAnswer": "influence, power or status"
+          "correctAnswer": "a very good beginning"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210726-meaning",
-          "title": "What does “obvs” mean in the episode?",
+          "name": "ep-230116-meaning",
+          "title": "Which expression has this meaning? “take the credit or attention someone else was about to receive”",
           "isRequired": true,
           "choices": [
-            "absolutely not",
-            "very thick fog",
-            "very disappointed",
-            "obviously"
+            "can't put my finger on it",
+            "give it some welly!",
+            "steal someone's thunder",
+            "kick the can down the road"
           ],
-          "correctAnswer": "obviously"
+          "correctAnswer": "steal someone's thunder"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210719-meaning",
-          "title": "What does “be down for something / be up for something” mean in the episode?",
+          "name": "ep-230109-meaning",
+          "title": "What does “call it a day” mean?",
           "isRequired": true,
           "choices": [
-            "exactly or directly in a place",
+            "stay in someone's thoughts without any effort",
+            "keep someone alert and ready to respond",
+            "wander or spend time without much purpose",
+            "decide to stop an activity for now"
+          ],
+          "correctAnswer": "decide to stop an activity for now"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230102-meaning",
+          "title": "What does “off the top of my head” mean?",
+          "isRequired": true,
+          "choices": [
+            "based on what I can remember immediately",
             "annoyed or bitter, especially after a disappointment",
-            "perfectly styled or looking just right",
-            "willing to take part in something"
+            "pursuing the wrong explanation or course of action",
+            "publicly rejected or boycotted for something deemed unacceptable"
           ],
-          "correctAnswer": "willing to take part in something"
+          "correctAnswer": "based on what I can remember immediately"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210208-context",
-          "title": "What does “moonshot” mean in this example? “We're investing in a moonshot vaccine to help fight the virus.”",
+          "name": "ep-230619-meaning",
+          "title": "Which expression has this meaning? “even capable people make mistakes or have bad luck”",
           "isRequired": true,
           "choices": [
-            "an environment where people hear only views like their own",
-            "an extremely ambitious project with an uncertain chance of success",
-            "a highly demanding parent who pushes a child to succeed",
-            "something you can still do easily after a long break"
+            "it happens to the best of us",
+            "it escapes me",
+            "it leaves a bad taste in your mouth",
+            "it comes with the territory"
           ],
-          "correctAnswer": "an extremely ambitious project with an uncertain chance of success"
+          "correctAnswer": "it happens to the best of us"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210712-meaning",
-          "title": "Which expression has this meaning? “boldly harsh, blunt or cutting”",
+          "name": "ep-241230-meaning",
+          "title": "Which expression has this meaning? “make a fresh start by changing a bad habit or behaviour”",
           "isRequired": true,
           "choices": [
-            "on fire",
-            "savage",
-            "warts and all",
-            "slow-walk"
+            "same person, different font",
+            "throw one's toys out the pram",
+            "gatekeep",
+            "turn over a new leaf"
           ],
-          "correctAnswer": "savage"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-210705-meaning",
-          "title": "What does “lit” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "exciting and excellent",
-            "unacceptable or inappropriate",
-            "unhappy or discouraged",
-            "extremely lazy"
-          ],
-          "correctAnswer": "exciting and excellent"
+          "correctAnswer": "turn over a new leaf"
         }
       ]
     }

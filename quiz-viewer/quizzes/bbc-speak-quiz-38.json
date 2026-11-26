@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 38 (2021)",
-  "description": "Choose one answer per question. Episodes from 2021.",
+  "title": "The English We Speak — Quiz 38 (2024)",
+  "description": "Choose one answer per question. Vocabulary from 2024.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210405-meaning",
-          "title": "What does “pizzazz” mean in the episode?",
+          "name": "ep-240805-meaning",
+          "title": "Which expression has this meaning? “without preparation or rehearsal”",
           "isRequired": true,
           "choices": [
-            "a feeling something is true without clear proof",
-            "an unexpectedly upsetting or unsettling experience",
-            "an attractive quality of energy or style",
-            "a changed situation that has become usual"
+            "do the trick",
+            "clout",
+            "skedaddle",
+            "off the cuff"
           ],
-          "correctAnswer": "an attractive quality of energy or style"
+          "correctAnswer": "off the cuff"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210920-context",
-          "title": "What does “Now you're talking” mean in this example? “You want to go to the beach? Now you're talking!”",
+          "name": "ep-240729-meaning",
+          "title": "What does “take the wheel” mean?",
           "isRequired": true,
           "choices": [
-            "that's a much better idea or suggestion",
-            "I will help or support you",
-            "it suggests a particular atmosphere or style",
-            "this is a reliably good choice"
+            "take control of a situation",
+            "call me on the phone",
+            "your best level of performance",
+            "be careful to behave politely"
           ],
-          "correctAnswer": "that's a much better idea or suggestion"
+          "correctAnswer": "take control of a situation"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210329-meaning",
-          "title": "Which expression has this meaning? “extra energy, strength or impact”",
+          "name": "ep-240722-meaning",
+          "title": "What does “the works” mean?",
           "isRequired": true,
           "choices": [
-            "mind your Ps and Qs",
-            "feast your eyes",
-            "around the clock",
-            "oomph"
+            "staying temporarily in other people's homes",
+            "everything available, including all the extras",
+            "confused and unsure what to do",
+            "deliberately delay progress on something"
           ],
-          "correctAnswer": "oomph"
+          "correctAnswer": "everything available, including all the extras"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210322-meaning",
-          "title": "What does “snap up” mean in the episode?",
+          "name": "ep-240715-meaning",
+          "title": "Which expression has this meaning? “try something on a small scale for the first time”",
           "isRequired": true,
           "choices": [
-            "buy or take something quickly before others get it",
-            "minor difficulties at the beginning of a new project",
-            "decide not to act on a mistake or offence",
-            "neither too much nor too little, but just right"
+            "punch above your weight",
+            "dip your toe into",
+            "bite the bullet",
+            "in on it"
           ],
-          "correctAnswer": "buy or take something quickly before others get it"
+          "correctAnswer": "dip your toe into"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210913-context",
-          "title": "Which expression completes this example? “What Debora says always ____. She is so wise.” Hint — has an unusually strong or distinctive emotional effect.",
+          "name": "ep-240708-meaning",
+          "title": "What does “ham-fisted” mean?",
           "isRequired": true,
           "choices": [
-            "snap up",
-            "talk through your hat",
-            "not see hide nor hair",
-            "hits different"
+            "aware of and informed about something",
+            "over the top or unnecessarily dramatic",
+            "clumsy or lacking skill and care",
+            "come to realise or understand something"
           ],
-          "correctAnswer": "hits different"
+          "correctAnswer": "clumsy or lacking skill and care"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210315-meaning",
-          "title": "What does “nothingburger” mean in the episode?",
+          "name": "ep-240701-meaning",
+          "title": "What does “second nature” mean?",
           "isRequired": true,
           "choices": [
-            "the same solution or approach is intended to suit everyone",
-            "a phrase that can express annoyance when said sarcastically",
-            "something presented as important that turns out to be insignificant",
-            "the amount of greenhouse-gas emissions linked to an activity"
+            "someone who expresses strong dislike or hostility",
+            "something so familiar that it feels automatic",
+            "the decisive period when action is needed",
+            "a suffix naming a style or aesthetic"
           ],
-          "correctAnswer": "something presented as important that turns out to be insignificant"
+          "correctAnswer": "something so familiar that it feels automatic"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210906-context",
-          "title": "What does “extra” mean in this example? “Aunty Joan is so extra. She keeps asking when we're going to have a second child.”",
+          "name": "ep-240624-meaning",
+          "title": "Which expression has this meaning? “make a bold decision to do something you have hesitated about”",
           "isRequired": true,
           "choices": [
-            "over the top or unnecessarily dramatic",
-            "do what feels right for you",
-            "so quietly that others can barely hear",
-            "have a real possibility of succeeding"
+            "take something to heart",
+            "take the rough with the smooth",
+            "take it as a given",
+            "take the plunge"
           ],
-          "correctAnswer": "over the top or unnecessarily dramatic"
+          "correctAnswer": "take the plunge"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210308-meaning",
-          "title": "Which expression has this meaning? “extremely good or impressive”",
+          "name": "ep-240617-meaning",
+          "title": "What does “peaks and troughs” mean?",
           "isRequired": true,
           "choices": [
-            "all over the shop",
-            "awesomesauce",
-            "on point",
-            "slow-walk"
-          ],
-          "correctAnswer": "awesomesauce"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-210301-meaning",
-          "title": "What does “clout” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "basic and ordinary",
+            "achieve the needed result",
+            "ordinary and lacking excitement",
             "leave in a hurry",
-            "high and low points",
-            "influence, power or status"
+            "high and low points"
           ],
-          "correctAnswer": "influence, power or status"
+          "correctAnswer": "high and low points"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210830-context",
-          "title": "What does “zhuzh” mean in this example? “I've tried to zhuzh up my living room with some bright yellow cushions.”",
+          "name": "ep-240610-meaning",
+          "title": "What does “heavy lifting” mean?",
           "isRequired": true,
           "choices": [
-            "share news so that everyone hears it",
-            "persist until a difficult period is over",
-            "talk a lot, often about unimportant things",
-            "make something look livelier or more stylish"
+            "an expression introducing a surprising discovery",
+            "something badly arranged or messed up",
+            "everyone is needed to help",
+            "the hardest part of a job"
           ],
-          "correctAnswer": "make something look livelier or more stylish"
+          "correctAnswer": "the hardest part of a job"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240603-meaning",
+          "title": "Which expression has this meaning? “provoke disagreement or trouble”",
+          "isRequired": true,
+          "choices": [
+            "twist someone's arm",
+            "jog your memory",
+            "cook up an idea",
+            "stir the pot"
+          ],
+          "correctAnswer": "stir the pot"
         }
       ]
     }

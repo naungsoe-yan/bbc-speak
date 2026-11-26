@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 28 (2020)",
-  "description": "Choose one answer per question. Episodes from 2020.",
+  "title": "The English We Speak — Quiz 28 (2022)",
+  "description": "Choose one answer per question. Vocabulary from 2022.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-200622-meaning",
-          "title": "Which expression has this meaning? “pleasure at not having to take part in something”",
+          "name": "ep-220704-meaning",
+          "title": "What does “game face” mean?",
           "isRequired": true,
           "choices": [
-            "nomophobia",
-            "in on it",
-            "muddle along",
-            "JOMO"
+            "a determined expression that shows you are ready to compete",
+            "a polite response when someone gives you an unexpected gift",
+            "a way to single out a particular feature or detail",
+            "the smallest group of people needed to keep something running"
           ],
-          "correctAnswer": "JOMO"
+          "correctAnswer": "a determined expression that shows you are ready to compete"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200615-meaning",
-          "title": "What does “furlough” mean in the episode?",
+          "name": "ep-220627-meaning",
+          "title": "What does “bitten by the bug” mean?",
           "isRequired": true,
           "choices": [
-            "a temporary leave of absence from work",
-            "an appealing quality of liveliness or flavour",
-            "an unexpectedly upsetting or unsettling experience",
-            "a momentary inability to think or remember"
+            "do what feels right for you",
+            "keep something secret or under control",
+            "become very enthusiastic about an activity",
+            "discuss work in a social setting"
           ],
-          "correctAnswer": "a temporary leave of absence from work"
+          "correctAnswer": "become very enthusiastic about an activity"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201228-context",
-          "title": "What does “frontliner” mean in this example? “Wellington's mother is a frontliner and attends many accidents as a first responder.”",
+          "name": "ep-220620-meaning",
+          "title": "Which expression has this meaning? “I can't remember it at the moment”",
           "isRequired": true,
           "choices": [
-            "someone working directly where a difficult situation is taking place",
-            "a polite interruption or a reaction to something surprising or rude",
-            "a doubtful response meaning that something is unlikely to happen",
-            "a polite response when someone gives you an unexpected gift"
+            "it comes with the territory",
+            "it leaves a bad taste in your mouth",
+            "it happens to the best of us",
+            "it escapes me"
           ],
-          "correctAnswer": "someone working directly where a difficult situation is taking place"
+          "correctAnswer": "it escapes me"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200608-meaning",
-          "title": "What does “spill the tea” mean in the episode?",
+          "name": "ep-220613-meaning",
+          "title": "What does “onboarding” mean?",
           "isRequired": true,
           "choices": [
-            "share the latest gossip",
-            "do something very badly",
-            "ordinary and lacking excitement",
-            "influence, power or status"
+            "showing off what you have or what you can do",
+            "deliberately doing things that make you look cool or impressive",
+            "helping new people get started in a job or organisation",
+            "discovered in the act of doing something wrong"
           ],
-          "correctAnswer": "share the latest gossip"
+          "correctAnswer": "helping new people get started in a job or organisation"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200601-meaning",
-          "title": "Which expression has this meaning? “showing off what you have or what you can do”",
+          "name": "ep-220606-meaning",
+          "title": "What does “thereby hangs a tale” mean?",
           "isRequired": true,
           "choices": [
-            "crowdsourcing",
-            "flexing",
-            "big data",
-            "aura farming"
+            "it creates a lingering unpleasant feeling or impression",
+            "that's a much better idea or suggestion",
+            "it's excellent, particularly when said about music",
+            "there is a story behind that"
           ],
-          "correctAnswer": "flexing"
+          "correctAnswer": "there is a story behind that"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-201221-context",
-          "title": "What does “you do you” mean in this example? “Look, we can't agree on this – you do you and we'll talk about this again later.”",
+          "name": "ep-220530-meaning",
+          "title": "Which expression has this meaning? “very special, luxurious treatment”",
           "isRequired": true,
           "choices": [
-            "do something to outdo another person",
-            "do what feels right for you",
-            "postpone dealing with a difficult matter",
-            "influential people who can help you"
+            "not looking too clever",
+            "the royal treatment",
+            "all over the shop",
+            "out of order"
           ],
-          "correctAnswer": "do what feels right for you"
+          "correctAnswer": "the royal treatment"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200525-meaning",
-          "title": "What does “salty” mean in the episode?",
+          "name": "ep-220523-meaning",
+          "title": "What does “tell me about it” mean?",
           "isRequired": true,
           "choices": [
-            "publicly rejected or boycotted for something deemed unacceptable",
-            "annoyed or bitter, especially after a disappointment",
-            "dressing or acting to attract attention",
-            "in a phase of life focused on travelling"
+            "I am in the same situation as you",
+            "you are the one who ends up looking foolish",
+            "I know exactly what you mean because I share your experience",
+            "I admit you are right about that point"
           ],
-          "correctAnswer": "annoyed or bitter, especially after a disappointment"
+          "correctAnswer": "I know exactly what you mean because I share your experience"
         },
         {
           "type": "radiogroup",
-          "name": "ep-201214-context",
-          "title": "What does “on fleek” mean in this example? “That hair style is on fleek – where did you get it done?”",
+          "name": "ep-220516-meaning",
+          "title": "What does “creatively bankrupt” mean?",
           "isRequired": true,
           "choices": [
-            "perfectly styled or looking just right",
-            "coming very soon after something else",
-            "confused and unsure what to do",
-            "lying unused for a long time"
+            "lacking original ideas",
+            "slightly annoyed or offended",
+            "disorganised or scattered everywhere",
+            "unhappy or discouraged"
           ],
-          "correctAnswer": "perfectly styled or looking just right"
+          "correctAnswer": "lacking original ideas"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200518-meaning",
-          "title": "What does “skeleton crew” mean in the episode?",
+          "name": "ep-220509-meaning",
+          "title": "Which expression has this meaning? “an expression of disbelief or of certainty that something will not happen”",
           "isRequired": true,
           "choices": [
-            "a way to single out a particular feature or detail",
-            "a humorous way to refer to laughter or amusement online",
-            "the essential aim or most important thing in a situation",
-            "the smallest group of people needed to keep something running"
+            "catch-22",
+            "famous last words",
+            "as if",
+            "plastic footprint"
           ],
-          "correctAnswer": "the smallest group of people needed to keep something running"
+          "correctAnswer": "as if"
         },
         {
           "type": "radiogroup",
-          "name": "ep-200511-meaning",
-          "title": "Which expression has this meaning? “slightly, quietly, or without making a big deal of it”",
+          "name": "ep-220502-meaning",
+          "title": "What does “-ish” mean?",
           "isRequired": true,
           "choices": [
-            "lowkey",
-            "crowdsourcing",
-            "adulting",
-            "onboarding"
+            "an additional skill or ability",
+            "a suffix meaning approximately or somewhat",
+            "an expression introducing a surprising discovery",
+            "something very easy to do"
           ],
-          "correctAnswer": "lowkey"
+          "correctAnswer": "a suffix meaning approximately or somewhat"
         }
       ]
     }

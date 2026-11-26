@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 15 (2018–2019)",
-  "description": "Choose one answer per question. Episodes from 2018 and 2019.",
+  "title": "The English We Speak — Quiz 15 (2019–2020)",
+  "description": "Choose one answer per question. Vocabulary from 2019 and 2020.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-180108-meaning",
-          "title": "What does “do a runner” mean in the episode?",
+          "name": "ep-190730-meaning",
+          "title": "What does “crunch time” mean?",
           "isRequired": true,
           "choices": [
-            "pleasure at not having to take part in something",
-            "leave quickly, often to avoid paying or being caught",
-            "get away from a situation as fast as possible",
-            "take as much advantage of a situation as possible"
+            "a trip that combines work and a holiday",
+            "something so familiar that it feels automatic",
+            "a basic mobile phone with few features",
+            "the decisive period when action is needed"
           ],
-          "correctAnswer": "leave quickly, often to avoid paying or being caught"
+          "correctAnswer": "the decisive period when action is needed"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180528-context",
-          "title": "What does “nothing to shout about” mean in this example? “My job is nothing to shout about but at least it pays the bills.”",
+          "name": "ep-201228-meaning",
+          "title": "Which expression has this meaning? “someone working directly where a difficult situation is taking place”",
           "isRequired": true,
           "choices": [
-            "everyone is needed to help",
-            "nothing especially good or impressive",
-            "a powerful or important person",
-            "an inexperienced person or beginner"
+            "jack-of-all-trades",
+            "skeleton crew",
+            "frontliner",
+            "moonshot"
           ],
-          "correctAnswer": "nothing especially good or impressive"
+          "correctAnswer": "frontliner"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180101-meaning",
-          "title": "What does “a thing” mean in the episode?",
+          "name": "ep-201221-meaning",
+          "title": "What does “you do you” mean?",
           "isRequired": true,
           "choices": [
-            "the person or thing you usually rely on",
-            "a positive belief that you can get things done",
-            "a boast disguised as modesty or a complaint",
-            "something that exists or has become a trend"
+            "become very enthusiastic about an activity",
+            "do what feels right for you",
+            "call me on the phone",
+            "have a real possibility of succeeding"
           ],
-          "correctAnswer": "something that exists or has become a trend"
+          "correctAnswer": "do what feels right for you"
         },
         {
           "type": "radiogroup",
-          "name": "ep-180521-context",
-          "title": "Which expression completes this example? “Let's not go over last night's performance: ____ and move on.” Hint — avoid restarting an old argument or problem.",
+          "name": "ep-201214-meaning",
+          "title": "What does “on fleek” mean?",
           "isRequired": true,
           "choices": [
-            "have a soft spot",
-            "let sleeping dogs lie",
-            "mooch",
-            "yap"
+            "exactly or directly in a place",
+            "perfectly styled or looking just right",
+            "much less good than something else",
+            "confused and unsure what to do"
           ],
-          "correctAnswer": "let sleeping dogs lie"
+          "correctAnswer": "perfectly styled or looking just right"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191230-meaning",
-          "title": "Which expression has this meaning? “replace old things or habits with new ones”",
+          "name": "ep-201207-meaning",
+          "title": "Which expression has this meaning? “identifying people who may have been exposed to an infection”",
           "isRequired": true,
           "choices": [
-            "think on your feet",
-            "out with the old, in with the new",
-            "fall on stony ground",
-            "laughing all the way to the bank"
+            "slow TV",
+            "contact tracing",
+            "running on fumes",
+            "flexing"
           ],
-          "correctAnswer": "out with the old, in with the new"
+          "correctAnswer": "contact tracing"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-191223-meaning",
-          "title": "What does “the more the merrier” mean in the episode?",
+          "name": "ep-201130-meaning",
+          "title": "What does “key worker” mean?",
           "isRequired": true,
           "choices": [
-            "a situation in which climate change requires urgent action",
-            "something that exists or has become a trend",
-            "a trip that combines work and a holiday",
-            "the occasion is more enjoyable when more people join"
+            "a reminder that you only live once",
+            "a suffix naming a style or aesthetic",
+            "a slang intensifier meaning very or completely",
+            "someone whose work provides an essential service"
           ],
-          "correctAnswer": "the occasion is more enjoyable when more people join"
+          "correctAnswer": "someone whose work provides an essential service"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190805-context",
-          "title": "What does “across” mean in this example? “Professor Zhang is a specialist in the European economy. He's across all the latest developments.”",
+          "name": "ep-201123-meaning",
+          "title": "What does “sharenting” mean?",
           "isRequired": true,
           "choices": [
-            "keep something secret or under control",
-            "discuss work in a social setting",
-            "aware of and informed about something",
-            "everywhere or in large numbers"
+            "interfere with someone's responsibilities or offend them",
+            "interpersonal abilities such as communication and teamwork",
+            "take all of someone's money or resources",
+            "parents sharing details about their children online"
           ],
-          "correctAnswer": "aware of and informed about something"
+          "correctAnswer": "parents sharing details about their children online"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191216-meaning",
-          "title": "What does “take one for the team” mean in the episode?",
+          "name": "ep-201116-meaning",
+          "title": "Which expression has this meaning? “the amount of plastic an individual or activity uses or discards”",
           "isRequired": true,
           "choices": [
-            "admit that something you said was wrong",
-            "please carry on without worrying about me",
-            "avoid restarting an old argument or problem",
-            "accept a disadvantage to help your group"
+            "skeleton crew",
+            "plastic footprint",
+            "catch-22",
+            "a bright spark"
           ],
-          "correctAnswer": "accept a disadvantage to help your group"
+          "correctAnswer": "plastic footprint"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191209-meaning",
-          "title": "Which expression has this meaning? “be careful to behave politely”",
+          "name": "ep-201109-meaning",
+          "title": "What does “spoiler alert!” mean?",
           "isRequired": true,
           "choices": [
-            "mind your Ps and Qs",
-            "rinse repeat",
-            "on the table",
-            "small talk"
+            "the amount of plastic an individual or activity uses or discards",
+            "a warning that an important plot detail is about to be revealed",
+            "a place where you often spend time or used to spend time",
+            "someone who is often present in a particular place or setting"
           ],
-          "correctAnswer": "mind your Ps and Qs"
+          "correctAnswer": "a warning that an important plot detail is about to be revealed"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190722-context",
-          "title": "What does “milk it” mean in this example? “OK, don't milk it, Sam! You've told me a hundred times you've got tickets for the World Cup final.”",
+          "name": "ep-201102-meaning",
+          "title": "What does “listicle” mean?",
           "isRequired": true,
           "choices": [
-            "that unpleasant outcome should help you learn a lesson",
-            "aware of a secret or participating in a plan",
-            "take as much advantage of a situation as possible",
-            "suggest different ideas and see which ones people accept"
+            "a badly done piece of work",
+            "an exclamation of shock or alarm",
+            "a break from using digital devices",
+            "an article presented as a list"
           ],
-          "correctAnswer": "take as much advantage of a situation as possible"
+          "correctAnswer": "an article presented as a list"
         }
       ]
     }

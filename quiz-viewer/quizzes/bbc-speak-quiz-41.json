@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 41 (2022)",
-  "description": "Choose one answer per question. Episodes from 2022.",
+  "title": "The English We Speak — Quiz 41 (2024–2025)",
+  "description": "Choose one answer per question. Vocabulary from 2024 and 2025.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-221121-meaning",
-          "title": "What does “win hands down” mean in the episode?",
+          "name": "ep-240108-meaning",
+          "title": "Which expression has this meaning? “hard physical effort”",
           "isRequired": true,
           "choices": [
-            "win very easily",
-            "tough and practical",
-            "drawn irresistibly towards something",
-            "do extremely well"
+            "wing it",
+            "play a blinder",
+            "off base",
+            "elbow grease"
           ],
-          "correctAnswer": "win very easily"
+          "correctAnswer": "elbow grease"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220523-context",
-          "title": "What does “Tell me about it” mean in this example? “You're not happy with the new trilogy of films? Tell me about it.”",
+          "name": "ep-240102-meaning",
+          "title": "What does “bring to the party” mean?",
           "isRequired": true,
           "choices": [
-            "I know exactly what you mean because I share your experience",
-            "I understand and need no more explanation, or I'm already interested",
-            "there is no doubt or alternative interpretation",
-            "I can't remember it at the moment"
+            "experience a difficult period",
+            "offer a useful contribution",
+            "feel noticed and understood",
+            "hand over money reluctantly"
           ],
-          "correctAnswer": "I know exactly what you mean because I share your experience"
+          "correctAnswer": "offer a useful contribution"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221107-meaning",
-          "title": "Which expression has this meaning? “sit around with nothing to do”",
+          "name": "ep-251229-meaning",
+          "title": "Which expression has this meaning? “a chance to begin again”",
           "isRequired": true,
           "choices": [
-            "twiddle your thumbs",
-            "here for it",
-            "across",
-            "duck out"
+            "a fresh start",
+            "a memory like a sieve",
+            "a shock to the system",
+            "a necessary evil"
           ],
-          "correctAnswer": "twiddle your thumbs"
+          "correctAnswer": "a fresh start"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220509-context",
-          "title": "Which expression completes this example? “You think her second novel was better than her first? ____!” Hint — an expression of disbelief or of certainty that something will not happen.",
+          "name": "ep-251222-meaning",
+          "title": "What does “a little something” mean?",
           "isRequired": true,
           "choices": [
-            "a slippery slope",
-            "side quest",
-            "As if",
-            "mic drop"
+            "a small gift or token of appreciation",
+            "someone whose work provides an essential service",
+            "an attractive quality of energy or style",
+            "an odd but fairly harmless personal trait"
           ],
-          "correctAnswer": "As if"
+          "correctAnswer": "a small gift or token of appreciation"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221114-meaning",
-          "title": "What does “fever pitch” mean in the episode?",
+          "name": "ep-251215-meaning",
+          "title": "What does “moment of truth” mean?",
           "isRequired": true,
           "choices": [
-            "the situation is becoming more complicated or intriguing",
-            "a boast disguised as modesty or a complaint",
-            "a reminder that you only live once",
-            "an extremely high level of excitement or activity"
+            "a momentary inability to think or remember",
+            "the point when the real outcome becomes clear",
+            "someone who can shape people's opinions through social media",
+            "a setback or a piece of upsetting news"
           ],
-          "correctAnswer": "an extremely high level of excitement or activity"
+          "correctAnswer": "the point when the real outcome becomes clear"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-221031-meaning",
-          "title": "What does “get your act together” mean in the episode?",
+          "name": "ep-251208-meaning",
+          "title": "Which expression has this meaning? “keep someone alert and ready to respond”",
           "isRequired": true,
           "choices": [
-            "persuade someone to help or join in",
-            "share news so that everyone hears it",
-            "organise yourself and start behaving more effectively",
-            "make someone feel strong sympathy or affection"
+            "keep someone on their toes",
+            "take one for the team",
+            "try one's patience",
+            "be at a loss"
           ],
-          "correctAnswer": "organise yourself and start behaving more effectively"
+          "correctAnswer": "keep someone on their toes"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220425-context",
-          "title": "What does “bad hair day” mean in this example? “Today's a bad hair day for me – I feel a complete mess.”",
+          "name": "ep-251201-meaning",
+          "title": "What does “duck out” mean?",
           "isRequired": true,
           "choices": [
-            "a way to single out a particular feature or detail",
-            "a person who can do many different kinds of work",
-            "a situation in which climate change requires urgent action",
-            "a day when you feel or look below your best"
+            "leave quickly or avoid an obligation",
+            "make someone feel strong sympathy or affection",
+            "do what feels right for you",
+            "clumsy or lacking skill and care"
           ],
-          "correctAnswer": "a day when you feel or look below your best"
+          "correctAnswer": "leave quickly or avoid an obligation"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221024-meaning",
-          "title": "Which expression has this meaning? “something badly arranged or messed up”",
+          "name": "ep-251124-meaning",
+          "title": "What does “off base” mean?",
           "isRequired": true,
           "choices": [
-            "a sting in the tail",
-            "dog's dinner",
-            "fib",
-            "yikes!"
+            "achieve the needed result",
+            "feel noticed and understood",
+            "sulky or bad-tempered",
+            "mistaken or inaccurate"
           ],
-          "correctAnswer": "dog's dinner"
+          "correctAnswer": "mistaken or inaccurate"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221017-meaning",
-          "title": "What does “sitting pretty” mean in the episode?",
+          "name": "ep-251117-meaning",
+          "title": "Which expression has this meaning? “protect, support or mentor someone less experienced”",
           "isRequired": true,
           "choices": [
-            "in a comfortable or favourable position",
-            "dressing or acting to attract attention",
-            "lying unused for a long time",
-            "confused and unsure what to do"
+            "take one for the team",
+            "take it as a given",
+            "take someone under your wing",
+            "take the rough with the smooth"
           ],
-          "correctAnswer": "in a comfortable or favourable position"
+          "correctAnswer": "take someone under your wing"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220418-context",
-          "title": "Which expression completes this example? “My boyfriend says he'll take me to Venice for a mini break. ____!” Hint — a sceptical reaction to assurances someone may not keep.",
+          "name": "ep-251110-meaning",
+          "title": "What does “no two ways about it” mean?",
           "isRequired": true,
           "choices": [
-            "can-do attitude",
-            "Promises, promises",
-            "plan B",
-            "flow state"
+            "that's typical of what always happens to me",
+            "there is no doubt or alternative interpretation",
+            "it suggests a particular atmosphere or style",
+            "it creates a lingering unpleasant feeling or impression"
           ],
-          "correctAnswer": "Promises, promises"
+          "correctAnswer": "there is no doubt or alternative interpretation"
         }
       ]
     }

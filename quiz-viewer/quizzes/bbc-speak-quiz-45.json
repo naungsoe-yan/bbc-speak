@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 45 (2022)",
-  "description": "Choose one answer per question. Episodes from 2022.",
+  "title": "The English We Speak — Quiz 45 (2025)",
+  "description": "Choose one answer per question. Vocabulary from 2025.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220530-meaning",
-          "title": "Which expression has this meaning? “very special, luxurious treatment”",
+          "name": "ep-250407-meaning",
+          "title": "What does “do it for the plot” mean?",
           "isRequired": true,
           "choices": [
-            "not looking too clever",
-            "the royal treatment",
-            "all over the shop",
-            "out of order"
+            "do something for the experience or the story it will make",
+            "control who gets access to information, resources or a group",
+            "take a comment very seriously or be deeply affected by it",
+            "delay dealing with a problem by pushing it into the future"
           ],
-          "correctAnswer": "the royal treatment"
+          "correctAnswer": "do something for the experience or the story it will make"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221128-context",
-          "title": "What does “bite your tongue” mean in this example? “I know the food's not great, but please bite your tongue and just eat it.”",
+          "name": "ep-250331-meaning",
+          "title": "Which expression has this meaning? “decide not to act on a mistake or offence”",
           "isRequired": true,
           "choices": [
-            "send a brief electronic message",
-            "stop yourself from saying something",
-            "wait patiently for an opportunity",
-            "light conversation about everyday subjects"
+            "let sleeping dogs lie",
+            "let something slide",
+            "let loose",
+            "let the dust settle"
           ],
-          "correctAnswer": "stop yourself from saying something"
+          "correctAnswer": "let something slide"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220523-meaning",
-          "title": "What does “tell me about it” mean in the episode?",
+          "name": "ep-250324-meaning",
+          "title": "What does “twist someone's arm” mean?",
           "isRequired": true,
           "choices": [
-            "I am in the same situation as you",
-            "you are the one who ends up looking foolish",
-            "I know exactly what you mean because I share your experience",
-            "I admit you are right about that point"
+            "extra energy, strength or impact",
+            "repeat the same process again",
+            "disappear suddenly without a trace",
+            "persuade someone who is reluctant"
           ],
-          "correctAnswer": "I know exactly what you mean because I share your experience"
+          "correctAnswer": "persuade someone who is reluctant"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221107-context",
-          "title": "Which expression completes this example? “Just ____ while we work out how the computer works.” Hint — sit around with nothing to do.",
+          "name": "ep-250317-meaning",
+          "title": "What does “have someone on” mean?",
           "isRequired": true,
           "choices": [
-            "kick something into the long grass",
-            "twiddle your thumbs",
-            "twig",
-            "have a go"
+            "trick someone playfully",
+            "do extremely well",
+            "of excellent quality",
+            "stop talking"
           ],
-          "correctAnswer": "twiddle your thumbs"
+          "correctAnswer": "trick someone playfully"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220516-meaning",
-          "title": "What does “creatively bankrupt” mean in the episode?",
+          "name": "ep-250310-meaning",
+          "title": "Which expression has this meaning? “a positive belief that you can get things done”",
           "isRequired": true,
           "choices": [
-            "lacking original ideas",
-            "slightly annoyed or offended",
-            "disorganised or scattered everywhere",
-            "unhappy or discouraged"
+            "can-do attitude",
+            "carbon footprint",
+            "thanks a bunch",
+            "a wake-up call"
           ],
-          "correctAnswer": "lacking original ideas"
+          "correctAnswer": "can-do attitude"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220509-meaning",
-          "title": "Which expression has this meaning? “an expression of disbelief or of certainty that something will not happen”",
+          "name": "ep-250303-meaning",
+          "title": "What does “go-to” mean?",
           "isRequired": true,
           "choices": [
-            "catch-22",
-            "famous last words",
-            "as if",
-            "plastic footprint"
-          ],
-          "correctAnswer": "as if"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-221114-context",
-          "title": "What does “fever pitch” mean in this example? “Anger reached fever pitch after the referee said it wasn't a goal.”",
-          "isRequired": true,
-          "choices": [
-            "a problem that is yours to deal with",
             "the person or thing you usually rely on",
-            "the point when the real outcome becomes clear",
+            "a feeling something is true without clear proof",
+            "a remark when an unexpected connection turns up",
             "an extremely high level of excitement or activity"
           ],
-          "correctAnswer": "an extremely high level of excitement or activity"
+          "correctAnswer": "the person or thing you usually rely on"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220502-meaning",
-          "title": "What does “-ish” mean in the episode?",
+          "name": "ep-250224-meaning",
+          "title": "What does “skedaddle” mean?",
           "isRequired": true,
           "choices": [
-            "an additional skill or ability",
-            "a suffix meaning approximately or somewhat",
-            "an expression introducing a surprising discovery",
-            "something very easy to do"
+            "help you remember something",
+            "provoke disagreement or trouble",
+            "be careful to behave politely",
+            "leave in a hurry"
           ],
-          "correctAnswer": "a suffix meaning approximately or somewhat"
+          "correctAnswer": "leave in a hurry"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220425-meaning",
-          "title": "What does “bad hair day” mean in the episode?",
+          "name": "ep-250210-meaning",
+          "title": "Which expression has this meaning? “be ignored or fail to get a response”",
           "isRequired": true,
           "choices": [
-            "people whose paths briefly cross without much opportunity to connect",
-            "an extremely ambitious project with an uncertain chance of success",
-            "a day when you feel or look below your best",
-            "a humorous way to refer to laughter or amusement online"
+            "fill your boots",
+            "hits different",
+            "fall on stony ground",
+            "walk someone through"
           ],
-          "correctAnswer": "a day when you feel or look below your best"
+          "correctAnswer": "fall on stony ground"
         },
         {
           "type": "radiogroup",
-          "name": "ep-221024-context",
-          "title": "Which expression completes this example? “He made a ____ of his final project and failed the course.” Hint — something badly arranged or messed up.",
+          "name": "ep-250203-meaning",
+          "title": "What does “make a rod for your own back” mean?",
           "isRequired": true,
           "choices": [
-            "bigwig",
-            "fib",
-            "all hands on deck",
-            "dog's dinner"
+            "tedious or more trouble than it is worth",
+            "causes a strong feeling of disgust or discomfort",
+            "do something that creates difficulties for yourself later",
+            "make a lot of money with apparent ease"
           ],
-          "correctAnswer": "dog's dinner"
+          "correctAnswer": "do something that creates difficulties for yourself later"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250127-meaning",
+          "title": "What does “ship” mean?",
+          "isRequired": true,
+          "choices": [
+            "more difficult to do than it is to suggest",
+            "get away from a situation as fast as possible",
+            "support or imagine two people as a romantic couple",
+            "decide not to act on a mistake or offence"
+          ],
+          "correctAnswer": "support or imagine two people as a romantic couple"
         }
       ]
     }

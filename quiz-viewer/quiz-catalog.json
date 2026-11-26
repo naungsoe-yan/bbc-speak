@@ -1,7 +1,7 @@
 [
   {
-    "path": "quizzes/the-english-we-speak-2017-sample.json",
-    "title": "The English We Speak (2017) — Sample Quiz"
+    "path": "quizzes/bbc-speak-quiz-01.json",
+    "title": "The English We Speak — Quiz 01 (2017)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-02.json",
@@ -13,19 +13,19 @@
   },
   {
     "path": "quizzes/bbc-speak-quiz-04.json",
-    "title": "The English We Speak — Quiz 04 (2017)"
+    "title": "The English We Speak — Quiz 04 (2017–2018)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-05.json",
-    "title": "The English We Speak — Quiz 05 (2017)"
+    "title": "The English We Speak — Quiz 05 (2018)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-06.json",
-    "title": "The English We Speak — Quiz 06 (2017)"
+    "title": "The English We Speak — Quiz 06 (2018)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-07.json",
-    "title": "The English We Speak — Quiz 07 (2017–2018)"
+    "title": "The English We Speak — Quiz 07 (2018)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-08.json",
@@ -33,290 +33,170 @@
   },
   {
     "path": "quizzes/bbc-speak-quiz-09.json",
-    "title": "The English We Speak — Quiz 09 (2018)"
+    "title": "The English We Speak — Quiz 09 (2018–2019)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-10.json",
-    "title": "The English We Speak — Quiz 10 (2018)"
+    "title": "The English We Speak — Quiz 10 (2019)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-11.json",
-    "title": "The English We Speak — Quiz 11 (2018)"
+    "title": "The English We Speak — Quiz 11 (2019)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-12.json",
-    "title": "The English We Speak — Quiz 12 (2018)"
+    "title": "The English We Speak — Quiz 12 (2019)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-13.json",
-    "title": "The English We Speak — Quiz 13 (2018)"
+    "title": "The English We Speak — Quiz 13 (2019)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-14.json",
-    "title": "The English We Speak — Quiz 14 (2018)"
+    "title": "The English We Speak — Quiz 14 (2019)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-15.json",
-    "title": "The English We Speak — Quiz 15 (2018–2019)"
+    "title": "The English We Speak — Quiz 15 (2019–2020)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-16.json",
-    "title": "The English We Speak — Quiz 16 (2019)"
+    "title": "The English We Speak — Quiz 16 (2020)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-17.json",
-    "title": "The English We Speak — Quiz 17 (2019)"
+    "title": "The English We Speak — Quiz 17 (2020)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-18.json",
-    "title": "The English We Speak — Quiz 18 (2019)"
+    "title": "The English We Speak — Quiz 18 (2020)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-19.json",
-    "title": "The English We Speak — Quiz 19 (2019)"
+    "title": "The English We Speak — Quiz 19 (2020)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-20.json",
-    "title": "The English We Speak — Quiz 20 (2019)"
+    "title": "The English We Speak — Quiz 20 (2020–2021)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-21.json",
-    "title": "The English We Speak — Quiz 21 (2019)"
+    "title": "The English We Speak — Quiz 21 (2021)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-22.json",
-    "title": "The English We Speak — Quiz 22 (2019)"
+    "title": "The English We Speak — Quiz 22 (2021)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-23.json",
-    "title": "The English We Speak — Quiz 23 (2019–2020)"
+    "title": "The English We Speak — Quiz 23 (2021)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-24.json",
-    "title": "The English We Speak — Quiz 24 (2020)"
+    "title": "The English We Speak — Quiz 24 (2021)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-25.json",
-    "title": "The English We Speak — Quiz 25 (2020)"
+    "title": "The English We Speak — Quiz 25 (2021–2022)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-26.json",
-    "title": "The English We Speak — Quiz 26 (2020)"
+    "title": "The English We Speak — Quiz 26 (2022)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-27.json",
-    "title": "The English We Speak — Quiz 27 (2020)"
+    "title": "The English We Speak — Quiz 27 (2022)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-28.json",
-    "title": "The English We Speak — Quiz 28 (2020)"
+    "title": "The English We Speak — Quiz 28 (2022)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-29.json",
-    "title": "The English We Speak — Quiz 29 (2020)"
+    "title": "The English We Speak — Quiz 29 (2022)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-30.json",
-    "title": "The English We Speak — Quiz 30 (2020)"
+    "title": "The English We Speak — Quiz 30 (2022–2023)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-31.json",
-    "title": "The English We Speak — Quiz 31 (2020)"
+    "title": "The English We Speak — Quiz 31 (2023)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-32.json",
-    "title": "The English We Speak — Quiz 32 (2021)"
+    "title": "The English We Speak — Quiz 32 (2023)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-33.json",
-    "title": "The English We Speak — Quiz 33 (2021)"
+    "title": "The English We Speak — Quiz 33 (2023)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-34.json",
-    "title": "The English We Speak — Quiz 34 (2021)"
+    "title": "The English We Speak — Quiz 34 (2023)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-35.json",
-    "title": "The English We Speak — Quiz 35 (2021)"
+    "title": "The English We Speak — Quiz 35 (2023–2024)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-36.json",
-    "title": "The English We Speak — Quiz 36 (2021)"
+    "title": "The English We Speak — Quiz 36 (2024)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-37.json",
-    "title": "The English We Speak — Quiz 37 (2021)"
+    "title": "The English We Speak — Quiz 37 (2024)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-38.json",
-    "title": "The English We Speak — Quiz 38 (2021)"
+    "title": "The English We Speak — Quiz 38 (2024)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-39.json",
-    "title": "The English We Speak — Quiz 39 (2021)"
+    "title": "The English We Speak — Quiz 39 (2024)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-40.json",
-    "title": "The English We Speak — Quiz 40 (2021–2022)"
+    "title": "The English We Speak — Quiz 40 (2024)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-41.json",
-    "title": "The English We Speak — Quiz 41 (2022)"
+    "title": "The English We Speak — Quiz 41 (2024–2025)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-42.json",
-    "title": "The English We Speak — Quiz 42 (2022)"
+    "title": "The English We Speak — Quiz 42 (2025)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-43.json",
-    "title": "The English We Speak — Quiz 43 (2022)"
+    "title": "The English We Speak — Quiz 43 (2025)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-44.json",
-    "title": "The English We Speak — Quiz 44 (2022)"
+    "title": "The English We Speak — Quiz 44 (2025)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-45.json",
-    "title": "The English We Speak — Quiz 45 (2022)"
+    "title": "The English We Speak — Quiz 45 (2025)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-46.json",
-    "title": "The English We Speak — Quiz 46 (2022)"
+    "title": "The English We Speak — Quiz 46 (2025–2026)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-47.json",
-    "title": "The English We Speak — Quiz 47 (2022)"
+    "title": "The English We Speak — Quiz 47 (2026)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-48.json",
-    "title": "The English We Speak — Quiz 48 (2022–2023)"
+    "title": "The English We Speak — Quiz 48 (2026)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-49.json",
-    "title": "The English We Speak — Quiz 49 (2023)"
+    "title": "The English We Speak — Quiz 49 (2026)"
   },
   {
     "path": "quizzes/bbc-speak-quiz-50.json",
-    "title": "The English We Speak — Quiz 50 (2023)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-51.json",
-    "title": "The English We Speak — Quiz 51 (2023)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-52.json",
-    "title": "The English We Speak — Quiz 52 (2023)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-53.json",
-    "title": "The English We Speak — Quiz 53 (2023)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-54.json",
-    "title": "The English We Speak — Quiz 54 (2023)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-55.json",
-    "title": "The English We Speak — Quiz 55 (2023)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-56.json",
-    "title": "The English We Speak — Quiz 56 (2023–2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-57.json",
-    "title": "The English We Speak — Quiz 57 (2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-58.json",
-    "title": "The English We Speak — Quiz 58 (2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-59.json",
-    "title": "The English We Speak — Quiz 59 (2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-60.json",
-    "title": "The English We Speak — Quiz 60 (2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-61.json",
-    "title": "The English We Speak — Quiz 61 (2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-62.json",
-    "title": "The English We Speak — Quiz 62 (2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-63.json",
-    "title": "The English We Speak — Quiz 63 (2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-64.json",
-    "title": "The English We Speak — Quiz 64 (2024)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-65.json",
-    "title": "The English We Speak — Quiz 65 (2024–2025)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-66.json",
-    "title": "The English We Speak — Quiz 66 (2025)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-67.json",
-    "title": "The English We Speak — Quiz 67 (2025)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-68.json",
-    "title": "The English We Speak — Quiz 68 (2025)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-69.json",
-    "title": "The English We Speak — Quiz 69 (2025)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-70.json",
-    "title": "The English We Speak — Quiz 70 (2025)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-71.json",
-    "title": "The English We Speak — Quiz 71 (2025)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-72.json",
-    "title": "The English We Speak — Quiz 72 (2025)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-73.json",
-    "title": "The English We Speak — Quiz 73 (2025–2026)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-74.json",
-    "title": "The English We Speak — Quiz 74 (2026)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-75.json",
-    "title": "The English We Speak — Quiz 75 (2026)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-76.json",
-    "title": "The English We Speak — Quiz 76 (2026)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-77.json",
-    "title": "The English We Speak — Quiz 77 (2026)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-78.json",
-    "title": "The English We Speak — Quiz 78 (2026)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-79.json",
-    "title": "The English We Speak — Quiz 79 (2026)"
-  },
-  {
-    "path": "quizzes/bbc-speak-quiz-80.json",
-    "title": "The English We Speak — Quiz 80 (2026)"
+    "title": "The English We Speak — Quiz 50 (2026)"
   }
 ]

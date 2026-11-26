@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 37 (2021)",
-  "description": "Choose one answer per question. Episodes from 2021.",
+  "title": "The English We Speak — Quiz 37 (2024)",
+  "description": "Choose one answer per question. Vocabulary from 2024.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-211213-context",
-          "title": "What does “not looking too clever” mean in this example? “I think you should go and see a doctor – you're not looking too clever.”",
+          "name": "ep-241014-meaning",
+          "title": "What does “makes my skin crawl” mean?",
           "isRequired": true,
           "choices": [
-            "lacking original ideas",
-            "unhappy or discouraged",
-            "looking or feeling unwell",
-            "strictly following the rules"
+            "tedious or more trouble than it is worth",
+            "react quickly and effectively to an unexpected situation",
+            "give only the main points of a story",
+            "causes a strong feeling of disgust or discomfort"
           ],
-          "correctAnswer": "looking or feeling unwell"
+          "correctAnswer": "causes a strong feeling of disgust or discomfort"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210517-meaning",
-          "title": "What does “push back” mean in the episode?",
+          "name": "ep-241007-meaning",
+          "title": "Which expression has this meaning? “a difficult task that requires a lot of effort”",
           "isRequired": true,
           "choices": [
-            "meet a series of difficult or inconvenient requirements",
-            "feel particular affection for someone or something",
-            "delay or postpone something until a later date",
-            "take or enjoy as much as you want"
+            "wet weekend",
+            "an uphill task",
+            "can-do attitude",
+            "moonshot"
           ],
-          "correctAnswer": "delay or postpone something until a later date"
+          "correctAnswer": "an uphill task"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210510-meaning",
-          "title": "Which expression has this meaning? “someone especially good at or strongly associated with something”",
+          "name": "ep-240930-meaning",
+          "title": "What does “bide your time” mean?",
           "isRequired": true,
           "choices": [
-            "the name of the game",
-            "the gift that keeps on giving",
-            "the best of both worlds",
-            "the CEO of"
+            "come to realise or understand something",
+            "stop yourself from saying something",
+            "all day and all night",
+            "wait patiently for an opportunity"
           ],
-          "correctAnswer": "the CEO of"
+          "correctAnswer": "wait patiently for an opportunity"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211129-context",
-          "title": "What does “I'll give you that” mean in this example? “I'm not a fan of her music, but she's a great singer – I'll give you that!”",
+          "name": "ep-240923-meaning",
+          "title": "What does “from the get-go” mean?",
           "isRequired": true,
           "choices": [
-            "I admit you are right about that point",
-            "it creates a lingering unpleasant feeling or impression",
-            "I don't know or understand the answer",
-            "that's typical of what always happens to me"
+            "exaggerate praise or emotion",
+            "without planning or order",
+            "leave in a hurry",
+            "from the very beginning"
           ],
-          "correctAnswer": "I admit you are right about that point"
+          "correctAnswer": "from the very beginning"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210503-meaning",
-          "title": "What does “zip it!” mean in the episode?",
+          "name": "ep-240916-meaning",
+          "title": "Which expression has this meaning? “a place where you often spend time or used to spend time”",
           "isRequired": true,
           "choices": [
-            "and other similar things",
-            "stop talking",
-            "hurry up",
-            "basic and ordinary"
+            "plastic footprint",
+            "a slippery slope",
+            "famous last words",
+            "stomping ground"
           ],
-          "correctAnswer": "stop talking"
+          "correctAnswer": "stomping ground"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-210426-meaning",
-          "title": "What does “botch job” mean in the episode?",
+          "name": "ep-240909-meaning",
+          "title": "What does “tug at the heartstrings” mean?",
           "isRequired": true,
           "choices": [
-            "the decisive period when action is needed",
-            "something that makes you feel second-hand embarrassment",
-            "a badly done piece of work",
-            "a break from using digital devices"
+            "make someone feel strong sympathy or affection",
+            "parents sharing details about their children online",
+            "admit that something you said was wrong",
+            "so quietly that others can barely hear"
           ],
-          "correctAnswer": "a badly done piece of work"
+          "correctAnswer": "make someone feel strong sympathy or affection"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211018-context",
-          "title": "What does “No cap” mean in this example? “I don't like those mushrooms. No cap, they taste awful.”",
+          "name": "ep-240902-meaning",
+          "title": "What does “clutch at straws” mean?",
           "isRequired": true,
           "choices": [
-            "staying temporarily in other people's homes",
-            "honestly, without lying or exaggerating",
-            "slightly annoyed or offended",
-            "deliberately delay progress on something"
+            "take a casual interest in an activity",
+            "try unlikely solutions because you are desperate",
+            "be good at detecting or finding something",
+            "all the details of how something works"
           ],
-          "correctAnswer": "honestly, without lying or exaggerating"
+          "correctAnswer": "try unlikely solutions because you are desperate"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210419-meaning",
-          "title": "Which expression has this meaning? “it's excellent, particularly when said about music”",
+          "name": "ep-240826-meaning",
+          "title": "Which expression has this meaning? “increase the intensity or level of something”",
           "isRequired": true,
           "choices": [
-            "it leaves a bad taste in your mouth",
-            "it beats me",
-            "it escapes me",
-            "it slaps!"
+            "crank up",
+            "one step at a time",
+            "let loose",
+            "bleed someone dry"
           ],
-          "correctAnswer": "it slaps!"
+          "correctAnswer": "crank up"
         },
         {
           "type": "radiogroup",
-          "name": "ep-211011-context",
-          "title": "What does “moreish” mean in this example? “Have you tried that cake? It's really moreish.”",
+          "name": "ep-240819-meaning",
+          "title": "What does “find your groove” mean?",
           "isRequired": true,
           "choices": [
-            "allow someone to do things independently without supervision",
-            "be ignored or fail to get a response",
-            "react quickly and effectively to an unexpected situation",
-            "so enjoyable to eat that you want more"
+            "become easy from this point onward, or get steadily worse",
+            "notice how people feel and adapt your behaviour to the situation",
+            "find a comfortable and effective rhythm in what you are doing",
+            "take shortcuts that save effort at the expense of quality"
           ],
-          "correctAnswer": "so enjoyable to eat that you want more"
+          "correctAnswer": "find a comfortable and effective rhythm in what you are doing"
         },
         {
           "type": "radiogroup",
-          "name": "ep-210412-meaning",
-          "title": "What does “have a lot of plates spinning” mean in the episode?",
+          "name": "ep-240812-meaning",
+          "title": "What does “top-notch” mean?",
           "isRequired": true,
           "choices": [
-            "return to a point similar to where things began",
-            "did exactly what the situation called for, often impressively",
-            "manage many activities or responsibilities at the same time",
-            "communicate in a way someone understands or relates to"
+            "trick someone playfully",
+            "perform extremely well",
+            "do extremely well",
+            "of excellent quality"
           ],
-          "correctAnswer": "manage many activities or responsibilities at the same time"
+          "correctAnswer": "of excellent quality"
         }
       ]
     }

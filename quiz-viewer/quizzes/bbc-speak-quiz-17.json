@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 17 (2019)",
-  "description": "Choose one answer per question. Episodes from 2019.",
+  "title": "The English We Speak — Quiz 17 (2020)",
+  "description": "Choose one answer per question. Vocabulary from 2020.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-191014-meaning",
-          "title": "What does “tiger mother” mean in the episode?",
+          "name": "ep-200817-meaning",
+          "title": "What does “flatten the curve” mean?",
           "isRequired": true,
           "choices": [
-            "the same solution or approach is intended to suit everyone",
-            "a highly demanding parent who pushes a child to succeed",
-            "someone working directly where a difficult situation is taking place",
-            "a day when you feel or look below your best"
+            "tedious or more trouble than it is worth",
+            "irritation or restlessness caused by being stuck indoors",
+            "reduce the peak on a graph, such as the peak number of infections",
+            "guide someone through a process step by step"
           ],
-          "correctAnswer": "a highly demanding parent who pushes a child to succeed"
+          "correctAnswer": "reduce the peak on a graph, such as the peak number of infections"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190527-context",
-          "title": "What does “clever clogs” mean in this example? “If you're such a clever clogs, why don't you work out our accounts?”",
+          "name": "ep-200810-meaning",
+          "title": "What does “living in a bubble” mean?",
           "isRequired": true,
           "choices": [
-            "a day when you feel or look below your best",
-            "a chance choice made in the hope that it turns out well",
-            "a person who annoys others by showing off how clever they are",
-            "a confident remark that may soon turn out to be wrong"
+            "in a phase of life focused on travelling",
+            "being cut off from other experiences or opinions",
+            "complicated reasoning used to justify or explain something",
+            "annoyed or bitter, especially after a disappointment"
           ],
-          "correctAnswer": "a person who annoys others by showing off how clever they are"
+          "correctAnswer": "being cut off from other experiences or opinions"
         },
         {
           "type": "radiogroup",
-          "name": "ep-191007-meaning",
-          "title": "Which expression has this meaning? “someone or something that spoils the fun”",
+          "name": "ep-200803-meaning",
+          "title": "Which expression has this meaning? “publicly rejected or boycotted for something deemed unacceptable”",
           "isRequired": true,
           "choices": [
-            "scatterbrain",
-            "beige flag",
-            "buzzkill",
-            "furlough"
+            "up to my eyes in",
+            "living in a bubble",
+            "mental gymnastics",
+            "cancelled"
           ],
-          "correctAnswer": "buzzkill"
+          "correctAnswer": "cancelled"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190930-meaning",
-          "title": "What does “buyer's remorse” mean in the episode?",
+          "name": "ep-200727-meaning",
+          "title": "What does “new normal” mean?",
           "isRequired": true,
           "choices": [
-            "about to experience something enjoyable",
-            "extra energy, strength or impact",
-            "call me on the phone",
-            "regret after making a purchase"
+            "someone with a great deal of experience",
+            "a person who is forgetful or disorganised",
+            "an appealing quality of liveliness or flavour",
+            "a changed situation that has become usual"
           ],
-          "correctAnswer": "regret after making a purchase"
+          "correctAnswer": "a changed situation that has become usual"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190520-context",
-          "title": "What does “couch surfing” mean in this example? “I've been couch surfing around the world. It's a great way to meet other people and it makes travelling affordable.”",
+          "name": "ep-200720-meaning",
+          "title": "What does “a slippery slope” mean?",
           "isRequired": true,
           "choices": [
-            "understand how a situation really works",
-            "much less good than something else",
-            "staying temporarily in other people's homes",
-            "everything available, including all the extras"
+            "a gesture or remark that ends a performance or argument decisively",
+            "a course of action that can lead to increasingly serious consequences",
+            "an extremely ambitious project with an uncertain chance of success",
+            "a problem in which each solution depends on something the problem prevents"
           ],
-          "correctAnswer": "staying temporarily in other people's homes"
+          "correctAnswer": "a course of action that can lead to increasingly serious consequences"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-190923-meaning",
-          "title": "What does “freecycle” mean in the episode?",
+          "name": "ep-200713-meaning",
+          "title": "Which expression has this meaning? “make a subtle or indirect criticism”",
           "isRequired": true,
           "choices": [
-            "give away reusable things for free",
-            "keep going through a difficult situation",
-            "sit around with nothing to do",
-            "persist until a difficult period is over"
+            "extra",
+            "throw in the towel",
+            "throw shade",
+            "one-up"
           ],
-          "correctAnswer": "give away reusable things for free"
+          "correctAnswer": "throw shade"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190408-context",
-          "title": "What does “laughing all the way to the bank” mean in this example? “Now the two companies have merged, shareholders will be laughing all the way to the bank!”",
+          "name": "ep-200706-meaning",
+          "title": "What does “bite the bullet” mean?",
           "isRequired": true,
           "choices": [
-            "give only the main points of a story",
-            "tell someone extensive details about your personal history",
-            "has an unusually strong or distinctive emotional effect",
-            "make a lot of money with apparent ease"
+            "face a difficult or unpleasant task you have been avoiding",
+            "while something is happening, with little or no advance preparation",
+            "be unable to identify exactly what feels wrong or different",
+            "time off spent doing something similar to your usual work"
           ],
-          "correctAnswer": "make a lot of money with apparent ease"
+          "correctAnswer": "face a difficult or unpleasant task you have been avoiding"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190916-meaning",
-          "title": "Which expression has this meaning? “the amount of greenhouse-gas emissions linked to an activity”",
+          "name": "ep-200629-meaning",
+          "title": "What does “blended working” mean?",
           "isRequired": true,
           "choices": [
-            "a legend in one's lifetime",
-            "carbon footprint",
-            "the CEO of",
-            "a wake-up call"
+            "combining remote work with work at a shared workplace",
+            "in a phase of life focused on travelling",
+            "discovered in the act of doing something wrong",
+            "complicated reasoning used to justify or explain something"
           ],
-          "correctAnswer": "carbon footprint"
+          "correctAnswer": "combining remote work with work at a shared workplace"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190909-meaning",
-          "title": "What does “cough up” mean in the episode?",
+          "name": "ep-200622-meaning",
+          "title": "Which expression has this meaning? “pleasure at not having to take part in something”",
           "isRequired": true,
           "choices": [
-            "stop yourself from saying something",
-            "do something very badly",
-            "hand over money reluctantly",
-            "share the latest gossip"
+            "nomophobia",
+            "in on it",
+            "muddle along",
+            "JOMO"
           ],
-          "correctAnswer": "hand over money reluctantly"
+          "correctAnswer": "JOMO"
         },
         {
           "type": "radiogroup",
-          "name": "ep-190311-context",
-          "title": "Which expression completes this example? “Well you have to ____ but good luck!” Hint — accept the bad parts of life along with the good.",
+          "name": "ep-200615-meaning",
+          "title": "What does “furlough” mean?",
           "isRequired": true,
           "choices": [
-            "take something to heart",
-            "be all downhill",
-            "take the plunge",
-            "take the rough with the smooth"
+            "a temporary leave of absence from work",
+            "an appealing quality of liveliness or flavour",
+            "an unexpectedly upsetting or unsettling experience",
+            "a momentary inability to think or remember"
           ],
-          "correctAnswer": "take the rough with the smooth"
+          "correctAnswer": "a temporary leave of absence from work"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 04 (2017)",
-  "description": "Choose one answer per question. Episodes from 2017.",
+  "title": "The English We Speak — Quiz 04 (2017–2018)",
+  "description": "Choose one answer per question. Vocabulary from 2017 and 2018.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-170829-meaning",
-          "title": "Which expression has this meaning? “dishonest tricks or suspicious behaviour”",
+          "name": "ep-170530-meaning",
+          "title": "What does “long” mean?",
           "isRequired": true,
           "choices": [
-            "bide your time",
-            "jiggery-pokery",
-            "take the wheel",
-            "oomph"
-          ],
-          "correctAnswer": "jiggery-pokery"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-170530-context",
-          "title": "What does “long” mean in this example? “I can't believe you're cleaning the whole house. That's long, bro. Come out and enjoy the sun.”",
-          "isRequired": true,
-          "choices": [
-            "aware of a secret or participating in a plan",
-            "be ignored or fail to get a response",
-            "tedious or more trouble than it is worth",
-            "no longer willing to put up with something"
+            "stretch a limited supply so that it lasts",
+            "close to discovering a useful idea or explanation",
+            "replace old things or habits with new ones",
+            "tedious or more trouble than it is worth"
           ],
           "correctAnswer": "tedious or more trouble than it is worth"
         },
         {
           "type": "radiogroup",
-          "name": "ep-170822-meaning",
-          "title": "What does “left, right, and centre” mean in the episode?",
+          "name": "ep-170523-meaning",
+          "title": "What does “not half” mean?",
           "isRequired": true,
           "choices": [
-            "everywhere or in large numbers",
-            "give up and admit defeat",
-            "your best level of performance",
-            "take control of a situation"
+            "definitely or very much so",
+            "staying temporarily in other people's homes",
+            "exactly what is needed",
+            "underestimate your own ability or value"
           ],
-          "correctAnswer": "everywhere or in large numbers"
+          "correctAnswer": "definitely or very much so"
         },
         {
           "type": "radiogroup",
-          "name": "ep-170815-meaning",
-          "title": "What does “donkey's years” mean in the episode?",
+          "name": "ep-170516-meaning",
+          "title": "Which expression has this meaning? “disorganised or scattered everywhere”",
           "isRequired": true,
           "choices": [
-            "the pressure is on",
-            "a fussy or old-fashioned person",
-            "something worth thinking about",
-            "a very long time"
+            "warts and all",
+            "just the ticket",
+            "all over the shop",
+            "all at sea"
           ],
-          "correctAnswer": "a very long time"
+          "correctAnswer": "all over the shop"
         },
         {
           "type": "radiogroup",
-          "name": "ep-170516-context",
-          "title": "What does “all over the shop” mean in this example? “Where were you? We looked all over the shop for you.”",
+          "name": "ep-170509-meaning",
+          "title": "What does “it comes with the territory” mean?",
           "isRequired": true,
           "choices": [
-            "slightly annoyed or offended",
-            "in many different places",
-            "strictly following the rules",
-            "exactly what is needed"
+            "even capable people make mistakes or have bad luck",
+            "it's excellent, particularly when said about music",
+            "it is a normal part of the situation or job",
+            "I understand and need no more explanation, or I'm already interested"
           ],
-          "correctAnswer": "in many different places"
+          "correctAnswer": "it is a normal part of the situation or job"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170502-meaning",
+          "title": "What does “it won't wash” mean?",
+          "isRequired": true,
+          "choices": [
+            "it won't be believed or accepted",
+            "it's excellent, particularly when said about music",
+            "it suggests a particular atmosphere or style",
+            "I will help or support you"
+          ],
+          "correctAnswer": "it won't be believed or accepted"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-170808-meaning",
-          "title": "Which expression has this meaning? “call me on the phone”",
+          "name": "ep-170425-meaning",
+          "title": "Which expression has this meaning? “a person who can do many different kinds of work”",
           "isRequired": true,
           "choices": [
-            "thirsty",
-            "wiggle room",
-            "give us a bell",
-            "have a go"
+            "lolz",
+            "happy days",
+            "jack-of-all-trades",
+            "eat your heart out"
           ],
-          "correctAnswer": "give us a bell"
+          "correctAnswer": "jack-of-all-trades"
         },
         {
           "type": "radiogroup",
-          "name": "ep-170425-context",
-          "title": "What does “jack-of-all-trades” mean in this example? “If you need any work doing to your house, get my Dad round – he's a jack-of-all-trades!”",
+          "name": "ep-181231-meaning",
+          "title": "Which expression has this meaning? “an angry or dramatic disagreement”",
           "isRequired": true,
           "choices": [
-            "something you can still do easily after a long break",
-            "an environment where people hear only views like their own",
-            "a person who can do many different kinds of work",
+            "digital detox",
+            "fireworks",
+            "the flip side",
+            "a walk in the park"
+          ],
+          "correctAnswer": "fireworks"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181224-meaning",
+          "title": "What does “have all your Christmases come at once” mean?",
+          "isRequired": true,
+          "choices": [
+            "have no evidence or justification for your position",
+            "mock someone sharply, often in a humorous way",
+            "experience several wonderful things at the same time",
+            "react quickly and effectively to an unexpected situation"
+          ],
+          "correctAnswer": "experience several wonderful things at the same time"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181217-meaning",
+          "title": "What does “it's the thought that counts” mean?",
+          "isRequired": true,
+          "choices": [
+            "someone who is often present in a particular place or setting",
+            "the amount of plastic an individual or activity uses or discards",
+            "the care behind a gift matters more than the gift itself",
             "people whose paths briefly cross without much opportunity to connect"
           ],
-          "correctAnswer": "a person who can do many different kinds of work"
+          "correctAnswer": "the care behind a gift matters more than the gift itself"
         },
         {
           "type": "radiogroup",
-          "name": "ep-170801-meaning",
-          "title": "What does “echo chamber” mean in the episode?",
+          "name": "ep-181210-meaning",
+          "title": "Which expression has this meaning? “a break from using digital devices”",
           "isRequired": true,
           "choices": [
-            "an environment where people hear only views like their own",
-            "a situation in which climate change requires urgent action",
-            "the advantages of two different situations at the same time",
-            "someone who is often present in a particular place or setting"
+            "lo and behold",
+            "digital detox",
+            "fib",
+            "-core"
           ],
-          "correctAnswer": "an environment where people hear only views like their own"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-171120-context",
-          "title": "Which expression completes this example? “We're planning ____ for Dad's 70th birthday, I hope you can come.” Hint — a lively party.",
-          "isRequired": true,
-          "choices": [
-            "a shock to the system",
-            "a memory like a sieve",
-            "a flying start",
-            "a knees-up"
-          ],
-          "correctAnswer": "a knees-up"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-170725-meaning",
-          "title": "What does “snowflake” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "someone regarded as overly sensitive",
-            "an angry or dramatic disagreement",
-            "everyone is needed to help",
-            "something very easy to do"
-          ],
-          "correctAnswer": "someone regarded as overly sensitive"
+          "correctAnswer": "digital detox"
         }
       ]
     }

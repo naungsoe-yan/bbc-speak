@@ -1,6 +1,6 @@
 {
-  "title": "The English We Speak — Quiz 43 (2022)",
-  "description": "Choose one answer per question. Episodes from 2022.",
+  "title": "The English We Speak — Quiz 43 (2025)",
+  "description": "Choose one answer per question. Vocabulary from 2025.",
   "showCompletedPage": false,
   "pages": [
     {
@@ -8,68 +8,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220829-meaning",
-          "title": "What does “bug someone” mean in the episode?",
+          "name": "ep-250825-meaning",
+          "title": "Which expression has this meaning? “persist until a difficult period is over”",
           "isRequired": true,
           "choices": [
-            "nearby or around",
-            "annoy someone",
-            "hurry up",
-            "perform extremely well"
+            "put someone on the map",
+            "tough it out",
+            "sharenting",
+            "don't mind me"
           ],
-          "correctAnswer": "annoy someone"
+          "correctAnswer": "tough it out"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220822-meaning",
-          "title": "Which expression has this meaning? “without planning or order”",
+          "name": "ep-250818-meaning",
+          "title": "What does “a you problem” mean?",
           "isRequired": true,
           "choices": [
-            "jog your memory",
-            "on the table",
-            "willy-nilly",
-            "ate"
+            "something that exists or has become a trend",
+            "a remark when an unexpected connection turns up",
+            "a problem that is yours to deal with",
+            "the person or thing you usually rely on"
           ],
-          "correctAnswer": "willy-nilly"
+          "correctAnswer": "a problem that is yours to deal with"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220228-context",
-          "title": "What does “all at sea” mean in this example? “I'm all at sea with this new rota – I'm not sure what I am doing today.”",
+          "name": "ep-250811-meaning",
+          "title": "What does “can't put my finger on it” mean?",
           "isRequired": true,
           "choices": [
-            "confused and unsure what to do",
-            "in a comfortable or favourable position",
-            "coming very soon after something else",
-            "much less good than something else"
+            "support or imagine two people as a romantic couple",
+            "return to a point similar to where things began",
+            "be unable to identify exactly what feels wrong or different",
+            "take shortcuts that save effort at the expense of quality"
           ],
-          "correctAnswer": "confused and unsure what to do"
+          "correctAnswer": "be unable to identify exactly what feels wrong or different"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220815-meaning",
-          "title": "What does “gnarly” mean in the episode?",
+          "name": "ep-250804-meaning",
+          "title": "Which expression has this meaning? “everyone is needed to help”",
           "isRequired": true,
           "choices": [
-            "strictly following the rules",
-            "disorganised or scattered everywhere",
-            "very unpleasant or disgusting",
-            "uninformed about what is happening"
+            "the flip side",
+            "a big ask",
+            "cool cat",
+            "all hands on deck"
           ],
-          "correctAnswer": "very unpleasant or disgusting"
+          "correctAnswer": "all hands on deck"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220808-meaning",
-          "title": "What does “smash it” mean in the episode?",
+          "name": "ep-250728-meaning",
+          "title": "What does “the CEO of” mean?",
           "isRequired": true,
           "choices": [
-            "respond sharply to criticism",
-            "do extremely well",
-            "exaggerate praise or emotion",
-            "drawn irresistibly towards something"
+            "an idea or plan that has no chance of working",
+            "someone who stands out for a particular trait or skill",
+            "a polite response when someone gives you an unexpected gift",
+            "someone working directly where a difficult situation is taking place"
           ],
-          "correctAnswer": "do extremely well"
+          "correctAnswer": "someone who stands out for a particular trait or skill"
         }
       ]
     },
@@ -78,68 +78,68 @@
       "elements": [
         {
           "type": "radiogroup",
-          "name": "ep-220221-context",
-          "title": "What does “don't mind me” mean in this example? “I've just got to fix this light, so don't mind me.”",
+          "name": "ep-250721-meaning",
+          "title": "What does “up to my eyes in” mean?",
+          "isRequired": true,
+          "choices": [
+            "combining remote work with work at a shared workplace",
+            "publicly mention someone to praise or thank them",
+            "bring an activity or discussion to an end",
+            "extremely busy with or deeply involved in something"
+          ],
+          "correctAnswer": "extremely busy with or deeply involved in something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250714-meaning",
+          "title": "Which expression has this meaning? “take a casual interest in an activity”",
+          "isRequired": true,
+          "choices": [
+            "keep yourself to yourself",
+            "dabble in",
+            "have a good nose for something",
+            "light up like a Christmas tree"
+          ],
+          "correctAnswer": "dabble in"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250707-meaning",
+          "title": "What does “rope someone in” mean?",
           "isRequired": true,
           "choices": [
             "persuade someone to help or join in",
-            "please carry on without worrying about me",
-            "admit that something you said was wrong",
-            "organise yourself and start behaving more effectively"
+            "release information a little at a time",
+            "so quietly that others can barely hear",
+            "make something look livelier or more stylish"
           ],
-          "correctAnswer": "please carry on without worrying about me"
+          "correctAnswer": "persuade someone to help or join in"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220801-meaning",
-          "title": "Which expression has this meaning? “something very easy to do”",
+          "name": "ep-250630-meaning",
+          "title": "What does “scratch the surface” mean?",
           "isRequired": true,
           "choices": [
-            "a doddle",
-            "a fresh start",
-            "a shock to the system",
-            "a sting in the tail"
+            "notice how people feel and adapt your behaviour to the situation",
+            "deal with only a small part of a large subject or problem",
+            "force something into a place or situation where it doesn't naturally fit",
+            "doubt a decision or try to anticipate what someone will do"
           ],
-          "correctAnswer": "a doddle"
+          "correctAnswer": "deal with only a small part of a large subject or problem"
         },
         {
           "type": "radiogroup",
-          "name": "ep-220131-context",
-          "title": "What does “cool cat” mean in this example? “Jethro is such a cool cat! He always dresses in the latest fashion.”",
+          "name": "ep-250624-meaning",
+          "title": "Which expression has this meaning? “take on a role previously held by someone else”",
           "isRequired": true,
           "choices": [
-            "someone stylish, confident or admirable",
-            "someone regarded as overly sensitive",
-            "a fussy or old-fashioned person",
-            "everyone is needed to help"
+            "let the dust settle",
+            "goldilocks",
+            "that'll teach you!",
+            "step into the shoes"
           ],
-          "correctAnswer": "someone stylish, confident or admirable"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-220725-meaning",
-          "title": "What does “it's now or never” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "I don't believe that explanation",
-            "I understand and you don't need to explain further",
-            "it's excellent, particularly when said about music",
-            "this is your only chance to act"
-          ],
-          "correctAnswer": "this is your only chance to act"
-        },
-        {
-          "type": "radiogroup",
-          "name": "ep-220718-meaning",
-          "title": "What does “happy days” mean in the episode?",
-          "isRequired": true,
-          "choices": [
-            "an expression of pleasure when something has gone well",
-            "a disappointing or boring time, or a dull person",
-            "a sceptical reaction to assurances someone may not keep",
-            "the amount of greenhouse-gas emissions linked to an activity"
-          ],
-          "correctAnswer": "an expression of pleasure when something has gone well"
+          "correctAnswer": "step into the shoes"
         }
       ]
     }
