@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 69 (2025)",
+  "description": "Choose one answer per question. Episodes from 2025.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-250721-meaning",
+          "title": "What does “up to my eyes in” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "combining remote work with work at a shared workplace",
+            "publicly mention someone to praise or thank them",
+            "bring an activity or discussion to an end",
+            "extremely busy with or deeply involved in something"
+          ],
+          "correctAnswer": "extremely busy with or deeply involved in something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250113-context",
+          "title": "What does “mooch” mean in this example? “I really need some caffeine. I'm just going to mooch around the centre until I find a cafe.”",
+          "isRequired": true,
+          "choices": [
+            "wander or spend time without much purpose",
+            "accept a disadvantage to help your group",
+            "reduce the level or intensity of something",
+            "slow or stop an activity or process"
+          ],
+          "correctAnswer": "wander or spend time without much purpose"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250714-meaning",
+          "title": "Which expression has this meaning? “take a casual interest in an activity”",
+          "isRequired": true,
+          "choices": [
+            "keep yourself to yourself",
+            "dabble in",
+            "have a good nose for something",
+            "light up like a Christmas tree"
+          ],
+          "correctAnswer": "dabble in"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250707-meaning",
+          "title": "What does “rope someone in” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "persuade someone to help or join in",
+            "release information a little at a time",
+            "so quietly that others can barely hear",
+            "make something look livelier or more stylish"
+          ],
+          "correctAnswer": "persuade someone to help or join in"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250106-context",
+          "title": "What does “by the book” mean in this example? “Our accountant is very thorough. He does everything by the book, so I trust his judgement.”",
+          "isRequired": true,
+          "choices": [
+            "looking or feeling unwell",
+            "slightly annoyed or offended",
+            "disorganised or scattered everywhere",
+            "strictly following the rules"
+          ],
+          "correctAnswer": "strictly following the rules"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-250630-meaning",
+          "title": "What does “scratch the surface” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "notice how people feel and adapt your behaviour to the situation",
+            "deal with only a small part of a large subject or problem",
+            "force something into a place or situation where it doesn't naturally fit",
+            "doubt a decision or try to anticipate what someone will do"
+          ],
+          "correctAnswer": "deal with only a small part of a large subject or problem"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250624-meaning",
+          "title": "Which expression has this meaning? “take on a role previously held by someone else”",
+          "isRequired": true,
+          "choices": [
+            "let the dust settle",
+            "goldilocks",
+            "that'll teach you!",
+            "step into the shoes"
+          ],
+          "correctAnswer": "step into the shoes"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-251229-context",
+          "title": "Which expression completes this example? “So, I've got a new job and I'm sad to be leaving, but I am looking forward to making ____.” Hint — a chance to begin again.",
+          "isRequired": true,
+          "choices": [
+            "a flying start",
+            "a fresh start",
+            "a shock to the system",
+            "a necessary evil"
+          ],
+          "correctAnswer": "a fresh start"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250616-meaning",
+          "title": "What does “drop” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "enthusiastic about or supportive of something",
+            "feel particular affection for someone or something",
+            "release or make something newly available",
+            "indecisive or lacking a firm opinion"
+          ],
+          "correctAnswer": "release or make something newly available"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-251222-context",
+          "title": "What does “a little something” mean in this example? “Hi, thanks for coming to my party! I've just got a little something over here in case you get a bit hungry.”",
+          "isRequired": true,
+          "choices": [
+            "someone with a great deal of experience",
+            "something that makes you feel second-hand embarrassment",
+            "someone who expresses strong dislike or hostility",
+            "a small gift or token of appreciation"
+          ],
+          "correctAnswer": "a small gift or token of appreciation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 16 (2019)",
+  "description": "Choose one answer per question. Episodes from 2019.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-191202-meaning",
+          "title": "What does “dad dancing” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "awkward, unfashionable dance moves",
+            "without any objections or excuses",
+            "exaggerate praise or emotion",
+            "share the latest gossip"
+          ],
+          "correctAnswer": "awkward, unfashionable dance moves"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191125-meaning",
+          "title": "What does “big data” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "very large collections of data that can be analysed for patterns",
+            "showing off what you have or what you can do",
+            "slightly, quietly, or without making a big deal of it",
+            "deliberately doing things that make you look cool or impressive"
+          ],
+          "correctAnswer": "very large collections of data that can be analysed for patterns"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190715-context",
+          "title": "What does “cherry-pick” mean in this example? “We need to cherry-pick the best food for our new restaurant – we really want to impress our customers.”",
+          "isRequired": true,
+          "choices": [
+            "talk nonsense or speak without knowing the facts",
+            "take or enjoy as much as you want",
+            "select only the most favourable or useful items",
+            "has an unusually strong or distinctive emotional effect"
+          ],
+          "correctAnswer": "select only the most favourable or useful items"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191118-meaning",
+          "title": "Which expression has this meaning? “perform above the level expected for your size or status”",
+          "isRequired": true,
+          "choices": [
+            "from pillar to post",
+            "dip your toe into",
+            "punch above your weight",
+            "you had me at …"
+          ],
+          "correctAnswer": "punch above your weight"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191111-meaning",
+          "title": "What does “social media influencer” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a person who can do many different kinds of work",
+            "someone who can shape people's opinions through social media",
+            "a difficult task that requires a lot of effort",
+            "a sceptical reaction to assurances someone may not keep"
+          ],
+          "correctAnswer": "someone who can shape people's opinions through social media"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190708-context",
+          "title": "What does “fight tooth and nail” mean in this example? “We're going to fight tooth and nail to stop them building a new motorway going right past our house.”",
+          "isRequired": true,
+          "choices": [
+            "fight with every effort available",
+            "take control of a situation",
+            "dishonest tricks or suspicious behaviour",
+            "all day and all night"
+          ],
+          "correctAnswer": "fight with every effort available"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191104-meaning",
+          "title": "What does “goldilocks” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "decide not to act on a mistake or offence",
+            "neither too much nor too little, but just right",
+            "keep sending someone elsewhere instead of resolving their issue",
+            "get some fresh air or activity to feel refreshed"
+          ],
+          "correctAnswer": "neither too much nor too little, but just right"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191028-meaning",
+          "title": "Which expression has this meaning? “suddenly cutting off contact without explanation”",
+          "isRequired": true,
+          "choices": [
+            "ghosting",
+            "know the score",
+            "sell yourself short",
+            "on fleek"
+          ],
+          "correctAnswer": "ghosting"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190610-context",
+          "title": "What does “soft skills” mean in this example? “The recruitment company are looking for someone with soft skills to fill the vacancy.”",
+          "isRequired": true,
+          "choices": [
+            "be unsure what to say or do",
+            "persist until a difficult period is over",
+            "interpersonal abilities such as communication and teamwork",
+            "keep someone alert and ready to respond"
+          ],
+          "correctAnswer": "interpersonal abilities such as communication and teamwork"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191021-meaning",
+          "title": "What does “slow TV” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "very large collections of data that can be analysed for patterns",
+            "programming that shows ordinary or slow events over a long period",
+            "combining remote work with work at a shared workplace",
+            "getting contributions or ideas from a large group of people"
+          ],
+          "correctAnswer": "programming that shows ordinary or slow events over a long period"
+        }
+      ]
+    }
+  ]
+}

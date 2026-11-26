@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 09 (2018)",
+  "description": "Choose one answer per question. Episodes from 2018.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-181015-meaning",
+          "title": "What does “waffle on” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "aware of a secret or participating in a plan",
+            "talk for too long without making a clear point",
+            "suggest different ideas and see which ones people accept",
+            "support or imagine two people as a romantic couple"
+          ],
+          "correctAnswer": "talk for too long without making a clear point"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180319-context",
+          "title": "Which expression completes this example? “You're ____ if you think I was the one who said you were leaving. It wasn't me!” Hint — pursuing the wrong explanation or course of action.",
+          "isRequired": true,
+          "choices": [
+            "off the top of my head",
+            "mental gymnastics",
+            "barking up the wrong tree",
+            "not a patch on something"
+          ],
+          "correctAnswer": "barking up the wrong tree"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181008-meaning",
+          "title": "Which expression has this meaning? “crooked or out of alignment”",
+          "isRequired": true,
+          "choices": [
+            "out of the loop",
+            "savage",
+            "miffed",
+            "skew-whiff"
+          ],
+          "correctAnswer": "skew-whiff"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181001-meaning",
+          "title": "What does “play a blinder” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "hard physical effort",
+            "awkward, unfashionable dance moves",
+            "trick someone playfully",
+            "perform extremely well"
+          ],
+          "correctAnswer": "perform extremely well"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180312-context",
+          "title": "What does “cloud cuckoo land” mean in this example? “If you think we're going to win this match with only ten players, then you're living in cloud cuckoo land!”",
+          "isRequired": true,
+          "choices": [
+            "a very long time",
+            "something easy to do",
+            "the greatest of all time",
+            "an unrealistic fantasy world"
+          ],
+          "correctAnswer": "an unrealistic fantasy world"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180924-meaning",
+          "title": "What does “miffed” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "shocked or very surprised",
+            "disorganised or scattered everywhere",
+            "including the faults and imperfections",
+            "slightly annoyed or offended"
+          ],
+          "correctAnswer": "slightly annoyed or offended"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180917-meaning",
+          "title": "Which expression has this meaning? “a boast disguised as modesty or a complaint”",
+          "isRequired": true,
+          "choices": [
+            "go-to",
+            "beige flag",
+            "carbon footprint",
+            "humblebrag"
+          ],
+          "correctAnswer": "humblebrag"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180226-context",
+          "title": "What does “happy-go-lucky” mean in this example? “My sister is happy-go-lucky: she doesn't worry about a thing, not even exams!”",
+          "isRequired": true,
+          "choices": [
+            "did something exceptionally well",
+            "disappear suddenly without a trace",
+            "cheerful and free from worry",
+            "without preparation or rehearsal"
+          ],
+          "correctAnswer": "cheerful and free from worry"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180910-meaning",
+          "title": "What does “out of your depth” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "continuing with almost no energy or resources left",
+            "in a situation beyond your ability or experience",
+            "suggesting the traits or style associated with something",
+            "having your message read without receiving a reply"
+          ],
+          "correctAnswer": "in a situation beyond your ability or experience"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180212-context",
+          "title": "What does “the best of both worlds” mean in this example? “Working part-time means I get the best of both worlds: time with the kids and a steady income.”",
+          "isRequired": true,
+          "choices": [
+            "the occasion is more enjoyable when more people join",
+            "a teasing claim that you have done better than someone else",
+            "the advantages of two different situations at the same time",
+            "an event that makes you realise action is needed"
+          ],
+          "correctAnswer": "the advantages of two different situations at the same time"
+        }
+      ]
+    }
+  ]
+}

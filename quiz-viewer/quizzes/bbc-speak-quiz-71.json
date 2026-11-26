@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 71 (2025)",
+  "description": "Choose one answer per question. Episodes from 2025.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-251013-context",
+          "title": "What does “cook” mean in this example? “In the meeting, Barry was speaking for about ten minutes when it really should have been about two, but we just let him cook. He had so many good ideas.”",
+          "isRequired": true,
+          "choices": [
+            "tedious or more trouble than it is worth",
+            "slow or stop an activity or process",
+            "let him continue because his ideas are good",
+            "fear of missing an enjoyable or important experience"
+          ],
+          "correctAnswer": "let him continue because his ideas are good"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250421-meaning",
+          "title": "Which expression has this meaning? “reduce the level or intensity of something”",
+          "isRequired": true,
+          "choices": [
+            "take someone under your wing",
+            "don't mind me",
+            "be at a loss",
+            "dial down"
+          ],
+          "correctAnswer": "dial down"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250414-meaning",
+          "title": "What does “the name of the game” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a difficult task that requires a lot of effort",
+            "something that continues bringing benefits or amusement long after it starts",
+            "the essential aim or most important thing in a situation",
+            "a day when you feel or look below your best"
+          ],
+          "correctAnswer": "the essential aim or most important thing in a situation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-251006-context",
+          "title": "Which expression completes this example? “I'm going to be in your ____ next week. Shall we go for a coffee?” Hint — a particular neighbourhood or part of the country.",
+          "isRequired": true,
+          "choices": [
+            "thanks a bunch",
+            "neck of the woods",
+            "the plot thickens",
+            "change for the better"
+          ],
+          "correctAnswer": "neck of the woods"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250407-meaning",
+          "title": "What does “do it for the plot” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "do something for the experience or the story it will make",
+            "control who gets access to information, resources or a group",
+            "take a comment very seriously or be deeply affected by it",
+            "delay dealing with a problem by pushing it into the future"
+          ],
+          "correctAnswer": "do something for the experience or the story it will make"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-250331-meaning",
+          "title": "Which expression has this meaning? “decide not to act on a mistake or offence”",
+          "isRequired": true,
+          "choices": [
+            "let sleeping dogs lie",
+            "let something slide",
+            "let loose",
+            "let the dust settle"
+          ],
+          "correctAnswer": "let something slide"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250929-context",
+          "title": "What does “teething problems” mean in this example? “I know you're having some problems with your new software but I believe they're just teething problems.”",
+          "isRequired": true,
+          "choices": [
+            "aware of a secret or participating in a plan",
+            "minor difficulties at the beginning of a new project",
+            "keep reminding someone of an embarrassing or upsetting fact",
+            "pleasure at not having to take part in something"
+          ],
+          "correctAnswer": "minor difficulties at the beginning of a new project"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250324-meaning",
+          "title": "What does “twist someone's arm” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "extra energy, strength or impact",
+            "repeat the same process again",
+            "disappear suddenly without a trace",
+            "persuade someone who is reluctant"
+          ],
+          "correctAnswer": "persuade someone who is reluctant"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250922-context",
+          "title": "What does “no leg to stand on” mean in this example? “I'm sorry I forgot your birthday, even though it's in my diary. I have no leg to stand on.”",
+          "isRequired": true,
+          "choices": [
+            "experience several wonderful things at the same time",
+            "guide someone through a process step by step",
+            "fear of missing an enjoyable or important experience",
+            "have no evidence or justification for your position"
+          ],
+          "correctAnswer": "have no evidence or justification for your position"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250317-meaning",
+          "title": "What does “have someone on” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "trick someone playfully",
+            "do extremely well",
+            "of excellent quality",
+            "stop talking"
+          ],
+          "correctAnswer": "trick someone playfully"
+        }
+      ]
+    }
+  ]
+}

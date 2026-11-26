@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 47 (2022)",
+  "description": "Choose one answer per question. Episodes from 2022.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220307-meaning",
+          "title": "Which expression has this meaning? “the situation is becoming more complicated or intriguing”",
+          "isRequired": true,
+          "choices": [
+            "the CEO of",
+            "the plot thickens",
+            "the gift that keeps on giving",
+            "workation"
+          ],
+          "correctAnswer": "the plot thickens"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220228-meaning",
+          "title": "What does “all at sea” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "in a comfortable or favourable position",
+            "dressing or acting to attract attention",
+            "understand how a situation really works",
+            "confused and unsure what to do"
+          ],
+          "correctAnswer": "confused and unsure what to do"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220822-context",
+          "title": "What does “willy-nilly” mean in this example? “In the morning, I just put on any old clothes willy-nilly.”",
+          "isRequired": true,
+          "choices": [
+            "leave in a hurry",
+            "trick someone playfully",
+            "mistaken or inaccurate",
+            "without planning or order"
+          ],
+          "correctAnswer": "without planning or order"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220221-meaning",
+          "title": "What does “don't mind me” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "content meant to motivate people to exercise",
+            "make something look livelier or more stylish",
+            "reduce the level or intensity of something",
+            "please carry on without worrying about me"
+          ],
+          "correctAnswer": "please carry on without worrying about me"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220214-meaning",
+          "title": "Which expression has this meaning? “get in the way of the way I like to do things”",
+          "isRequired": true,
+          "choices": [
+            "shoehorn something in",
+            "cramp my style",
+            "on the go",
+            "from pillar to post"
+          ],
+          "correctAnswer": "cramp my style"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220815-context",
+          "title": "What does “gnarly” mean in this example? “That coffee I bought tasted really gnarly. I'm going to complain.”",
+          "isRequired": true,
+          "choices": [
+            "very unpleasant or disgusting",
+            "unhappy or discouraged",
+            "working hard on something",
+            "extremely good or impressive"
+          ],
+          "correctAnswer": "very unpleasant or disgusting"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220207-meaning",
+          "title": "What does “you couldn't make it up” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a feeling something is true without clear proof",
+            "a reaction to something unbelievably strange that actually happened",
+            "a state of intense, effortless concentration on a task",
+            "a positive belief that you can get things done"
+          ],
+          "correctAnswer": "a reaction to something unbelievably strange that actually happened"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220808-context",
+          "title": "What does “smash it” mean in this example? “You've trained so hard for the race; you're going to smash it.”",
+          "isRequired": true,
+          "choices": [
+            "leave in a hurry",
+            "provoke disagreement or trouble",
+            "influence, power or status",
+            "do extremely well"
+          ],
+          "correctAnswer": "do extremely well"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220131-meaning",
+          "title": "What does “cool cat” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "everyone is needed to help",
+            "something that especially annoys you",
+            "a badly done piece of work",
+            "someone stylish, confident or admirable"
+          ],
+          "correctAnswer": "someone stylish, confident or admirable"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220124-meaning",
+          "title": "Which expression has this meaning? “it is very easy to do”",
+          "isRequired": true,
+          "choices": [
+            "it escapes me",
+            "there's nothing to it",
+            "it beats me",
+            "it's giving"
+          ],
+          "correctAnswer": "there's nothing to it"
+        }
+      ]
+    }
+  ]
+}

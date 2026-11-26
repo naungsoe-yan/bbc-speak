@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 19 (2019)",
+  "description": "Choose one answer per question. Episodes from 2019.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190715-meaning",
+          "title": "Which expression has this meaning? “select only the most favourable or useful items”",
+          "isRequired": true,
+          "choices": [
+            "no leg to stand on",
+            "cherry-pick",
+            "leave to one's own devices",
+            "have in your locker"
+          ],
+          "correctAnswer": "cherry-pick"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190121-context",
+          "title": "What does “small talk” mean in this example? “I'm shy and not very good at small talk. That's why I hate going to parties.”",
+          "isRequired": true,
+          "choices": [
+            "stop yourself from saying something",
+            "light conversation about everyday subjects",
+            "disappear suddenly without a trace",
+            "without any objections or excuses"
+          ],
+          "correctAnswer": "light conversation about everyday subjects"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190708-meaning",
+          "title": "What does “fight tooth and nail” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "about to experience something enjoyable",
+            "fight with every effort available",
+            "light conversation about everyday subjects",
+            "send a brief electronic message"
+          ],
+          "correctAnswer": "fight with every effort available"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190701-meaning",
+          "title": "What does “it's a small world” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the person or thing you usually rely on",
+            "a remark when an unexpected connection turns up",
+            "a person paid for doing very small tasks",
+            "the situation is becoming more complicated or intriguing"
+          ],
+          "correctAnswer": "a remark when an unexpected connection turns up"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190107-context",
+          "title": "What does “be all downhill” mean in this example? “Once I've completed this final assignment, it'll be all downhill until I get my qualification.”",
+          "isRequired": true,
+          "choices": [
+            "get easier from this point onward",
+            "increase the intensity or level of something",
+            "make a subtle or indirect criticism",
+            "have a real possibility of succeeding"
+          ],
+          "correctAnswer": "get easier from this point onward"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190624-meaning",
+          "title": "Which expression has this meaning? “disappear suddenly without a trace”",
+          "isRequired": true,
+          "choices": [
+            "rinse repeat",
+            "vanish into thin air",
+            "around the clock",
+            "throw in the towel"
+          ],
+          "correctAnswer": "vanish into thin air"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190730-context",
+          "title": "What does “crunch time” mean in this example? “The team are doing well but come crunch time, will they score that vital goal?”",
+          "isRequired": true,
+          "choices": [
+            "something with both good and bad parts",
+            "a small gift or token of appreciation",
+            "the decisive period when action is needed",
+            "someone whose work provides an essential service"
+          ],
+          "correctAnswer": "the decisive period when action is needed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190617-meaning",
+          "title": "What does “get the short straw” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "what you first said was already enough to convince me",
+            "be left with the least desirable outcome or task",
+            "suggest different ideas and see which ones people accept",
+            "pleasure at not having to take part in something"
+          ],
+          "correctAnswer": "be left with the least desirable outcome or task"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190610-meaning",
+          "title": "What does “soft skills” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "has an unusually strong or distinctive emotional effect",
+            "interpersonal abilities such as communication and teamwork",
+            "all the details of how something works",
+            "talk about a subject for too long"
+          ],
+          "correctAnswer": "interpersonal abilities such as communication and teamwork"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191230-context",
+          "title": "Which expression completes this example? “It's time for me to get rid of my old boots and buy a new pair. ____!” Hint — replace old things or habits with new ones.",
+          "isRequired": true,
+          "choices": [
+            "long",
+            "sound out",
+            "cherry-pick",
+            "Out with the old, in with the new"
+          ],
+          "correctAnswer": "Out with the old, in with the new"
+        }
+      ]
+    }
+  ]
+}

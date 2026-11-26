@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 03 (2017)",
+  "description": "Choose one answer per question. Episodes from 2017.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-171009-meaning",
+          "title": "Which expression has this meaning? “a humorous way to refer to laughter or amusement online”",
+          "isRequired": true,
+          "choices": [
+            "wet weekend",
+            "lolz",
+            "plan B",
+            "bad hair day"
+          ],
+          "correctAnswer": "lolz"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171002-meaning",
+          "title": "What does “have a go” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "criticise someone, or try doing something",
+            "improve or reach a higher standard",
+            "deal with things gradually in manageable stages",
+            "protect, support or mentor someone less experienced"
+          ],
+          "correctAnswer": "criticise someone, or try doing something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170704-context",
+          "title": "What does “no picnic” mean in this example? “Having no job and trying to pay the bills is no picnic.”",
+          "isRequired": true,
+          "choices": [
+            "the pressure is on",
+            "something that especially annoys you",
+            "an unrealistic fantasy world",
+            "something difficult or unpleasant"
+          ],
+          "correctAnswer": "something difficult or unpleasant"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170925-meaning",
+          "title": "What does “about” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "perform extremely well",
+            "trick someone playfully",
+            "without planning or order",
+            "nearby or around"
+          ],
+          "correctAnswer": "nearby or around"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170627-context",
+          "title": "Which expression completes this example? “The taxi driver said he was going on a driving holiday around Europe – it sounds like ____ to me!” Hint — time off spent doing something similar to your usual work.",
+          "isRequired": true,
+          "choices": [
+            "a busman's holiday",
+            "double down",
+            "take the biscuit",
+            "cook"
+          ],
+          "correctAnswer": "a busman's holiday"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-170918-meaning",
+          "title": "Which expression has this meaning? “improvise without preparing”",
+          "isRequired": true,
+          "choices": [
+            "top-notch",
+            "hot under the collar",
+            "spill the tea",
+            "wing it"
+          ],
+          "correctAnswer": "wing it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170620-context",
+          "title": "What does “fuddy-duddy” mean in this example? “Ling thinks I'm an old fuddy-duddy because I don't drive a flashy sports car.”",
+          "isRequired": true,
+          "choices": [
+            "someone stylish, confident or admirable",
+            "a fussy or old-fashioned person",
+            "an angry or dramatic disagreement",
+            "a small or relatively harmless lie"
+          ],
+          "correctAnswer": "a fussy or old-fashioned person"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170911-meaning",
+          "title": "What does “pot luck” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a person who annoys others by showing off how clever they are",
+            "a chance choice made in the hope that it turns out well",
+            "a sarcastic way to say you are unimpressed, or a matter of importance",
+            "the amount of plastic an individual or activity uses or discards"
+          ],
+          "correctAnswer": "a chance choice made in the hope that it turns out well"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170904-meaning",
+          "title": "What does “it beats me” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "that's typical of what always happens to me",
+            "I don't know or understand the answer",
+            "it's excellent, particularly when said about music",
+            "this is a reliably good choice"
+          ],
+          "correctAnswer": "I don't know or understand the answer"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170613-context",
+          "title": "What does “no great shakes” mean in this example? “That new singer has a great voice but he's no great shakes at playing the guitar.”",
+          "isRequired": true,
+          "choices": [
+            "the greatest of all time",
+            "a very long time",
+            "a very talented young person",
+            "nothing particularly impressive"
+          ],
+          "correctAnswer": "nothing particularly impressive"
+        }
+      ]
+    }
+  ]
+}

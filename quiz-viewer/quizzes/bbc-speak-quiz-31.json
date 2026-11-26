@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 31 (2020)",
+  "description": "Choose one answer per question. Episodes from 2020.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200210-meaning",
+          "title": "What does “peacocking” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "dressing or acting to attract attention",
+            "exactly or directly in a place",
+            "confused and unsure what to do",
+            "lying unused for a long time"
+          ],
+          "correctAnswer": "dressing or acting to attract attention"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200907-context",
+          "title": "What does “vanilla” mean in this example? “I thought his performance in the movie was very vanilla – he's normally amazing.”",
+          "isRequired": true,
+          "choices": [
+            "take control of a situation",
+            "ordinary and lacking excitement",
+            "fight with every effort available",
+            "without planning or order"
+          ],
+          "correctAnswer": "ordinary and lacking excitement"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200203-meaning",
+          "title": "What does “kick something into the long grass” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "assume something is true or certain",
+            "become very enthusiastic about an activity",
+            "keep something secret or under control",
+            "postpone dealing with a difficult matter"
+          ],
+          "correctAnswer": "postpone dealing with a difficult matter"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200127-meaning",
+          "title": "Which expression has this meaning? “a stressful cycle of competition and work”",
+          "isRequired": true,
+          "choices": [
+            "-core",
+            "hot take",
+            "rat race",
+            "cringe"
+          ],
+          "correctAnswer": "rat race"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200824-context",
+          "title": "Which expression completes this example? “Trade tariffs were a ____ in the negotiations.” Hint — an issue that prevents agreement.",
+          "isRequired": true,
+          "choices": [
+            "serial returner",
+            "GOAT",
+            "pet hate",
+            "sticking point"
+          ],
+          "correctAnswer": "sticking point"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200120-meaning",
+          "title": "What does “microworker” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a problem that is yours to deal with",
+            "a trip that combines work and a holiday",
+            "a person paid for doing very small tasks",
+            "an expression of pleasure when something has gone well"
+          ],
+          "correctAnswer": "a person paid for doing very small tasks"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200113-meaning",
+          "title": "What does “serial returner” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a demanding or difficult request",
+            "someone who repeatedly returns purchases",
+            "nothing especially good or impressive",
+            "a chance to begin again"
+          ],
+          "correctAnswer": "someone who repeatedly returns purchases"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200817-context",
+          "title": "What does “flatten the curve” mean in this example? “We need to flatten the curve to prevent too many admissions into hospital.”",
+          "isRequired": true,
+          "choices": [
+            "irritation or restlessness caused by being stuck indoors",
+            "share news so that everyone hears it",
+            "slow the rate at which a disease spreads",
+            "delay or postpone something until a later date"
+          ],
+          "correctAnswer": "slow the rate at which a disease spreads"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200106-meaning",
+          "title": "Which expression has this meaning? “speak confidently as if you know how to do something”",
+          "isRequired": true,
+          "choices": [
+            "talk the talk",
+            "quiet quitting",
+            "from pillar to post",
+            "bite the bullet"
+          ],
+          "correctAnswer": "talk the talk"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200727-context",
+          "title": "What does “new normal” mean in this example? “The new normal means working from home more and not going into the office.”",
+          "isRequired": true,
+          "choices": [
+            "a changed situation that has become usual",
+            "someone celebrated for their achievements while still alive",
+            "a basic mobile phone with few features",
+            "the hardest part of a job"
+          ],
+          "correctAnswer": "a changed situation that has become usual"
+        }
+      ]
+    }
+  ]
+}

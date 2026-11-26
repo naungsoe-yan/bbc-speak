@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 64 (2024)",
+  "description": "Choose one answer per question. Episodes from 2024.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-240812-context",
+          "title": "What does “top-notch” mean in this example? “I went to a conference last week and all of the presentations were absolutely top-notch.”",
+          "isRequired": true,
+          "choices": [
+            "trick someone playfully",
+            "improvise without preparing",
+            "basic and ordinary",
+            "of excellent quality"
+          ],
+          "correctAnswer": "of excellent quality"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240219-meaning",
+          "title": "Which expression has this meaning? “extremely unlikely”",
+          "isRequired": true,
+          "choices": [
+            "telling porkies",
+            "pea-souper",
+            "a million to one",
+            "hard at it"
+          ],
+          "correctAnswer": "a million to one"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240212-meaning",
+          "title": "What does “cash in on something” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "use a situation as a chance to make money or gain an advantage",
+            "two people with essentially the same traits but different outward styles",
+            "take a break from the internet and spend time in the real world",
+            "get in the way of the way I like to do things"
+          ],
+          "correctAnswer": "use a situation as a chance to make money or gain an advantage"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240729-context",
+          "title": "What does “take the wheel” mean in this example? “I think I'll take the wheel on the decorations for the party, but could you organise the food?”",
+          "isRequired": true,
+          "choices": [
+            "repeat the same process again",
+            "take control of a situation",
+            "dishonest tricks or suspicious behaviour",
+            "invent or devise a plan"
+          ],
+          "correctAnswer": "take control of a situation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240205-meaning",
+          "title": "What does “makes your hair stand on end” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "causes an intense feeling of fear or excitement",
+            "adapt to what happens instead of resisting it",
+            "replace old things or habits with new ones",
+            "have no evidence or justification for your position"
+          ],
+          "correctAnswer": "causes an intense feeling of fear or excitement"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-240129-meaning",
+          "title": "Which expression has this meaning? “busy and moving from one activity or place to another”",
+          "isRequired": true,
+          "choices": [
+            "give it some welly!",
+            "on the fly",
+            "you had me at …",
+            "on the go"
+          ],
+          "correctAnswer": "on the go"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240708-context",
+          "title": "What does “ham-fisted” mean in this example? “I wanted to learn the piano, but I'm too ham-fisted. I just kept hitting the wrong keys.”",
+          "isRequired": true,
+          "choices": [
+            "aware of and informed about something",
+            "slow or stop an activity or process",
+            "clumsy or lacking skill and care",
+            "keep going through a difficult situation"
+          ],
+          "correctAnswer": "clumsy or lacking skill and care"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240122-meaning",
+          "title": "What does “a blow” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the person or thing you usually rely on",
+            "a setback or a piece of upsetting news",
+            "something that exists or has become a trend",
+            "the situation is becoming more complicated or intriguing"
+          ],
+          "correctAnswer": "a setback or a piece of upsetting news"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240701-context",
+          "title": "What does “second nature” mean in this example? “I'm an absolutely terrible cook, but my mum is so good at cooking. It's just second nature to her.”",
+          "isRequired": true,
+          "choices": [
+            "something with both good and bad parts",
+            "something so familiar that it feels automatic",
+            "something that makes you feel second-hand embarrassment",
+            "someone with a great deal of experience"
+          ],
+          "correctAnswer": "something so familiar that it feels automatic"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240115-meaning",
+          "title": "What does “rear its head” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "communicate in a way someone understands or relates to",
+            "appear or become noticeable, usually said of a problem",
+            "as much as you want, without changing the outcome",
+            "get away from a situation as fast as possible"
+          ],
+          "correctAnswer": "appear or become noticeable, usually said of a problem"
+        }
+      ]
+    }
+  ]
+}

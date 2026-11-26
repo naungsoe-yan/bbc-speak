@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 67 (2025)",
+  "description": "Choose one answer per question. Episodes from 2025.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-250428-context",
+          "title": "What does “It's giving” mean in this example? “She didn't congratulate me on my promotion. It's giving jealousy.”",
+          "isRequired": true,
+          "choices": [
+            "this is your only chance to act",
+            "I don't know or understand the answer",
+            "it suggests a particular atmosphere or style",
+            "this is a reliably good choice"
+          ],
+          "correctAnswer": "it suggests a particular atmosphere or style"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-251013-meaning",
+          "title": "What does “cook” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "perform well or be allowed to continue confidently with an idea",
+            "become easy from this point onward, or get steadily worse",
+            "face a difficult or unpleasant task you have been avoiding",
+            "take the credit or attention someone else was about to receive"
+          ],
+          "correctAnswer": "perform well or be allowed to continue confidently with an idea"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250421-context",
+          "title": "Which expression completes this example? “Wow! This curry is so spicy! Can you ____ on the chilli please?” Hint — reduce the level or intensity of something.",
+          "isRequired": true,
+          "choices": [
+            "light up like a Christmas tree",
+            "tug at the heartstrings",
+            "dial down",
+            "keep yourself to yourself"
+          ],
+          "correctAnswer": "dial down"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-251006-meaning",
+          "title": "Which expression has this meaning? “a particular neighbourhood or part of the country”",
+          "isRequired": true,
+          "choices": [
+            "a legend in one's lifetime",
+            "a hunch",
+            "a necessary evil",
+            "neck of the woods"
+          ],
+          "correctAnswer": "neck of the woods"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250929-meaning",
+          "title": "What does “teething problems” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "manage many activities or responsibilities at the same time",
+            "if the description applies to you, accept it",
+            "try to get away with something unreasonable or dishonest",
+            "minor difficulties at the beginning of a new project"
+          ],
+          "correctAnswer": "minor difficulties at the beginning of a new project"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-250414-context",
+          "title": "What does “the name of the game” mean in this example? “I'm watching a reality TV show at the moment, and popularity is really the name of the game.”",
+          "isRequired": true,
+          "choices": [
+            "something you can still do easily after a long break",
+            "an extremely ambitious project with an uncertain chance of success",
+            "a day when you feel or look below your best",
+            "the essential aim or most important thing in a situation"
+          ],
+          "correctAnswer": "the essential aim or most important thing in a situation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250922-meaning",
+          "title": "What does “no leg to stand on” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "be ignored or fail to get a response",
+            "adapt to what happens instead of resisting it",
+            "so enjoyable to eat that you want more",
+            "have no evidence or justification for your position"
+          ],
+          "correctAnswer": "have no evidence or justification for your position"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250915-meaning",
+          "title": "Which expression has this meaning? “communicate in a way someone understands or relates to”",
+          "isRequired": true,
+          "choices": [
+            "have a lot of plates spinning",
+            "speak someone's language",
+            "that'll teach you!",
+            "in on it"
+          ],
+          "correctAnswer": "speak someone's language"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250407-context",
+          "title": "What does “do it for the plot” mean in this example? “I don't like heights, so I didn't want to do a bungee jump, but my friends told me to do it for the plot.”",
+          "isRequired": true,
+          "choices": [
+            "perform well or be allowed to continue confidently with an idea",
+            "do something for the experience or the story it will make",
+            "time off spent doing something similar to your usual work",
+            "while something is happening, with little or no advance preparation"
+          ],
+          "correctAnswer": "do something for the experience or the story it will make"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250908-meaning",
+          "title": "What does “ate” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "did something exceptionally well",
+            "do something very badly",
+            "from the very beginning",
+            "achieve the needed result"
+          ],
+          "correctAnswer": "did something exceptionally well"
+        }
+      ]
+    }
+  ]
+}

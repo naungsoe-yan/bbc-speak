@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 10 (2018)",
+  "description": "Choose one answer per question. Episodes from 2018.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180903-meaning",
+          "title": "What does “mardy” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "sulky or bad-tempered",
+            "exaggerate praise or emotion",
+            "achieve the needed result",
+            "feel noticed and understood"
+          ],
+          "correctAnswer": "sulky or bad-tempered"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180827-meaning",
+          "title": "Which expression has this meaning? “try to win someone's approval for your own benefit”",
+          "isRequired": true,
+          "choices": [
+            "ship",
+            "rub it in",
+            "blow the cobwebs away",
+            "curry favour"
+          ],
+          "correctAnswer": "curry favour"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180205-context",
+          "title": "Which expression completes this example? “My boyfriend's ____ – he won't even get off the sofa to answer the phone.” Hint — extremely lazy.",
+          "isRequired": true,
+          "choices": [
+            "obvs",
+            "bone idle",
+            "fat chance",
+            "on fire"
+          ],
+          "correctAnswer": "bone idle"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180813-meaning",
+          "title": "What does “step on it” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "provoke disagreement or trouble",
+            "improvise without preparing",
+            "hurry up",
+            "annoy someone"
+          ],
+          "correctAnswer": "hurry up"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180806-meaning",
+          "title": "What does “ping” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "wait patiently for an opportunity",
+            "send a brief electronic message",
+            "available for consideration or discussion",
+            "leave quickly or avoid an obligation"
+          ],
+          "correctAnswer": "send a brief electronic message"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180129-context",
+          "title": "What does “cut a long story short” mean in this example? “So I spoke to the boss and to cut a long story short, I'm getting a promotion!”",
+          "isRequired": true,
+          "choices": [
+            "talk nonsense or speak without knowing the facts",
+            "give only the main points of a story",
+            "try doing something, or criticise or attack someone",
+            "causes an intense feeling of fear or excitement"
+          ],
+          "correctAnswer": "give only the main points of a story"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180723-meaning",
+          "title": "Which expression has this meaning? “try doing something, or criticise or attack someone”",
+          "isRequired": true,
+          "choices": [
+            "have a soft spot",
+            "have a lot of plates spinning",
+            "have a pop",
+            "have all your Christmases come at once"
+          ],
+          "correctAnswer": "have a pop"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180716-meaning",
+          "title": "What does “a necessary evil” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "something so familiar that it feels automatic",
+            "an unpleasant thing that is nevertheless needed",
+            "an attractive quality of energy or style",
+            "a momentary inability to think or remember"
+          ],
+          "correctAnswer": "an unpleasant thing that is nevertheless needed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180115-context",
+          "title": "What does “FOMO” mean in this example? “All my friends are going on holiday together but I can't afford it so I've got FOMO.”",
+          "isRequired": true,
+          "choices": [
+            "stretch a limited supply so that it lasts",
+            "allow someone to do things independently without supervision",
+            "fear of missing an enjoyable or important experience",
+            "replace old things or habits with new ones"
+          ],
+          "correctAnswer": "fear of missing an enjoyable or important experience"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180709-meaning",
+          "title": "What does “if the cap fits” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "mock someone sharply, often in a humorous way",
+            "react quickly and effectively to an unexpected situation",
+            "if the description applies to you, accept it",
+            "have a skill or resource available to use"
+          ],
+          "correctAnswer": "if the description applies to you, accept it"
+        }
+      ]
+    }
+  ]
+}

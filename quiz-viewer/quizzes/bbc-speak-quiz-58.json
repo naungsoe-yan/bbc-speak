@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 58 (2024)",
+  "description": "Choose one answer per question. Episodes from 2024.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-241111-meaning",
+          "title": "What does “that's on you” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "organise yourself and start behaving more effectively",
+            "take all of someone's money or resources",
+            "that is your responsibility or your fault",
+            "different people are entitled to different preferences"
+          ],
+          "correctAnswer": "that is your responsibility or your fault"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241104-meaning",
+          "title": "What does “warts and all” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "in an agitated and confused state",
+            "slightly annoyed or offended",
+            "underestimate your own ability or value",
+            "including the faults and imperfections"
+          ],
+          "correctAnswer": "including the faults and imperfections"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240506-context",
+          "title": "What does “zing” mean in this example? “Since the goal, the game's gone a bit flat - there's no zing.”",
+          "isRequired": true,
+          "choices": [
+            "the decisive period when action is needed",
+            "an appealing quality of liveliness or flavour",
+            "someone whose work provides an essential service",
+            "a basic mobile phone with few features"
+          ],
+          "correctAnswer": "an appealing quality of liveliness or flavour"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241028-meaning",
+          "title": "Which expression has this meaning? “beyond the usual range or level”",
+          "isRequired": true,
+          "choices": [
+            "off the cuff",
+            "extra",
+            "across",
+            "off the scale"
+          ],
+          "correctAnswer": "off the scale"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240429-context",
+          "title": "What does “do the trick” mean in this example? “If you need the motor to work better, a squirt of oil will usually do the trick.”",
+          "isRequired": true,
+          "choices": [
+            "exaggerate praise or emotion",
+            "achieve the needed result",
+            "without planning or order",
+            "ordinary and lacking excitement"
+          ],
+          "correctAnswer": "achieve the needed result"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-241021-meaning",
+          "title": "What does “throw one's toys out the pram” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "keep reminding someone of an embarrassing or upsetting fact",
+            "react angrily like a child who can't get their way",
+            "appear or become noticeable, usually said of a problem",
+            "that unpleasant outcome should help you learn a lesson"
+          ],
+          "correctAnswer": "react angrily like a child who can't get their way"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241014-meaning",
+          "title": "What does “makes my skin crawl” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "tedious or more trouble than it is worth",
+            "react quickly and effectively to an unexpected situation",
+            "give only the main points of a story",
+            "causes a strong feeling of disgust or discomfort"
+          ],
+          "correctAnswer": "causes a strong feeling of disgust or discomfort"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240422-context",
+          "title": "Which expression completes this example? “Martin always drinks cold coffee, even in the winter. It's a ____.” Hint — an odd but fairly harmless personal trait.",
+          "isRequired": true,
+          "choices": [
+            "rat race",
+            "smombie",
+            "fever pitch",
+            "beige flag"
+          ],
+          "correctAnswer": "beige flag"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241007-meaning",
+          "title": "Which expression has this meaning? “a difficult task that requires a lot of effort”",
+          "isRequired": true,
+          "choices": [
+            "wet weekend",
+            "an uphill task",
+            "can-do attitude",
+            "moonshot"
+          ],
+          "correctAnswer": "an uphill task"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240930-meaning",
+          "title": "What does “bide your time” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "come to realise or understand something",
+            "stop yourself from saying something",
+            "all day and all night",
+            "wait patiently for an opportunity"
+          ],
+          "correctAnswer": "wait patiently for an opportunity"
+        }
+      ]
+    }
+  ]
+}

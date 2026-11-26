@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 21 (2019)",
+  "description": "Choose one answer per question. Episodes from 2019.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190415-meaning",
+          "title": "What does “give someone the runaround” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "get some fresh air or activity to feel refreshed",
+            "to be honest about what I'm about to say",
+            "keep sending someone elsewhere instead of resolving their issue",
+            "be left with the least desirable outcome or task"
+          ],
+          "correctAnswer": "keep sending someone elsewhere instead of resolving their issue"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191028-context",
+          "title": "What does “ghosting” mean in this example? “Keiko wanted to break up with her boyfriend but didn't want to upset him. So when he suddenly started ghosting her, she actually felt relieved.”",
+          "isRequired": true,
+          "choices": [
+            "lying unused for a long time",
+            "in a comfortable or favourable position",
+            "underestimate your own ability or value",
+            "suddenly cutting off contact without explanation"
+          ],
+          "correctAnswer": "suddenly cutting off contact without explanation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190408-meaning",
+          "title": "What does “laughing all the way to the bank” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "experience several wonderful things at the same time",
+            "react quickly and effectively to an unexpected situation",
+            "make a lot of money with apparent ease",
+            "have no evidence or justification for your position"
+          ],
+          "correctAnswer": "make a lot of money with apparent ease"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190401-meaning",
+          "title": "Which expression has this meaning? “you are the one who ends up looking foolish”",
+          "isRequired": true,
+          "choices": [
+            "say less",
+            "it won't wash",
+            "it beats me",
+            "the joke is on you"
+          ],
+          "correctAnswer": "the joke is on you"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191021-context",
+          "title": "What does “slow TV” mean in this example? “Michala's company specialises in making slow TV. She says business is great right now!”",
+          "isRequired": true,
+          "choices": [
+            "discovered in the act of doing something wrong",
+            "very large collections of data that can be analysed for patterns",
+            "identifying people who may have been exposed to an infection",
+            "programming that shows ordinary or slow events over a long period"
+          ],
+          "correctAnswer": "programming that shows ordinary or slow events over a long period"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190325-meaning",
+          "title": "What does “keep a lid on it” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "assume something is true or certain",
+            "organise yourself and start behaving more effectively",
+            "keep something secret or under control",
+            "enthusiastic about or supportive of something"
+          ],
+          "correctAnswer": "keep something secret or under control"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191014-context",
+          "title": "What does “tiger mother” mean in this example? “I never got to relax as a child. My tiger mother had me up at 7am practising the violin every Saturday and Sunday.”",
+          "isRequired": true,
+          "choices": [
+            "a day when you feel or look below your best",
+            "a highly demanding parent who pushes a child to succeed",
+            "a humorous way to refer to laughter or amusement online",
+            "the amount of plastic an individual or activity uses or discards"
+          ],
+          "correctAnswer": "a highly demanding parent who pushes a child to succeed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190318-meaning",
+          "title": "What does “pull the wool over someone's eyes” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "deceive someone",
+            "stop talking",
+            "hurry up",
+            "do extremely well"
+          ],
+          "correctAnswer": "deceive someone"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190311-meaning",
+          "title": "Which expression has this meaning? “accept the bad parts of life along with the good”",
+          "isRequired": true,
+          "choices": [
+            "take the biscuit",
+            "take the rough with the smooth",
+            "take it as a given",
+            "take the plunge"
+          ],
+          "correctAnswer": "take the rough with the smooth"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191007-context",
+          "title": "What does “buzzkill” mean in this example? “My holiday was amazing, but on the way back my plane was delayed for over six hours. That was a major buzzkill!”",
+          "isRequired": true,
+          "choices": [
+            "a temporary leave of absence from work",
+            "a momentary inability to think or remember",
+            "someone or something that spoils the fun",
+            "an extremely high level of excitement or activity"
+          ],
+          "correctAnswer": "someone or something that spoils the fun"
+        }
+      ]
+    }
+  ]
+}

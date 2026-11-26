@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 14 (2018)",
+  "description": "Choose one answer per question. Episodes from 2018.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180806-context",
+          "title": "What does “ping” mean in this example? “I'll ping you over the address of the party and hopefully I'll see you there later.”",
+          "isRequired": true,
+          "choices": [
+            "send a brief electronic message",
+            "persuade someone who is reluctant",
+            "cheerful and free from worry",
+            "wait patiently for an opportunity"
+          ],
+          "correctAnswer": "send a brief electronic message"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180219-meaning",
+          "title": "What does “whizz-kid” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an additional skill or ability",
+            "a very talented young person",
+            "the contrasting aspect of a situation",
+            "a demanding or difficult request"
+          ],
+          "correctAnswer": "a very talented young person"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180212-meaning",
+          "title": "What does “the best of both worlds” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the amount of greenhouse-gas emissions linked to an activity",
+            "someone who uses discarded goods or food to avoid waste",
+            "a difficult task that requires a lot of effort",
+            "the advantages of two different situations at the same time"
+          ],
+          "correctAnswer": "the advantages of two different situations at the same time"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180716-context",
+          "title": "What does “a necessary evil” mean in this example? “For me, exams are a necessary evil – you have to do them to get a place at university.”",
+          "isRequired": true,
+          "choices": [
+            "a momentary inability to think or remember",
+            "an unpleasant thing that is nevertheless needed",
+            "a suffix naming a style or aesthetic",
+            "an odd but fairly harmless personal trait"
+          ],
+          "correctAnswer": "an unpleasant thing that is nevertheless needed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180205-meaning",
+          "title": "Which expression has this meaning? “extremely lazy”",
+          "isRequired": true,
+          "choices": [
+            "as sick as a parrot",
+            "miffed",
+            "bone idle",
+            "telling porkies"
+          ],
+          "correctAnswer": "bone idle"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180709-context",
+          "title": "What does “if the cap fits” mean in this example? “You say your teacher thinks you're lazy because you never do your homework? Well, if the cap fits!”",
+          "isRequired": true,
+          "choices": [
+            "focus completely on what you need to do",
+            "make a lot of money with apparent ease",
+            "causes a strong feeling of disgust or discomfort",
+            "if the description applies to you, accept it"
+          ],
+          "correctAnswer": "if the description applies to you, accept it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180129-meaning",
+          "title": "What does “cut a long story short” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "delay or postpone something until a later date",
+            "give only the main points of a story",
+            "guide someone through a process step by step",
+            "have a skill or resource available to use"
+          ],
+          "correctAnswer": "give only the main points of a story"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180122-meaning",
+          "title": "What does “just the ticket” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "shocked or very surprised",
+            "looking or feeling unwell",
+            "very unlikely to happen",
+            "exactly what is needed"
+          ],
+          "correctAnswer": "exactly what is needed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180702-context",
+          "title": "Which expression completes this example? “It was me who lost the car keys – ____ – I'm sure they'll turn up somewhere.” Hint — my mistake.",
+          "isRequired": true,
+          "choices": [
+            "zip it!",
+            "pull the wool over someone's eyes",
+            "my bad",
+            "win hands down"
+          ],
+          "correctAnswer": "my bad"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180115-meaning",
+          "title": "Which expression has this meaning? “fear of missing an enjoyable or important experience”",
+          "isRequired": true,
+          "choices": [
+            "make a song and dance about something",
+            "sound out",
+            "hits different",
+            "FOMO"
+          ],
+          "correctAnswer": "FOMO"
+        }
+      ]
+    }
+  ]
+}

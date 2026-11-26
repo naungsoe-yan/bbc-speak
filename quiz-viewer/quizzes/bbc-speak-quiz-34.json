@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 34 (2021)",
+  "description": "Choose one answer per question. Episodes from 2021.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210927-meaning",
+          "title": "What does “live rent-free in one's head” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "reduce the level or intensity of something",
+            "slow or stop an activity or process",
+            "stay in someone's thoughts without any effort",
+            "talk about a subject for too long"
+          ],
+          "correctAnswer": "stay in someone's thoughts without any effort"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210426-context",
+          "title": "What does “botch job” mean in this example? “Oh no! You've made a botch job of the decorating. We'll have to start again.”",
+          "isRequired": true,
+          "choices": [
+            "a badly done piece of work",
+            "an article presented as a list",
+            "an angry or dramatic disagreement",
+            "an unpleasant surprise at the end"
+          ],
+          "correctAnswer": "a badly done piece of work"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210920-meaning",
+          "title": "What does “now you're talking” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "it won't be believed or accepted",
+            "I am in the same situation as you",
+            "that's a much better idea or suggestion",
+            "you are the one who ends up looking foolish"
+          ],
+          "correctAnswer": "that's a much better idea or suggestion"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210913-meaning",
+          "title": "Which expression has this meaning? “has an unusually strong or distinctive emotional effect”",
+          "isRequired": true,
+          "choices": [
+            "make a song and dance about something",
+            "onto something",
+            "no leg to stand on",
+            "hits different"
+          ],
+          "correctAnswer": "hits different"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210405-context",
+          "title": "What does “pizzazz” mean in this example? “Have you seen the latest episode? That new actress has real pizzazz.”",
+          "isRequired": true,
+          "choices": [
+            "a basic mobile phone with few features",
+            "a momentary inability to think or remember",
+            "a strong, often controversial opinion expressed quickly",
+            "an attractive quality of energy or style"
+          ],
+          "correctAnswer": "an attractive quality of energy or style"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210906-meaning",
+          "title": "What does “extra” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "over the top or unnecessarily dramatic",
+            "enthusiastic about or supportive of something",
+            "beyond the usual range or level",
+            "easy to consume in short pieces"
+          ],
+          "correctAnswer": "over the top or unnecessarily dramatic"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210329-context",
+          "title": "What does “oomph” mean in this example? “I really like the way Eric speaks – he has real energy and oomph.”",
+          "isRequired": true,
+          "choices": [
+            "about to experience something enjoyable",
+            "dishonest tricks or suspicious behaviour",
+            "extra energy, strength or impact",
+            "give up and admit defeat"
+          ],
+          "correctAnswer": "extra energy, strength or impact"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210830-meaning",
+          "title": "What does “zhuzh” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "release information a little at a time",
+            "wander or spend time without much purpose",
+            "parents sharing details about their children online",
+            "make something look livelier or more stylish"
+          ],
+          "correctAnswer": "make something look livelier or more stylish"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210823-meaning",
+          "title": "Which expression has this meaning? “an expression introducing a surprising discovery”",
+          "isRequired": true,
+          "choices": [
+            "noob",
+            "-ish",
+            "lo and behold",
+            "yikes!"
+          ],
+          "correctAnswer": "lo and behold"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210322-context",
+          "title": "What does “snap up” mean in this example? “I managed to snap up these half-price shoes in the sales. Do you like them?”",
+          "isRequired": true,
+          "choices": [
+            "neither too much nor too little, but just right",
+            "decide not to act on a mistake or offence",
+            "insensitive to how other people feel about a situation",
+            "buy or take something quickly before others get it"
+          ],
+          "correctAnswer": "buy or take something quickly before others get it"
+        }
+      ]
+    }
+  ]
+}

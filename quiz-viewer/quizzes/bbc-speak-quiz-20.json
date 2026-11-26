@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 20 (2019)",
+  "description": "Choose one answer per question. Episodes from 2019.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190603-meaning",
+          "title": "Which expression has this meaning? “a sarcastic way to say you are unimpressed, or a matter of importance”",
+          "isRequired": true,
+          "choices": [
+            "a slippery slope",
+            "pot luck",
+            "big deal",
+            "facepalm moment"
+          ],
+          "correctAnswer": "big deal"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190527-meaning",
+          "title": "What does “clever clogs” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an expression of disbelief or of certainty that something will not happen",
+            "a course of action that can lead to increasingly serious consequences",
+            "a person who annoys others by showing off how clever they are",
+            "a polite interruption or a reaction to something surprising or rude"
+          ],
+          "correctAnswer": "a person who annoys others by showing off how clever they are"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191223-context",
+          "title": "What does “the more the merrier” mean in this example? “We've got our office brainstorm later. Please join us – the more the merrier!”",
+          "isRequired": true,
+          "choices": [
+            "the amount of greenhouse-gas emissions linked to an activity",
+            "an extremely ambitious project with an uncertain chance of success",
+            "the occasion is more enjoyable when more people join",
+            "a setback or a piece of upsetting news"
+          ],
+          "correctAnswer": "the occasion is more enjoyable when more people join"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190520-meaning",
+          "title": "What does “couch surfing” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "perfectly styled or looking just right",
+            "staying temporarily in other people's homes",
+            "everything available, including all the extras",
+            "in a comfortable or favourable position"
+          ],
+          "correctAnswer": "staying temporarily in other people's homes"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190513-meaning",
+          "title": "Which expression has this meaning? “something you can still do easily after a long break”",
+          "isRequired": true,
+          "choices": [
+            "like riding a bike",
+            "frontliner",
+            "moonshot",
+            "skeleton crew"
+          ],
+          "correctAnswer": "like riding a bike"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-191209-context",
+          "title": "Which expression completes this example? “Gang, Gang, Gang! How many times have I told you to ____ when you're with your grandparents? Grandma doesn't like that kind of language!” Hint — be careful to behave politely.",
+          "isRequired": true,
+          "choices": [
+            "on the table",
+            "mind your Ps and Qs",
+            "ping",
+            "across"
+          ],
+          "correctAnswer": "mind your Ps and Qs"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190506-meaning",
+          "title": "What does “on fire” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "exactly what is needed",
+            "compulsively scrolling through bad news",
+            "partly yes and partly no",
+            "having one success after another"
+          ],
+          "correctAnswer": "having one success after another"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190429-meaning",
+          "title": "What does “out of order” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "unacceptable or inappropriate",
+            "shocked or very surprised",
+            "very unlikely to happen",
+            "very thick fog"
+          ],
+          "correctAnswer": "unacceptable or inappropriate"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191118-context",
+          "title": "Which expression completes this example? “Even as a small business, you can ____ if you focus on quality and build a strong brand.” Hint — perform above the level expected for your size or status.",
+          "isRequired": true,
+          "choices": [
+            "shoot off",
+            "give it some welly!",
+            "short-change",
+            "punch above your weight"
+          ],
+          "correctAnswer": "punch above your weight"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190422-meaning",
+          "title": "Which expression has this meaning? “a slang intensifier meaning very or completely”",
+          "isRequired": true,
+          "choices": [
+            "zing",
+            "heavy lifting",
+            "dead",
+            "hot take"
+          ],
+          "correctAnswer": "dead"
+        }
+      ]
+    }
+  ]
+}

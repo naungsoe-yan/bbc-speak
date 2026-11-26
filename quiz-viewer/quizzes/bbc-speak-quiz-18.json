@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 18 (2019)",
+  "description": "Choose one answer per question. Episodes from 2019.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190902-meaning",
+          "title": "What does “brain fade” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a changed situation that has become usual",
+            "a small gift or token of appreciation",
+            "something that makes you feel second-hand embarrassment",
+            "a momentary inability to think or remember"
+          ],
+          "correctAnswer": "a momentary inability to think or remember"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190826-meaning",
+          "title": "Which expression has this meaning? “a small or relatively harmless lie”",
+          "isRequired": true,
+          "choices": [
+            "digital detox",
+            "fib",
+            "listicle",
+            "dog's dinner"
+          ],
+          "correctAnswer": "fib"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190304-context",
+          "title": "What does “hard-nosed” mean in this example? “When my son was ill I asked my boss for time off but he's so hard-nosed he said 'no'!”",
+          "isRequired": true,
+          "choices": [
+            "offer a useful contribution",
+            "tough and practical",
+            "improvise without preparing",
+            "influence, power or status"
+          ],
+          "correctAnswer": "tough and practical"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190819-meaning",
+          "title": "What does “hot under the collar” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "ordinary and lacking excitement",
+            "improve your performance",
+            "angry or embarrassed",
+            "mistaken or inaccurate"
+          ],
+          "correctAnswer": "angry or embarrassed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190812-meaning",
+          "title": "What does “eat your heart out” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a teasing claim that you have done better than someone else",
+            "a way to single out a particular feature or detail",
+            "a course of action that can lead to increasingly serious consequences",
+            "the smallest group of people needed to keep something running"
+          ],
+          "correctAnswer": "a teasing claim that you have done better than someone else"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190204-context",
+          "title": "What does “a shock to the system” mean in this example? “After such a long and hot summer, this cold weather has come as a shock to the system.”",
+          "isRequired": true,
+          "choices": [
+            "nothing especially good or impressive",
+            "an angry or dramatic disagreement",
+            "an unexpectedly upsetting or unsettling experience",
+            "a powerful or important person"
+          ],
+          "correctAnswer": "an unexpectedly upsetting or unsettling experience"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190805-meaning",
+          "title": "Which expression has this meaning? “aware of and informed about something”",
+          "isRequired": true,
+          "choices": [
+            "twiddle your thumbs",
+            "a-game",
+            "across",
+            "take one for the team"
+          ],
+          "correctAnswer": "across"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190729-meaning",
+          "title": "What does “fat chance” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "boldly harsh, blunt or cutting",
+            "compulsively scrolling through bad news",
+            "very unlikely to happen",
+            "strictly following the rules"
+          ],
+          "correctAnswer": "very unlikely to happen"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190128-context",
+          "title": "Which expression completes this example? “I was passed ____ when I phoned the bank to try and pay my credit card bill.” Hint — from one place or person to another, often without success.",
+          "isRequired": true,
+          "choices": [
+            "take the biscuit",
+            "from pillar to post",
+            "bite the bullet",
+            "on the fly"
+          ],
+          "correctAnswer": "from pillar to post"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190722-meaning",
+          "title": "What does “milk it” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "try to get away with something unreasonable or dishonest",
+            "take as much advantage of a situation as possible",
+            "aware of a secret or participating in a plan",
+            "speak confidently as if you know how to do something"
+          ],
+          "correctAnswer": "take as much advantage of a situation as possible"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 07 (2017–2018)",
+  "description": "Choose one answer per question. Episodes from 2017 and 2018.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-170822-context",
+          "title": "What does “left, right, and centre” mean in this example? “You can't miss that new film; they've been promoting it left, right, and centre.”",
+          "isRequired": true,
+          "choices": [
+            "release or make something newly available",
+            "do something very badly",
+            "everywhere or in large numbers",
+            "be extremely enthusiastic about something"
+          ],
+          "correctAnswer": "everywhere or in large numbers"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170425-meaning",
+          "title": "Which expression has this meaning? “a person who can do many different kinds of work”",
+          "isRequired": true,
+          "choices": [
+            "lolz",
+            "happy days",
+            "jack-of-all-trades",
+            "eat your heart out"
+          ],
+          "correctAnswer": "jack-of-all-trades"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170815-context",
+          "title": "What does “donkey's years” mean in this example? “I'm so bored; I've been doing this job for donkey's years!”",
+          "isRequired": true,
+          "choices": [
+            "someone regarded as overly sensitive",
+            "a very long time",
+            "an unrealistic fantasy world",
+            "an angry or dramatic disagreement"
+          ],
+          "correctAnswer": "a very long time"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181231-meaning",
+          "title": "Which expression has this meaning? “an angry or dramatic disagreement”",
+          "isRequired": true,
+          "choices": [
+            "digital detox",
+            "fireworks",
+            "the flip side",
+            "a walk in the park"
+          ],
+          "correctAnswer": "fireworks"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181224-meaning",
+          "title": "What does “have all your Christmases come at once” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "have no evidence or justification for your position",
+            "mock someone sharply, often in a humorous way",
+            "experience several wonderful things at the same time",
+            "react quickly and effectively to an unexpected situation"
+          ],
+          "correctAnswer": "experience several wonderful things at the same time"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180507-context",
+          "title": "What does “small change” mean in this example? “Where I sit on the plane is small change to me, as long as we arrive on time.”",
+          "isRequired": true,
+          "choices": [
+            "something trivial compared with something else",
+            "a person who is forgetful or disorganised",
+            "a badly done piece of work",
+            "a suffix meaning approximately or somewhat"
+          ],
+          "correctAnswer": "something trivial compared with something else"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181217-meaning",
+          "title": "What does “it's the thought that counts” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "someone who is often present in a particular place or setting",
+            "the amount of plastic an individual or activity uses or discards",
+            "the care behind a gift matters more than the gift itself",
+            "people whose paths briefly cross without much opportunity to connect"
+          ],
+          "correctAnswer": "the care behind a gift matters more than the gift itself"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181210-meaning",
+          "title": "Which expression has this meaning? “a break from using digital devices”",
+          "isRequired": true,
+          "choices": [
+            "lo and behold",
+            "digital detox",
+            "fib",
+            "-core"
+          ],
+          "correctAnswer": "digital detox"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180430-context",
+          "title": "Which expression completes this example? “You lent some money to Dan and he didn't pay you back – ____!” Hint — that unpleasant outcome should help you learn a lesson.",
+          "isRequired": true,
+          "choices": [
+            "throw ideas at the wall",
+            "easier said than done",
+            "that'll teach you",
+            "come full circle"
+          ],
+          "correctAnswer": "that'll teach you"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181203-meaning",
+          "title": "What does “it leaves a bad taste in your mouth” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "I don't know or understand the answer",
+            "even capable people make mistakes or have bad luck",
+            "it is a normal part of the situation or job",
+            "it creates a lingering unpleasant feeling or impression"
+          ],
+          "correctAnswer": "it creates a lingering unpleasant feeling or impression"
+        }
+      ]
+    }
+  ]
+}

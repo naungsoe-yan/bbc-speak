@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 50 (2023)",
+  "description": "Choose one answer per question. Episodes from 2023.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-231024-meaning",
+          "title": "Which expression has this meaning? “complicated reasoning used to justify or explain something”",
+          "isRequired": true,
+          "choices": [
+            "living in a bubble",
+            "mental gymnastics",
+            "up to my eyes in",
+            "brick by brick"
+          ],
+          "correctAnswer": "mental gymnastics"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-231017-meaning",
+          "title": "What does “call dibs” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "take a comment very seriously or be deeply affected by it",
+            "claim the right to have or do something before anyone else",
+            "almost at the same time, often when making a contradictory statement",
+            "put more effort or force into what you are doing"
+          ],
+          "correctAnswer": "claim the right to have or do something before anyone else"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230403-context",
+          "title": "What does “wiggle room” mean in this example? “I'm afraid I don't have much wiggle room in my schedule to meet you today.”",
+          "isRequired": true,
+          "choices": [
+            "be careful to behave politely",
+            "call me on the phone",
+            "take control of a situation",
+            "room for adjustments or negotiation"
+          ],
+          "correctAnswer": "room for adjustments or negotiation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-231010-meaning",
+          "title": "What does “run for the hills” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "that unpleasant outcome should help you learn a lesson",
+            "aware of a secret or participating in a plan",
+            "get away from a situation as fast as possible",
+            "to be honest about what I'm about to say"
+          ],
+          "correctAnswer": "get away from a situation as fast as possible"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230327-context",
+          "title": "What does “It's the story of my life” mean in this example? “I applied for the promotion at work but didn't get it – again. It's the story of my life.”",
+          "isRequired": true,
+          "choices": [
+            "it creates a lingering unpleasant feeling or impression",
+            "that's typical of what always happens to me",
+            "I am in the same situation as you",
+            "I don't know or understand the answer"
+          ],
+          "correctAnswer": "that's typical of what always happens to me"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-231003-meaning",
+          "title": "Which expression has this meaning? “working hard on something”",
+          "isRequired": true,
+          "choices": [
+            "lit",
+            "out of order",
+            "no cap",
+            "hard at it"
+          ],
+          "correctAnswer": "hard at it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230926-meaning",
+          "title": "What does “each to their own” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "different people are entitled to different preferences",
+            "make something look livelier or more stylish",
+            "deal with things gradually in manageable stages",
+            "share news so that everyone hears it"
+          ],
+          "correctAnswer": "different people are entitled to different preferences"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230313-context",
+          "title": "What does “caught red-handed” mean in this example? “Jorge was caught red-handed having a sneak peek of his presents before his birthday!”",
+          "isRequired": true,
+          "choices": [
+            "suggesting the traits or style associated with something",
+            "being cut off from other experiences or opinions",
+            "discovered in the act of doing something wrong",
+            "in a situation beyond your ability or experience"
+          ],
+          "correctAnswer": "discovered in the act of doing something wrong"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230919-meaning",
+          "title": "What does “fill your boots” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "slow the rate at which a disease spreads",
+            "tedious or more trouble than it is worth",
+            "take or enjoy as much as you want",
+            "if the description applies to you, accept it"
+          ],
+          "correctAnswer": "take or enjoy as much as you want"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230912-meaning",
+          "title": "Which expression has this meaning? “I am in the same situation as you”",
+          "isRequired": true,
+          "choices": [
+            "the joke is on you",
+            "now you're talking",
+            "join the club",
+            "I'll give you that"
+          ],
+          "correctAnswer": "join the club"
+        }
+      ]
+    }
+  ]
+}

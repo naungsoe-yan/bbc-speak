@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 12 (2018)",
+  "description": "Choose one answer per question. Episodes from 2018.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180521-meaning",
+          "title": "Which expression has this meaning? “avoid restarting an old argument or problem”",
+          "isRequired": true,
+          "choices": [
+            "let loose",
+            "let sleeping dogs lie",
+            "let the dust settle",
+            "let something slide"
+          ],
+          "correctAnswer": "let sleeping dogs lie"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181126-context",
+          "title": "What does “pea-souper” mean in this example? “It looks like our flight is delayed until this pea-souper clears.”",
+          "isRequired": true,
+          "choices": [
+            "slightly annoyed or offended",
+            "working hard on something",
+            "very thick fog",
+            "exciting and excellent"
+          ],
+          "correctAnswer": "very thick fog"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180514-meaning",
+          "title": "What does “bleed someone dry” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "admit that something you said was wrong",
+            "take all of someone's money or resources",
+            "make someone or a place well known",
+            "accept a disadvantage to help your group"
+          ],
+          "correctAnswer": "take all of someone's money or resources"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180507-meaning",
+          "title": "What does “small change” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a very long time",
+            "the pressure is on",
+            "an unrealistic fantasy world",
+            "something trivial or insignificant"
+          ],
+          "correctAnswer": "something trivial or insignificant"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181112-context",
+          "title": "What does “a walk in the park” mean in this example? “I've been studying for so long, this exam should be a walk in the park.”",
+          "isRequired": true,
+          "choices": [
+            "an inexperienced person or beginner",
+            "a very good beginning",
+            "someone regarded as overly sensitive",
+            "something easy to do"
+          ],
+          "correctAnswer": "something easy to do"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180430-meaning",
+          "title": "Which expression has this meaning? “that unpleasant outcome should help you learn a lesson”",
+          "isRequired": true,
+          "choices": [
+            "tone deaf",
+            "step into the shoes",
+            "muddle along",
+            "that'll teach you!"
+          ],
+          "correctAnswer": "that'll teach you!"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181105-context",
+          "title": "What does “dumbphone” mean in this example? “I'm sick of being bullied by my smartphone. I'm going to join the dumbphone revolution!”",
+          "isRequired": true,
+          "choices": [
+            "a basic mobile phone with few features",
+            "something so familiar that it feels automatic",
+            "someone or something that spoils the fun",
+            "a suffix meaning approximately or somewhat"
+          ],
+          "correctAnswer": "a basic mobile phone with few features"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180423-meaning",
+          "title": "What does “an old hand” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an attractive quality of energy or style",
+            "something with both good and bad parts",
+            "an unpleasant thing that is nevertheless needed",
+            "someone with a great deal of experience"
+          ],
+          "correctAnswer": "someone with a great deal of experience"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180416-meaning",
+          "title": "What does “out of the loop” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "uninformed about what is happening",
+            "crooked or out of alignment",
+            "underestimate your own ability or value",
+            "exactly or directly in a place"
+          ],
+          "correctAnswer": "uninformed about what is happening"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181008-context",
+          "title": "What does “skew-whiff” mean in this example? “This table is skew-whiff. One of the legs must be too short.”",
+          "isRequired": true,
+          "choices": [
+            "very unlikely to happen",
+            "crooked or out of alignment",
+            "including the faults and imperfections",
+            "compulsively scrolling through bad news"
+          ],
+          "correctAnswer": "crooked or out of alignment"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 77 (2026)",
+  "description": "Choose one answer per question. Episodes from 2026.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-260622-meaning",
+          "title": "What does “sell yourself short” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "suddenly start talking angrily or at length",
+            "annoyed or bitter, especially after a disappointment",
+            "underestimate your own ability or value",
+            "in a comfortable or favourable position"
+          ],
+          "correctAnswer": "underestimate your own ability or value"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260615-meaning",
+          "title": "What does “wrap it up” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "discovered in the act of doing something wrong",
+            "in a phase of life focused on travelling",
+            "bring an activity or discussion to an end",
+            "being cut off from other experiences or opinions"
+          ],
+          "correctAnswer": "bring an activity or discussion to an end"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260105-context",
+          "title": "What does “lock in” mean in this example? “I really need to stop failing my driving test. I'm going to have to just lock in and do loads of practice.”",
+          "isRequired": true,
+          "choices": [
+            "tedious or more trouble than it is worth",
+            "organise yourself and start behaving more effectively",
+            "wander or spend time without much purpose",
+            "focus completely on what you need to do"
+          ],
+          "correctAnswer": "focus completely on what you need to do"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260608-meaning",
+          "title": "Which expression has this meaning? “suggest different ideas and see which ones people accept”",
+          "isRequired": true,
+          "choices": [
+            "have a lot of plates spinning",
+            "throw ideas at the wall",
+            "understood the assignment",
+            "blow the cobwebs away"
+          ],
+          "correctAnswer": "throw ideas at the wall"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260601-meaning",
+          "title": "What does “like a moth to a flame” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "high and low points",
+            "achieve the needed result",
+            "drawn irresistibly towards something",
+            "excellent or exciting"
+          ],
+          "correctAnswer": "drawn irresistibly towards something"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-261123-context",
+          "title": "Which expression completes this example? “I don't see Jim that often, but he is ____ at my book club that I go to once a month.” Hint — someone who is often present in a particular place or setting.",
+          "isRequired": true,
+          "choices": [
+            "a regular fixture",
+            "eat your heart out",
+            "a hunch",
+            "a bright spark"
+          ],
+          "correctAnswer": "a regular fixture"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260525-meaning",
+          "title": "What does “gatekeep” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "control who gets access to information, resources or a group",
+            "while something is happening, with little or no advance preparation",
+            "time off spent doing something similar to your usual work",
+            "busy and moving from one activity or place to another"
+          ],
+          "correctAnswer": "control who gets access to information, resources or a group"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-261116-context",
+          "title": "What does “in for a treat” mean in this example? “That'll be £25. Great choice of game by the way! You're in for a treat.”",
+          "isRequired": true,
+          "choices": [
+            "high and low points",
+            "desperate for attention or approval",
+            "about to experience something enjoyable",
+            "disappear suddenly without a trace"
+          ],
+          "correctAnswer": "about to experience something enjoyable"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260518-meaning",
+          "title": "Which expression has this meaning? “in a situation that is too difficult to handle”",
+          "isRequired": true,
+          "choices": [
+            "in over my head",
+            "running on fumes",
+            "in my travel era",
+            "blended working"
+          ],
+          "correctAnswer": "in over my head"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260511-meaning",
+          "title": "What does “a hunch” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a trip that combines work and a holiday",
+            "an improvement over the way things were before",
+            "a temporary leave of absence from work",
+            "a feeling something is true without clear proof"
+          ],
+          "correctAnswer": "a feeling something is true without clear proof"
+        }
+      ]
+    }
+  ]
+}

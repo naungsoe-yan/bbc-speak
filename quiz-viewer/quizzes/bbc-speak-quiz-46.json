@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 46 (2022)",
+  "description": "Choose one answer per question. Episodes from 2022.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220418-meaning",
+          "title": "Which expression has this meaning? “a sceptical reaction to assurances someone may not keep”",
+          "isRequired": true,
+          "choices": [
+            "a bit of a stretch",
+            "promises, promises",
+            "vibe",
+            "climate emergency"
+          ],
+          "correctAnswer": "promises, promises"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221017-context",
+          "title": "What does “sitting pretty” mean in this example? “The rent on this flat is really cheap, so we're sitting pretty.”",
+          "isRequired": true,
+          "choices": [
+            "in a comfortable or favourable position",
+            "coming very soon after something else",
+            "confused and unsure what to do",
+            "much less good than something else"
+          ],
+          "correctAnswer": "in a comfortable or favourable position"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220411-meaning",
+          "title": "What does “not see hide nor hair” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "see no sign of someone or something",
+            "all the details of how something works",
+            "avoid socialising or sharing much about yourself",
+            "be unsure what to say or do"
+          ],
+          "correctAnswer": "see no sign of someone or something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220404-meaning",
+          "title": "What does “curate's egg” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "someone or something that spoils the fun",
+            "a momentary inability to think or remember",
+            "a stressful cycle of competition and work",
+            "something with both good and bad parts"
+          ],
+          "correctAnswer": "something with both good and bad parts"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221010-context",
+          "title": "What does “feast your eyes” mean in this example? “This is the best room in the hotel – feast your eyes on the amazing view.”",
+          "isRequired": true,
+          "choices": [
+            "take control of a situation",
+            "regret after making a purchase",
+            "look at something especially pleasing",
+            "influential people who can help you"
+          ],
+          "correctAnswer": "look at something especially pleasing"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220328-meaning",
+          "title": "Which expression has this meaning? “a doubtful response meaning that something is unlikely to happen”",
+          "isRequired": true,
+          "choices": [
+            "non-starter",
+            "that'll be the day",
+            "moonshot",
+            "nothingburger"
+          ],
+          "correctAnswer": "that'll be the day"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220321-meaning",
+          "title": "What does “gathering dust” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "willing to take part in something",
+            "lying unused for a long time",
+            "coming very soon after something else",
+            "everything available, including all the extras"
+          ],
+          "correctAnswer": "lying unused for a long time"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220926-context",
+          "title": "What does “second-guess” mean in this example? “I had to second-guess what my manager was planning and make my own decisions.”",
+          "isRequired": true,
+          "choices": [
+            "avoid socialising or sharing much about yourself",
+            "try to predict what customers will choose",
+            "take a casual interest in an activity",
+            "interpersonal abilities such as communication and teamwork"
+          ],
+          "correctAnswer": "try to predict what customers will choose"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220314-meaning",
+          "title": "What does “easier said than done” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "more difficult to do than it is to suggest",
+            "as much as you want, without changing the outcome",
+            "to be honest about what I'm about to say",
+            "get by without a clear plan or much progress"
+          ],
+          "correctAnswer": "more difficult to do than it is to suggest"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220919-context",
+          "title": "What does “ins and outs” mean in this example? “Tell me the ins and outs of the backstory behind the film.”",
+          "isRequired": true,
+          "choices": [
+            "discuss work in a social setting",
+            "protect, support or mentor someone less experienced",
+            "all the details of how something works",
+            "relax and behave without your usual restraints"
+          ],
+          "correctAnswer": "all the details of how something works"
+        }
+      ]
+    }
+  ]
+}

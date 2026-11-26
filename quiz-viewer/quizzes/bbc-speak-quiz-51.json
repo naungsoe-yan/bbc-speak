@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 51 (2023)",
+  "description": "Choose one answer per question. Episodes from 2023.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-230306-context",
+          "title": "What does “rabbit on” mean in this example? “Freya likes to rabbit on about how amazing her boyfriend is!”",
+          "isRequired": true,
+          "choices": [
+            "test how much annoyance someone can tolerate",
+            "make a subtle or indirect criticism",
+            "keep someone alert and ready to respond",
+            "talk at length about something, often boringly"
+          ],
+          "correctAnswer": "talk at length about something, often boringly"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230905-meaning",
+          "title": "What does “go with the flow” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "adapt to what happens instead of resisting it",
+            "allow someone to do things independently without supervision",
+            "talk for too long without making a clear point",
+            "causes an intense feeling of fear or excitement"
+          ],
+          "correctAnswer": "adapt to what happens instead of resisting it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230227-context",
+          "title": "Which expression completes this example? “You've used all the milk in the fridge. ____!” Hint — a phrase that can express annoyance when said sarcastically.",
+          "isRequired": true,
+          "choices": [
+            "can-do attitude",
+            "promises, promises",
+            "Thanks a bunch",
+            "plan B"
+          ],
+          "correctAnswer": "Thanks a bunch"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230828-meaning",
+          "title": "What does “cakeism” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "wanting two advantages that cannot both be had",
+            "publicly mention someone to praise or thank them",
+            "in a situation beyond your ability or experience",
+            "discovered in the act of doing something wrong"
+          ],
+          "correctAnswer": "wanting two advantages that cannot both be had"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230821-meaning",
+          "title": "Which expression has this meaning? “release information a little at a time”",
+          "isRequired": true,
+          "choices": [
+            "drip feed",
+            "dabble in",
+            "soft skills",
+            "put someone on the map"
+          ],
+          "correctAnswer": "drip feed"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-230220-context",
+          "title": "What does “slow walk” mean in this example? “He decided to slow walk the decision on the plans, so we can't move forward.”",
+          "isRequired": true,
+          "choices": [
+            "disorganised or scattered everywhere",
+            "very unpleasant or disgusting",
+            "very unlikely to happen",
+            "deliberately delay progress on something"
+          ],
+          "correctAnswer": "deliberately delay progress on something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230814-meaning",
+          "title": "What does “scatterbrain” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a basic mobile phone with few features",
+            "an odd but fairly harmless personal trait",
+            "a person who is forgetful or disorganised",
+            "someone who walks distracted by a smartphone"
+          ],
+          "correctAnswer": "a person who is forgetful or disorganised"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230807-meaning",
+          "title": "What does “be in with a shout” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "have a real possibility of succeeding",
+            "do what feels right for you",
+            "wander or spend time without much purpose",
+            "aware of and informed about something"
+          ],
+          "correctAnswer": "have a real possibility of succeeding"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230206-context",
+          "title": "Which expression completes this example? “We ____ – money is tight, so we won't be getting a bonus this year.” Hint — understand how a situation really works.",
+          "isRequired": true,
+          "choices": [
+            "fly-by-night",
+            "know the score",
+            "doomscrolling",
+            "the works"
+          ],
+          "correctAnswer": "know the score"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230731-meaning",
+          "title": "Which expression has this meaning? “exactly right for the situation”",
+          "isRequired": true,
+          "choices": [
+            "warts and all",
+            "skew-whiff",
+            "on point",
+            "on fire"
+          ],
+          "correctAnswer": "on point"
+        }
+      ]
+    }
+  ]
+}

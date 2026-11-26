@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 24 (2020)",
+  "description": "Choose one answer per question. Episodes from 2020.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-201214-meaning",
+          "title": "What does “on fleek” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "exactly or directly in a place",
+            "perfectly styled or looking just right",
+            "much less good than something else",
+            "confused and unsure what to do"
+          ],
+          "correctAnswer": "perfectly styled or looking just right"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201207-meaning",
+          "title": "Which expression has this meaning? “identifying people who may have been exposed to an infection”",
+          "isRequired": true,
+          "choices": [
+            "slow TV",
+            "contact tracing",
+            "running on fumes",
+            "flexing"
+          ],
+          "correctAnswer": "contact tracing"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200706-context",
+          "title": "What does “bite the bullet” mean in this example? “If I'm going to get fit, I'll have to bite the bullet and start going to the gym. Urghh!”",
+          "isRequired": true,
+          "choices": [
+            "keep reminding someone of an embarrassing or upsetting fact",
+            "put more effort or force into what you are doing",
+            "accept that you will lose something or cannot have it",
+            "face a difficult or unpleasant task you have been avoiding"
+          ],
+          "correctAnswer": "face a difficult or unpleasant task you have been avoiding"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201130-meaning",
+          "title": "What does “key worker” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a reminder that you only live once",
+            "a suffix naming a style or aesthetic",
+            "a slang intensifier meaning very or completely",
+            "someone whose work provides an essential service"
+          ],
+          "correctAnswer": "someone whose work provides an essential service"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201123-meaning",
+          "title": "What does “sharenting” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "interfere with someone's responsibilities or offend them",
+            "interpersonal abilities such as communication and teamwork",
+            "take all of someone's money or resources",
+            "parents sharing details about their children online"
+          ],
+          "correctAnswer": "parents sharing details about their children online"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200629-context",
+          "title": "What does “blended working” mean in this example? “New technology has helped me with blended working. I can now do many of my tasks at home.”",
+          "isRequired": true,
+          "choices": [
+            "in a phase of life focused on travelling",
+            "complicated reasoning used to justify or explain something",
+            "combining remote work with work at a shared workplace",
+            "having your message read without receiving a reply"
+          ],
+          "correctAnswer": "combining remote work with work at a shared workplace"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201116-meaning",
+          "title": "Which expression has this meaning? “the amount of plastic an individual or activity uses or discards”",
+          "isRequired": true,
+          "choices": [
+            "skeleton crew",
+            "plastic footprint",
+            "catch-22",
+            "a bright spark"
+          ],
+          "correctAnswer": "plastic footprint"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200622-context",
+          "title": "What does “JOMO” mean in this example? “Climbing a mountain and not checking my emails was pure JOMO.”",
+          "isRequired": true,
+          "choices": [
+            "mock someone sharply, often in a humorous way",
+            "manage many activities or responsibilities at the same time",
+            "try something on a small scale for the first time",
+            "pleasure at not having to take part in something"
+          ],
+          "correctAnswer": "pleasure at not having to take part in something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201109-meaning",
+          "title": "What does “spoiler alert!” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the amount of plastic an individual or activity uses or discards",
+            "a warning that an important plot detail is about to be revealed",
+            "a place where you often spend time or used to spend time",
+            "someone who is often present in a particular place or setting"
+          ],
+          "correctAnswer": "a warning that an important plot detail is about to be revealed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201102-meaning",
+          "title": "What does “listicle” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a badly done piece of work",
+            "an exclamation of shock or alarm",
+            "a break from using digital devices",
+            "an article presented as a list"
+          ],
+          "correctAnswer": "an article presented as a list"
+        }
+      ]
+    }
+  ]
+}

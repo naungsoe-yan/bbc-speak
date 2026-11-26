@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 30 (2020)",
+  "description": "Choose one answer per question. Episodes from 2020.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200323-meaning",
+          "title": "What does “sheeple” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an angry or dramatic disagreement",
+            "a chance to begin again",
+            "people who follow others unthinkingly",
+            "an additional skill or ability"
+          ],
+          "correctAnswer": "people who follow others unthinkingly"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201026-context",
+          "title": "What does “doomscrolling” mean in this example? “Stop doomscrolling! If you read too much bad news you'll get depressed.”",
+          "isRequired": true,
+          "choices": [
+            "boldly harsh, blunt or cutting",
+            "compulsively scrolling through bad news",
+            "lying unused for a long time",
+            "coming very soon after something else"
+          ],
+          "correctAnswer": "compulsively scrolling through bad news"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200316-meaning",
+          "title": "What does “hater” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "something with both good and bad parts",
+            "an attractive quality of energy or style",
+            "someone who expresses strong dislike or hostility",
+            "someone with a great deal of experience"
+          ],
+          "correctAnswer": "someone who expresses strong dislike or hostility"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201005-context",
+          "title": "What does “bog-standard” mean in this example? “Sorry you got a low mark in your homework, but to be honest, it was bog-standard.”",
+          "isRequired": true,
+          "choices": [
+            "trick someone playfully",
+            "basic and ordinary",
+            "improve your performance",
+            "hurry up"
+          ],
+          "correctAnswer": "basic and ordinary"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200309-meaning",
+          "title": "Which expression has this meaning? “discuss work in a social setting”",
+          "isRequired": true,
+          "choices": [
+            "hang in there",
+            "talk shop",
+            "talk through your hat",
+            "you do you"
+          ],
+          "correctAnswer": "talk shop"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200302-meaning",
+          "title": "What does “snackable” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "leave quickly or avoid an obligation",
+            "easy to consume in short pieces",
+            "have a real possibility of succeeding",
+            "keep going through a difficult situation"
+          ],
+          "correctAnswer": "easy to consume in short pieces"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200921-context",
+          "title": "What does “climate emergency” mean in this example? “We need to do more to tackle the climate emergency.”",
+          "isRequired": true,
+          "choices": [
+            "a positive belief that you can get things done",
+            "someone especially good at or strongly associated with something",
+            "a sceptical reaction to assurances someone may not keep",
+            "a situation in which climate change requires urgent action"
+          ],
+          "correctAnswer": "a situation in which climate change requires urgent action"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200224-meaning",
+          "title": "What does “a memory like a sieve” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a very poor memory",
+            "people who follow others unthinkingly",
+            "nothing especially good or impressive",
+            "a definite refusal"
+          ],
+          "correctAnswer": "a very poor memory"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200217-meaning",
+          "title": "Which expression has this meaning? “anxiety about being without access to a mobile phone”",
+          "isRequired": true,
+          "choices": [
+            "scrub up well",
+            "let the dust settle",
+            "nomophobia",
+            "milk it"
+          ],
+          "correctAnswer": "nomophobia"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200914-context",
+          "title": "What does “thirsty” mean in this example? “Geoff said Sandra's photos were attention-seeking. I told him she's thirsty.”",
+          "isRequired": true,
+          "choices": [
+            "light conversation about everyday subjects",
+            "disappear suddenly without a trace",
+            "desperate for attention or approval",
+            "take control of a situation"
+          ],
+          "correctAnswer": "desperate for attention or approval"
+        }
+      ]
+    }
+  ]
+}

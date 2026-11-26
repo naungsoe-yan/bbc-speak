@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 02 (2017)",
+  "description": "Choose one answer per question. Episodes from 2017.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-171120-meaning",
+          "title": "Which expression has this meaning? “a lively party”",
+          "isRequired": true,
+          "choices": [
+            "a fresh start",
+            "a knees-up",
+            "a walk in the park",
+            "a flying start"
+          ],
+          "correctAnswer": "a knees-up"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171113-meaning",
+          "title": "What does “put someone on the map” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "avoid socialising or sharing much about yourself",
+            "make someone or a place well known",
+            "release information a little at a time",
+            "decide to stop an activity for now"
+          ],
+          "correctAnswer": "make someone or a place well known"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170808-context",
+          "title": "Which expression completes this example? “Just ____ and I'll tell you how to get here.” Hint — call me on the phone.",
+          "isRequired": true,
+          "choices": [
+            "give us a bell",
+            "no ifs or buts",
+            "mind your Ps and Qs",
+            "happy-go-lucky"
+          ],
+          "correctAnswer": "give us a bell"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171106-meaning",
+          "title": "What does “down in the dumps” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "exciting and excellent",
+            "very thick fog",
+            "unhappy or discouraged",
+            "very unpleasant or disgusting"
+          ],
+          "correctAnswer": "unhappy or discouraged"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170801-context",
+          "title": "What does “echo chamber” mean in this example? “Yeah well you should try moving away from your echo chamber and listening to people who don't agree with you!”",
+          "isRequired": true,
+          "choices": [
+            "the essential aim or most important thing in a situation",
+            "a humorous way to refer to laughter or amusement online",
+            "the same solution or approach is intended to suit everyone",
+            "an environment where people hear only views like their own"
+          ],
+          "correctAnswer": "an environment where people hear only views like their own"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-171030-meaning",
+          "title": "Which expression has this meaning? “a polite interruption or a reaction to something surprising or rude”",
+          "isRequired": true,
+          "choices": [
+            "a bright spark",
+            "freegan",
+            "an uphill task",
+            "excuse me!"
+          ],
+          "correctAnswer": "excuse me!"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171023-meaning",
+          "title": "What does “a sting in the tail” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an exclamation of shock or alarm",
+            "a competitor who defeats a much stronger opponent",
+            "an unpleasant surprise at the end",
+            "a feeling something is true without clear proof"
+          ],
+          "correctAnswer": "an unpleasant surprise at the end"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170725-context",
+          "title": "What does “snowflake” mean in this example? “A so-called friend of mine deleted a comment I made on his social media page just because I didn't agree with him. What a snowflake.”",
+          "isRequired": true,
+          "choices": [
+            "an unrealistic fantasy world",
+            "a fussy or old-fashioned person",
+            "an additional skill or ability",
+            "someone regarded as overly sensitive"
+          ],
+          "correctAnswer": "someone regarded as overly sensitive"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171016-meaning",
+          "title": "What does “so done with” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "has an unusually strong or distinctive emotional effect",
+            "no longer willing to put up with something",
+            "make a lot of money with apparent ease",
+            "so enjoyable to eat that you want more"
+          ],
+          "correctAnswer": "no longer willing to put up with something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170711-context",
+          "title": "What does “wet weekend” mean in this example? “My cousin's a bit of a wet weekend, he's got no personality and nothing to say.”",
+          "isRequired": true,
+          "choices": [
+            "someone stylish, confident or admirable",
+            "a very talented young person",
+            "everyone is needed to help",
+            "a dull or disappointing time"
+          ],
+          "correctAnswer": "a dull or disappointing time"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 13 (2018)",
+  "description": "Choose one answer per question. Episodes from 2018.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180409-meaning",
+          "title": "Which expression has this meaning? “keep reminding someone of an embarrassing or upsetting fact”",
+          "isRequired": true,
+          "choices": [
+            "not gonna lie",
+            "rub it in",
+            "have a lot of plates spinning",
+            "blow the cobwebs away"
+          ],
+          "correctAnswer": "rub it in"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180402-meaning",
+          "title": "What does “smombie” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "someone whose work provides an essential service",
+            "an unpleasant thing that is nevertheless needed",
+            "someone who walks distracted by a smartphone",
+            "an odd but fairly harmless personal trait"
+          ],
+          "correctAnswer": "someone who walks distracted by a smartphone"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180903-context",
+          "title": "What does “mardy” mean in this example? “Steer clear of me today. I only had four hours sleep last night and I'm really mardy today.”",
+          "isRequired": true,
+          "choices": [
+            "improve your performance",
+            "achieve the needed result",
+            "sulky or bad-tempered",
+            "my mistake"
+          ],
+          "correctAnswer": "sulky or bad-tempered"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180326-meaning",
+          "title": "What does “freegan” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "someone who uses discarded goods or food to avoid waste",
+            "a highly demanding parent who pushes a child to succeed",
+            "a confident remark that may soon turn out to be wrong",
+            "a state of intense, effortless concentration on a task"
+          ],
+          "correctAnswer": "someone who uses discarded goods or food to avoid waste"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180319-meaning",
+          "title": "Which expression has this meaning? “pursuing the wrong explanation or course of action”",
+          "isRequired": true,
+          "choices": [
+            "in my travel era",
+            "living in a bubble",
+            "barking up the wrong tree",
+            "salty"
+          ],
+          "correctAnswer": "barking up the wrong tree"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180827-context",
+          "title": "Which expression completes this example? “The company tried to ____ with its employees by giving them all a pay rise.” Hint — try to win someone's approval for your own benefit.",
+          "isRequired": true,
+          "choices": [
+            "in on it",
+            "understood the assignment",
+            "curry favour",
+            "productivity theatre"
+          ],
+          "correctAnswer": "curry favour"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180312-meaning",
+          "title": "What does “cloud cuckoo land” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "something very easy to do",
+            "a very poor memory",
+            "an unrealistic fantasy world",
+            "something that especially annoys you"
+          ],
+          "correctAnswer": "an unrealistic fantasy world"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180813-context",
+          "title": "What does “step on it” mean in this example? “Please step on it, otherwise we're going to miss the plane.”",
+          "isRequired": true,
+          "choices": [
+            "hard physical effort",
+            "hurry up",
+            "basic and ordinary",
+            "nearby or around"
+          ],
+          "correctAnswer": "hurry up"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180305-meaning",
+          "title": "What does “a taste of your own medicine” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the situation is becoming more complicated or intriguing",
+            "a reminder that you only live once",
+            "something with both good and bad parts",
+            "the same unpleasant treatment you have given others"
+          ],
+          "correctAnswer": "the same unpleasant treatment you have given others"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180226-meaning",
+          "title": "Which expression has this meaning? “cheerful and free from worry”",
+          "isRequired": true,
+          "choices": [
+            "left, right, and centre",
+            "give us a bell",
+            "vanish into thin air",
+            "happy-go-lucky"
+          ],
+          "correctAnswer": "happy-go-lucky"
+        }
+      ]
+    }
+  ]
+}

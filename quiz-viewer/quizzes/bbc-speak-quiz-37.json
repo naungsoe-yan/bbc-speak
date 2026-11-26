@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 37 (2021)",
+  "description": "Choose one answer per question. Episodes from 2021.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-211213-context",
+          "title": "What does “not looking too clever” mean in this example? “I think you should go and see a doctor – you're not looking too clever.”",
+          "isRequired": true,
+          "choices": [
+            "lacking original ideas",
+            "unhappy or discouraged",
+            "looking or feeling unwell",
+            "strictly following the rules"
+          ],
+          "correctAnswer": "looking or feeling unwell"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210517-meaning",
+          "title": "What does “push back” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "meet a series of difficult or inconvenient requirements",
+            "feel particular affection for someone or something",
+            "delay or postpone something until a later date",
+            "take or enjoy as much as you want"
+          ],
+          "correctAnswer": "delay or postpone something until a later date"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210510-meaning",
+          "title": "Which expression has this meaning? “someone especially good at or strongly associated with something”",
+          "isRequired": true,
+          "choices": [
+            "the name of the game",
+            "the gift that keeps on giving",
+            "the best of both worlds",
+            "the CEO of"
+          ],
+          "correctAnswer": "the CEO of"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211129-context",
+          "title": "What does “I'll give you that” mean in this example? “I'm not a fan of her music, but she's a great singer – I'll give you that!”",
+          "isRequired": true,
+          "choices": [
+            "I admit you are right about that point",
+            "it creates a lingering unpleasant feeling or impression",
+            "I don't know or understand the answer",
+            "that's typical of what always happens to me"
+          ],
+          "correctAnswer": "I admit you are right about that point"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210503-meaning",
+          "title": "What does “zip it!” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "and other similar things",
+            "stop talking",
+            "hurry up",
+            "basic and ordinary"
+          ],
+          "correctAnswer": "stop talking"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210426-meaning",
+          "title": "What does “botch job” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the decisive period when action is needed",
+            "something that makes you feel second-hand embarrassment",
+            "a badly done piece of work",
+            "a break from using digital devices"
+          ],
+          "correctAnswer": "a badly done piece of work"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211018-context",
+          "title": "What does “No cap” mean in this example? “I don't like those mushrooms. No cap, they taste awful.”",
+          "isRequired": true,
+          "choices": [
+            "staying temporarily in other people's homes",
+            "honestly, without lying or exaggerating",
+            "slightly annoyed or offended",
+            "deliberately delay progress on something"
+          ],
+          "correctAnswer": "honestly, without lying or exaggerating"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210419-meaning",
+          "title": "Which expression has this meaning? “it's excellent, particularly when said about music”",
+          "isRequired": true,
+          "choices": [
+            "it leaves a bad taste in your mouth",
+            "it beats me",
+            "it escapes me",
+            "it slaps!"
+          ],
+          "correctAnswer": "it slaps!"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211011-context",
+          "title": "What does “moreish” mean in this example? “Have you tried that cake? It's really moreish.”",
+          "isRequired": true,
+          "choices": [
+            "allow someone to do things independently without supervision",
+            "be ignored or fail to get a response",
+            "react quickly and effectively to an unexpected situation",
+            "so enjoyable to eat that you want more"
+          ],
+          "correctAnswer": "so enjoyable to eat that you want more"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210412-meaning",
+          "title": "What does “have a lot of plates spinning” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "return to a point similar to where things began",
+            "did exactly what the situation called for, often impressively",
+            "manage many activities or responsibilities at the same time",
+            "communicate in a way someone understands or relates to"
+          ],
+          "correctAnswer": "manage many activities or responsibilities at the same time"
+        }
+      ]
+    }
+  ]
+}

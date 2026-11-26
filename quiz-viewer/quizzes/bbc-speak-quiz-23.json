@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 23 (2019–2020)",
+  "description": "Choose one answer per question. Episodes from 2019 and 2020.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190114-meaning",
+          "title": "What does “a bright spark” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the advantages of two different situations at the same time",
+            "a gesture or remark that ends a performance or argument decisively",
+            "a warning that an important plot detail is about to be revealed",
+            "a clever person, or sarcastically someone who had an unwise idea"
+          ],
+          "correctAnswer": "a clever person, or sarcastically someone who had an unwise idea"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190826-context",
+          "title": "What does “fib” mean in this example? “Marty told Lucio that he knew the main actor from the movie, but that was just another fib. In fact Marty had just met the actor for five seconds and taken a quick selfie together.”",
+          "isRequired": true,
+          "choices": [
+            "an unrealistic fantasy world",
+            "an article presented as a list",
+            "a small or relatively harmless lie",
+            "something so familiar that it feels automatic"
+          ],
+          "correctAnswer": "a small or relatively harmless lie"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190107-meaning",
+          "title": "Which expression has this meaning? “become easy from this point onward, or get steadily worse”",
+          "isRequired": true,
+          "choices": [
+            "kiss something goodbye",
+            "take the biscuit",
+            "be in with a shout",
+            "be all downhill"
+          ],
+          "correctAnswer": "be all downhill"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190820-meaning",
+          "title": "What does “take the biscuit” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "put more effort or force into what you are doing",
+            "accept that you will lose something or cannot have it",
+            "be the most surprising or unreasonable example of its kind",
+            "accept the bad parts of life along with the good"
+          ],
+          "correctAnswer": "be the most surprising or unreasonable example of its kind"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190819-context",
+          "title": "What does “hot under the collar” mean in this example? “Nick got a little hot under the collar when he returned from a meeting to discover his colleagues had eaten all his chocolates.”",
+          "isRequired": true,
+          "choices": [
+            "angry or embarrassed",
+            "of excellent quality",
+            "exaggerate praise or emotion",
+            "feel noticed and understood"
+          ],
+          "correctAnswer": "angry or embarrassed"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190730-meaning",
+          "title": "What does “crunch time” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a trip that combines work and a holiday",
+            "something so familiar that it feels automatic",
+            "a basic mobile phone with few features",
+            "the decisive period when action is needed"
+          ],
+          "correctAnswer": "the decisive period when action is needed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190812-context",
+          "title": "What does “Eat your heart out” mean in this example? “I've been practising all month and think I'm getting pretty good. Want to hear me sing? OK, here goes… Eat your heart out, Beyoncé!”",
+          "isRequired": true,
+          "choices": [
+            "a warning that an important plot detail is about to be revealed",
+            "a teasing claim that you have done better than someone else",
+            "people whose paths briefly cross without much opportunity to connect",
+            "the essential aim or most important thing in a situation"
+          ],
+          "correctAnswer": "a teasing claim that you have done better than someone else"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201228-meaning",
+          "title": "Which expression has this meaning? “someone working directly where a difficult situation is taking place”",
+          "isRequired": true,
+          "choices": [
+            "jack-of-all-trades",
+            "skeleton crew",
+            "frontliner",
+            "moonshot"
+          ],
+          "correctAnswer": "frontliner"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201221-meaning",
+          "title": "What does “you do you” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "become very enthusiastic about an activity",
+            "do what feels right for you",
+            "call me on the phone",
+            "have a real possibility of succeeding"
+          ],
+          "correctAnswer": "do what feels right for you"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200713-context",
+          "title": "Which expression completes this example? “Hey! Don't ____ at my job! It may not pay well, but I enjoy it!” Hint — make a subtle or indirect criticism.",
+          "isRequired": true,
+          "choices": [
+            "throw shade",
+            "twiddle your thumbs",
+            "throw in the towel",
+            "soft skills"
+          ],
+          "correctAnswer": "throw shade"
+        }
+      ]
+    }
+  ]
+}

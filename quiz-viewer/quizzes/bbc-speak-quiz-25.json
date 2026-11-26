@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 25 (2020)",
+  "description": "Choose one answer per question. Episodes from 2020.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200615-context",
+          "title": "What does “furlough” mean in this example? “The company decided to furlough workers while the business wasn't operating.”",
+          "isRequired": true,
+          "choices": [
+            "irritation or restlessness caused by being stuck indoors",
+            "put workers on a temporary leave of absence",
+            "adapt to what happens instead of resisting it",
+            "be ignored or fail to get a response"
+          ],
+          "correctAnswer": "put workers on a temporary leave of absence"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201026-meaning",
+          "title": "Which expression has this meaning? “compulsively scrolling through bad news”",
+          "isRequired": true,
+          "choices": [
+            "on fleek",
+            "on point",
+            "not looking too clever",
+            "doomscrolling"
+          ],
+          "correctAnswer": "doomscrolling"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201019-meaning",
+          "title": "What does “crowdsourcing” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "suggesting the traits or style associated with something",
+            "deliberately doing things that make you look cool or impressive",
+            "getting contributions or ideas from a large group of people",
+            "combining remote work with work at a shared workplace"
+          ],
+          "correctAnswer": "getting contributions or ideas from a large group of people"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200608-context",
+          "title": "What does “spill the tea” mean in this example? “Come on, spill the tea. Tell me what you know about Derek!”",
+          "isRequired": true,
+          "choices": [
+            "share the latest gossip",
+            "room for adjustments or negotiation",
+            "hand over money reluctantly",
+            "leave in a hurry"
+          ],
+          "correctAnswer": "share the latest gossip"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201012-meaning",
+          "title": "What does “one step at a time” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "accept a disadvantage to help your group",
+            "increase the intensity or level of something",
+            "causes an intense feeling of fear or excitement",
+            "deal with things gradually in manageable stages"
+          ],
+          "correctAnswer": "deal with things gradually in manageable stages"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200601-context",
+          "title": "What does “flexing” mean in this example? “She can't stop flexing about her new house, but it's actually not that nice.”",
+          "isRequired": true,
+          "choices": [
+            "continuing with almost no energy or resources left",
+            "showing off what you have or what you can do",
+            "bring an activity or discussion to an end",
+            "programming that shows ordinary or slow events over a long period"
+          ],
+          "correctAnswer": "showing off what you have or what you can do"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201005-meaning",
+          "title": "Which expression has this meaning? “basic and ordinary”",
+          "isRequired": true,
+          "choices": [
+            "play a blinder",
+            "bog-standard",
+            "cough up",
+            "dad dancing"
+          ],
+          "correctAnswer": "bog-standard"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200928-meaning",
+          "title": "What does “a wake-up call” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "someone working directly where a difficult situation is taking place",
+            "the situation is becoming more complicated or intriguing",
+            "a phrase that can express annoyance when said sarcastically",
+            "an event that makes you realise action is needed"
+          ],
+          "correctAnswer": "an event that makes you realise action is needed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200525-context",
+          "title": "What does “salty” mean in this example? “He was so salty yesterday when nobody wanted to go to lunch with him.”",
+          "isRequired": true,
+          "choices": [
+            "being cut off from other experiences or opinions",
+            "annoyed or bitter, especially after a disappointment",
+            "dressing or acting to attract attention",
+            "gradually and systematically, one part at a time"
+          ],
+          "correctAnswer": "annoyed or bitter, especially after a disappointment"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200921-meaning",
+          "title": "What does “climate emergency” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a situation in which climate change requires urgent action",
+            "a person who can do many different kinds of work",
+            "a phrase that can express annoyance when said sarcastically",
+            "a day when you feel or look below your best"
+          ],
+          "correctAnswer": "a situation in which climate change requires urgent action"
+        }
+      ]
+    }
+  ]
+}

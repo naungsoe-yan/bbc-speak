@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 15 (2018–2019)",
+  "description": "Choose one answer per question. Episodes from 2018 and 2019.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180108-meaning",
+          "title": "What does “do a runner” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "pleasure at not having to take part in something",
+            "leave quickly, often to avoid paying or being caught",
+            "get away from a situation as fast as possible",
+            "take as much advantage of a situation as possible"
+          ],
+          "correctAnswer": "leave quickly, often to avoid paying or being caught"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180528-context",
+          "title": "What does “nothing to shout about” mean in this example? “My job is nothing to shout about but at least it pays the bills.”",
+          "isRequired": true,
+          "choices": [
+            "everyone is needed to help",
+            "nothing especially good or impressive",
+            "a powerful or important person",
+            "an inexperienced person or beginner"
+          ],
+          "correctAnswer": "nothing especially good or impressive"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180101-meaning",
+          "title": "What does “a thing” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the person or thing you usually rely on",
+            "a positive belief that you can get things done",
+            "a boast disguised as modesty or a complaint",
+            "something that exists or has become a trend"
+          ],
+          "correctAnswer": "something that exists or has become a trend"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180521-context",
+          "title": "Which expression completes this example? “Let's not go over last night's performance: ____ and move on.” Hint — avoid restarting an old argument or problem.",
+          "isRequired": true,
+          "choices": [
+            "have a soft spot",
+            "let sleeping dogs lie",
+            "mooch",
+            "yap"
+          ],
+          "correctAnswer": "let sleeping dogs lie"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191230-meaning",
+          "title": "Which expression has this meaning? “replace old things or habits with new ones”",
+          "isRequired": true,
+          "choices": [
+            "think on your feet",
+            "out with the old, in with the new",
+            "fall on stony ground",
+            "laughing all the way to the bank"
+          ],
+          "correctAnswer": "out with the old, in with the new"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-191223-meaning",
+          "title": "What does “the more the merrier” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a situation in which climate change requires urgent action",
+            "something that exists or has become a trend",
+            "a trip that combines work and a holiday",
+            "the occasion is more enjoyable when more people join"
+          ],
+          "correctAnswer": "the occasion is more enjoyable when more people join"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190805-context",
+          "title": "What does “across” mean in this example? “Professor Zhang is a specialist in the European economy. He's across all the latest developments.”",
+          "isRequired": true,
+          "choices": [
+            "keep something secret or under control",
+            "discuss work in a social setting",
+            "aware of and informed about something",
+            "everywhere or in large numbers"
+          ],
+          "correctAnswer": "aware of and informed about something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191216-meaning",
+          "title": "What does “take one for the team” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "admit that something you said was wrong",
+            "please carry on without worrying about me",
+            "avoid restarting an old argument or problem",
+            "accept a disadvantage to help your group"
+          ],
+          "correctAnswer": "accept a disadvantage to help your group"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-191209-meaning",
+          "title": "Which expression has this meaning? “be careful to behave politely”",
+          "isRequired": true,
+          "choices": [
+            "mind your Ps and Qs",
+            "rinse repeat",
+            "on the table",
+            "small talk"
+          ],
+          "correctAnswer": "mind your Ps and Qs"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190722-context",
+          "title": "What does “milk it” mean in this example? “OK, don't milk it, Sam! You've told me a hundred times you've got tickets for the World Cup final.”",
+          "isRequired": true,
+          "choices": [
+            "that unpleasant outcome should help you learn a lesson",
+            "aware of a secret or participating in a plan",
+            "take as much advantage of a situation as possible",
+            "suggest different ideas and see which ones people accept"
+          ],
+          "correctAnswer": "take as much advantage of a situation as possible"
+        }
+      ]
+    }
+  ]
+}

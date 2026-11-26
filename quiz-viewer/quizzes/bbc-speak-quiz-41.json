@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 41 (2022)",
+  "description": "Choose one answer per question. Episodes from 2022.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-221121-meaning",
+          "title": "What does “win hands down” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "win very easily",
+            "tough and practical",
+            "drawn irresistibly towards something",
+            "do extremely well"
+          ],
+          "correctAnswer": "win very easily"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220523-context",
+          "title": "What does “Tell me about it” mean in this example? “You're not happy with the new trilogy of films? Tell me about it.”",
+          "isRequired": true,
+          "choices": [
+            "I know exactly what you mean because I share your experience",
+            "I understand and need no more explanation, or I'm already interested",
+            "there is no doubt or alternative interpretation",
+            "I can't remember it at the moment"
+          ],
+          "correctAnswer": "I know exactly what you mean because I share your experience"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221107-meaning",
+          "title": "Which expression has this meaning? “sit around with nothing to do”",
+          "isRequired": true,
+          "choices": [
+            "twiddle your thumbs",
+            "here for it",
+            "across",
+            "duck out"
+          ],
+          "correctAnswer": "twiddle your thumbs"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220509-context",
+          "title": "Which expression completes this example? “You think her second novel was better than her first? ____!” Hint — an expression of disbelief or of certainty that something will not happen.",
+          "isRequired": true,
+          "choices": [
+            "a slippery slope",
+            "side quest",
+            "As if",
+            "mic drop"
+          ],
+          "correctAnswer": "As if"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221114-meaning",
+          "title": "What does “fever pitch” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the situation is becoming more complicated or intriguing",
+            "a boast disguised as modesty or a complaint",
+            "a reminder that you only live once",
+            "an extremely high level of excitement or activity"
+          ],
+          "correctAnswer": "an extremely high level of excitement or activity"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-221031-meaning",
+          "title": "What does “get your act together” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "persuade someone to help or join in",
+            "share news so that everyone hears it",
+            "organise yourself and start behaving more effectively",
+            "make someone feel strong sympathy or affection"
+          ],
+          "correctAnswer": "organise yourself and start behaving more effectively"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220425-context",
+          "title": "What does “bad hair day” mean in this example? “Today's a bad hair day for me – I feel a complete mess.”",
+          "isRequired": true,
+          "choices": [
+            "a way to single out a particular feature or detail",
+            "a person who can do many different kinds of work",
+            "a situation in which climate change requires urgent action",
+            "a day when you feel or look below your best"
+          ],
+          "correctAnswer": "a day when you feel or look below your best"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221024-meaning",
+          "title": "Which expression has this meaning? “something badly arranged or messed up”",
+          "isRequired": true,
+          "choices": [
+            "a sting in the tail",
+            "dog's dinner",
+            "fib",
+            "yikes!"
+          ],
+          "correctAnswer": "dog's dinner"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221017-meaning",
+          "title": "What does “sitting pretty” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "in a comfortable or favourable position",
+            "dressing or acting to attract attention",
+            "lying unused for a long time",
+            "confused and unsure what to do"
+          ],
+          "correctAnswer": "in a comfortable or favourable position"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220418-context",
+          "title": "Which expression completes this example? “My boyfriend says he'll take me to Venice for a mini break. ____!” Hint — a sceptical reaction to assurances someone may not keep.",
+          "isRequired": true,
+          "choices": [
+            "can-do attitude",
+            "Promises, promises",
+            "plan B",
+            "flow state"
+          ],
+          "correctAnswer": "Promises, promises"
+        }
+      ]
+    }
+  ]
+}

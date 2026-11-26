@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 35 (2021)",
+  "description": "Choose one answer per question. Episodes from 2021.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210816-meaning",
+          "title": "What does “bigwig” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a powerful or important person",
+            "something very easy to do",
+            "an unrealistic fantasy world",
+            "everyone is needed to help"
+          ],
+          "correctAnswer": "a powerful or important person"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210809-meaning",
+          "title": "What does “cringe” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an unpleasant thing that is nevertheless needed",
+            "a stressful cycle of competition and work",
+            "a reminder that you only live once",
+            "something that makes you feel second-hand embarrassment"
+          ],
+          "correctAnswer": "something that makes you feel second-hand embarrassment"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210308-context",
+          "title": "What does “Awesomesauce” mean in this example? “Hey! I got top grades in all my exams. Awesomesauce!”",
+          "isRequired": true,
+          "choices": [
+            "slightly annoyed or offended",
+            "disorganised or scattered everywhere",
+            "honestly, without lying or exaggerating",
+            "extremely good or impressive"
+          ],
+          "correctAnswer": "extremely good or impressive"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210802-meaning",
+          "title": "Which expression has this meaning? “a way to single out a particular feature or detail”",
+          "isRequired": true,
+          "choices": [
+            "the best of both worlds",
+            "it’s the … for me",
+            "freegan",
+            "jack-of-all-trades"
+          ],
+          "correctAnswer": "it’s the … for me"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210301-context",
+          "title": "What does “clout” mean in this example? “Derek used his clout to sell the new perfume to his millions of followers.”",
+          "isRequired": true,
+          "choices": [
+            "without planning or order",
+            "mistaken or inaccurate",
+            "hand over money reluctantly",
+            "influence, power or status"
+          ],
+          "correctAnswer": "influence, power or status"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210726-meaning",
+          "title": "What does “obvs” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "absolutely not",
+            "very thick fog",
+            "very disappointed",
+            "obviously"
+          ],
+          "correctAnswer": "obviously"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210719-meaning",
+          "title": "What does “be down for something / be up for something” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "exactly or directly in a place",
+            "annoyed or bitter, especially after a disappointment",
+            "perfectly styled or looking just right",
+            "willing to take part in something"
+          ],
+          "correctAnswer": "willing to take part in something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210208-context",
+          "title": "What does “moonshot” mean in this example? “We're investing in a moonshot vaccine to help fight the virus.”",
+          "isRequired": true,
+          "choices": [
+            "an environment where people hear only views like their own",
+            "an extremely ambitious project with an uncertain chance of success",
+            "a highly demanding parent who pushes a child to succeed",
+            "something you can still do easily after a long break"
+          ],
+          "correctAnswer": "an extremely ambitious project with an uncertain chance of success"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210712-meaning",
+          "title": "Which expression has this meaning? “boldly harsh, blunt or cutting”",
+          "isRequired": true,
+          "choices": [
+            "on fire",
+            "savage",
+            "warts and all",
+            "slow-walk"
+          ],
+          "correctAnswer": "savage"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210705-meaning",
+          "title": "What does “lit” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "exciting and excellent",
+            "unacceptable or inappropriate",
+            "unhappy or discouraged",
+            "extremely lazy"
+          ],
+          "correctAnswer": "exciting and excellent"
+        }
+      ]
+    }
+  ]
+}

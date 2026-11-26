@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 39 (2021)",
+  "description": "Choose one answer per question. Episodes from 2021.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210222-meaning",
+          "title": "What does “GOAT” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the greatest of all time",
+            "a very poor memory",
+            "an issue that prevents agreement",
+            "a very good beginning"
+          ],
+          "correctAnswer": "the greatest of all time"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210215-meaning",
+          "title": "Which expression has this meaning? “a trip that combines work and a holiday”",
+          "isRequired": true,
+          "choices": [
+            "neck of the woods",
+            "workation",
+            "it's a small world",
+            "go-to"
+          ],
+          "correctAnswer": "workation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210823-context",
+          "title": "Which expression completes this example? “I was just thinking about my uncle when, ____, he rang.” Hint — an expression introducing a surprising discovery.",
+          "isRequired": true,
+          "choices": [
+            "scatterbrain",
+            "fib",
+            "lo and behold",
+            "GOAT"
+          ],
+          "correctAnswer": "lo and behold"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210208-meaning",
+          "title": "What does “moonshot” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "something presented as important that turns out to be insignificant",
+            "a determined expression that shows you are ready to compete",
+            "people whose paths briefly cross without much opportunity to connect",
+            "an extremely ambitious project with an uncertain chance of success"
+          ],
+          "correctAnswer": "an extremely ambitious project with an uncertain chance of success"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210816-context",
+          "title": "What does “bigwig” mean in this example? “A local bigwig has given her support for building a by-pass around the town.”",
+          "isRequired": true,
+          "choices": [
+            "an issue that prevents agreement",
+            "a break from using digital devices",
+            "a suffix meaning approximately or somewhat",
+            "a powerful or important person"
+          ],
+          "correctAnswer": "a powerful or important person"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210201-meaning",
+          "title": "What does “slap-bang” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "exactly or directly in a place",
+            "lying unused for a long time",
+            "coming very soon after something else",
+            "being cut off from other experiences or opinions"
+          ],
+          "correctAnswer": "exactly or directly in a place"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210125-meaning",
+          "title": "Which expression has this meaning? “posting about distress online to attract sympathy or attention”",
+          "isRequired": true,
+          "choices": [
+            "left on read",
+            "sadfishing",
+            "shout-out",
+            "barking up the wrong tree"
+          ],
+          "correctAnswer": "sadfishing"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210809-context",
+          "title": "What does “cringe” mean in this example? “When my uncle starts dancing – it's really cringe.”",
+          "isRequired": true,
+          "choices": [
+            "something that makes you feel second-hand embarrassment",
+            "a person who is forgetful or disorganised",
+            "a slang intensifier meaning very or completely",
+            "a basic mobile phone with few features"
+          ],
+          "correctAnswer": "something that makes you feel second-hand embarrassment"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210118-meaning",
+          "title": "What does “mic drop” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a course of action that can lead to increasingly serious consequences",
+            "people whose paths briefly cross without much opportunity to connect",
+            "a gesture or remark that ends a performance or argument decisively",
+            "the amount of plastic an individual or activity uses or discards"
+          ],
+          "correctAnswer": "a gesture or remark that ends a performance or argument decisively"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210111-meaning",
+          "title": "What does “tone deaf” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "react angrily like a child who can't get their way",
+            "insensitive to how other people feel about a situation",
+            "talk for too long without making a clear point",
+            "try to win someone's approval for your own benefit"
+          ],
+          "correctAnswer": "insensitive to how other people feel about a situation"
+        }
+      ]
+    }
+  ]
+}

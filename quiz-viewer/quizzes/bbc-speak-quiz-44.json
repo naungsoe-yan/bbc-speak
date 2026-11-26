@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 44 (2022)",
+  "description": "Choose one answer per question. Episodes from 2022.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220117-context",
+          "title": "What does “as sick as a parrot” mean in this example? “I was as sick as a parrot when I saw someone had scratched my new car!”",
+          "isRequired": true,
+          "choices": [
+            "absolutely not",
+            "very disappointed",
+            "extremely unlikely",
+            "exactly what is needed"
+          ],
+          "correctAnswer": "very disappointed"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220711-meaning",
+          "title": "Which expression has this meaning? “increase your commitment to a position or course of action”",
+          "isRequired": true,
+          "choices": [
+            "double down",
+            "dip your toe into",
+            "come full circle",
+            "take the rough with the smooth"
+          ],
+          "correctAnswer": "double down"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220704-meaning",
+          "title": "What does “game face” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a determined expression that shows you are ready to compete",
+            "a polite response when someone gives you an unexpected gift",
+            "a way to single out a particular feature or detail",
+            "the smallest group of people needed to keep something running"
+          ],
+          "correctAnswer": "a determined expression that shows you are ready to compete"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220110-context",
+          "title": "What does “eke out” mean in this example? “Our crops have failed this year so we can hardly eke out a living.”",
+          "isRequired": true,
+          "choices": [
+            "focus completely on what you need to do",
+            "close to discovering a useful idea or explanation",
+            "do something that creates difficulties for yourself later",
+            "stretch a limited supply so that it lasts"
+          ],
+          "correctAnswer": "stretch a limited supply so that it lasts"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220627-meaning",
+          "title": "What does “bitten by the bug” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "do what feels right for you",
+            "keep something secret or under control",
+            "become very enthusiastic about an activity",
+            "discuss work in a social setting"
+          ],
+          "correctAnswer": "become very enthusiastic about an activity"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220103-context",
+          "title": "Which expression completes this example? “Roger's in a really bad mood? ____ – I'll stay out of his way.” Hint — I understand and you don't need to explain further.",
+          "isRequired": true,
+          "choices": [
+            "it leaves a bad taste in your mouth",
+            "Say no more",
+            "no two ways about it",
+            "it happens to the best of us"
+          ],
+          "correctAnswer": "Say no more"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220620-meaning",
+          "title": "Which expression has this meaning? “I can't remember it at the moment”",
+          "isRequired": true,
+          "choices": [
+            "it comes with the territory",
+            "it leaves a bad taste in your mouth",
+            "it happens to the best of us",
+            "it escapes me"
+          ],
+          "correctAnswer": "it escapes me"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220613-meaning",
+          "title": "What does “onboarding” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "showing off what you have or what you can do",
+            "deliberately doing things that make you look cool or impressive",
+            "helping new people get started in a job or organisation",
+            "discovered in the act of doing something wrong"
+          ],
+          "correctAnswer": "helping new people get started in a job or organisation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-2201226-context",
+          "title": "Which expression completes this example? “The decision to change the focus of the project was a ____.” Hint — an improvement over the way things were before.",
+          "isRequired": true,
+          "choices": [
+            "the CEO of",
+            "workation",
+            "change for the better",
+            "flow state"
+          ],
+          "correctAnswer": "change for the better"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220606-meaning",
+          "title": "What does “thereby hangs a tale” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "it creates a lingering unpleasant feeling or impression",
+            "that's a much better idea or suggestion",
+            "it's excellent, particularly when said about music",
+            "there is a story behind that"
+          ],
+          "correctAnswer": "there is a story behind that"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 36 (2021)",
+  "description": "Choose one answer per question. Episodes from 2021.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210201-context",
+          "title": "What does “slap-bang” mean in this example? “He scored an amazing goal – the ball went slap-bang into the middle of the net!”",
+          "isRequired": true,
+          "choices": [
+            "definitely or very much so",
+            "exactly or directly in a place",
+            "annoyed or bitter, especially after a disappointment",
+            "staying temporarily in other people's homes"
+          ],
+          "correctAnswer": "exactly or directly in a place"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210628-meaning",
+          "title": "What does “yikes!” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an exclamation of shock or alarm",
+            "an article presented as a list",
+            "the hardest part of a job",
+            "a break from using digital devices"
+          ],
+          "correctAnswer": "an exclamation of shock or alarm"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210118-context",
+          "title": "What does “Mic drop” mean in this example? “This is undoubtedly the best game ever. Mic drop!”",
+          "isRequired": true,
+          "choices": [
+            "a problem in which each solution depends on something the problem prevents",
+            "a chance choice made in the hope that it turns out well",
+            "a gesture or remark that ends a performance or argument decisively",
+            "someone who is often present in a particular place or setting"
+          ],
+          "correctAnswer": "a gesture or remark that ends a performance or argument decisively"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210621-meaning",
+          "title": "Which expression has this meaning? “a reminder that you only live once”",
+          "isRequired": true,
+          "choices": [
+            "beige flag",
+            "hats off",
+            "YOLO",
+            "brain fade"
+          ],
+          "correctAnswer": "YOLO"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210614-meaning",
+          "title": "What does “vibe” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a situation in which climate change requires urgent action",
+            "a remark when an unexpected connection turns up",
+            "an event that makes you realise action is needed",
+            "the feeling or atmosphere of a person or place"
+          ],
+          "correctAnswer": "the feeling or atmosphere of a person or place"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-211227-context",
+          "title": "Which expression completes this example? “That's an impressive suit - you can ____ when you want to!” Hint — look smart after making an effort with your appearance.",
+          "isRequired": true,
+          "choices": [
+            "teething problems",
+            "scrub up well",
+            "not gonna lie",
+            "let the dust settle"
+          ],
+          "correctAnswer": "scrub up well"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210607-meaning",
+          "title": "What does “noob” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "something badly arranged or messed up",
+            "something that especially annoys you",
+            "an inexperienced person or beginner",
+            "something trivial or insignificant"
+          ],
+          "correctAnswer": "an inexperienced person or beginner"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210531-meaning",
+          "title": "Which expression has this meaning? “doing the everyday tasks and taking the responsibilities of an adult”",
+          "isRequired": true,
+          "choices": [
+            "adulting",
+            "slow TV",
+            "flexing",
+            "contact tracing"
+          ],
+          "correctAnswer": "adulting"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211220-context",
+          "title": "What does “you shouldn't have” mean in this example? “You've been so generous with your gift – you shouldn't have.”",
+          "isRequired": true,
+          "choices": [
+            "a determined expression that shows you are ready to compete",
+            "a polite response when someone gives you an unexpected gift",
+            "a highly demanding parent who pushes a child to succeed",
+            "the advantages of two different situations at the same time"
+          ],
+          "correctAnswer": "a polite response when someone gives you an unexpected gift"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210524-meaning",
+          "title": "What does “slay” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "leave in a hurry",
+            "do something very badly",
+            "do something exceptionally well",
+            "influence, power or status"
+          ],
+          "correctAnswer": "do something exceptionally well"
+        }
+      ]
+    }
+  ]
+}

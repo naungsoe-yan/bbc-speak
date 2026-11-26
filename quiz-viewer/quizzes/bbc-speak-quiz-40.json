@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 40 (2021–2022)",
+  "description": "Choose one answer per question. Episodes from 2021 and 2022.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210726-context",
+          "title": "What does “obvs” mean in this example? “Our football team is the best in the world – obvs!”",
+          "isRequired": true,
+          "choices": [
+            "telling lies",
+            "extremely lazy",
+            "extremely unlikely",
+            "obviously"
+          ],
+          "correctAnswer": "obviously"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210104-meaning",
+          "title": "Which expression has this meaning? “your best level of performance”",
+          "isRequired": true,
+          "choices": [
+            "small talk",
+            "jiggery-pokery",
+            "live for something",
+            "a-game"
+          ],
+          "correctAnswer": "a-game"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210712-context",
+          "title": "What does “savage” mean in this example? “The feedback on my homework was savage – I thought I had done a good job.”",
+          "isRequired": true,
+          "choices": [
+            "definitely or very much so",
+            "boldly harsh, blunt or cutting",
+            "shocked or very surprised",
+            "partly yes and partly no"
+          ],
+          "correctAnswer": "boldly harsh, blunt or cutting"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-2201226-meaning",
+          "title": "Which expression has this meaning? “an improvement over the way things were before”",
+          "isRequired": true,
+          "choices": [
+            "a blow",
+            "buzzkill",
+            "change for the better",
+            "it's a small world"
+          ],
+          "correctAnswer": "change for the better"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-2201219-meaning",
+          "title": "What does “the gift that keeps on giving” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "something presented as important that turns out to be insignificant",
+            "something that continues bringing benefits or amusement long after it starts",
+            "a polite interruption or a reaction to something surprising or rude",
+            "an extremely ambitious project with an uncertain chance of success"
+          ],
+          "correctAnswer": "something that continues bringing benefits or amusement long after it starts"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220620-context",
+          "title": "Which expression completes this example? “I went shopping for something, but ____ what I wanted to buy!” Hint — I can't remember it at the moment.",
+          "isRequired": true,
+          "choices": [
+            "it leaves a bad taste in your mouth",
+            "it happens to the best of us",
+            "it escapes me",
+            "it slaps!"
+          ],
+          "correctAnswer": "it escapes me"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-2201212-meaning",
+          "title": "What does “quiet quitting” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "do what your job requires without taking on extra work",
+            "become easy from this point onward, or get steadily worse",
+            "do something for the experience or the story it will make",
+            "while something is happening, with little or no advance preparation"
+          ],
+          "correctAnswer": "do what your job requires without taking on extra work"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-2201205-meaning",
+          "title": "Which expression has this meaning? “keep going through a difficult situation”",
+          "isRequired": true,
+          "choices": [
+            "off the scale",
+            "hang in there",
+            "that's on you",
+            "friends in high places"
+          ],
+          "correctAnswer": "hang in there"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220606-context",
+          "title": "What does “thereby hangs a tale” mean in this example? “I won that medal for bravery – and thereby hangs a tale.”",
+          "isRequired": true,
+          "choices": [
+            "there is a story behind that",
+            "it is very easy to do",
+            "this was excellent and needs no changes",
+            "it suggests a particular atmosphere or style"
+          ],
+          "correctAnswer": "there is a story behind that"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221128-meaning",
+          "title": "What does “bite your tongue” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "discuss work in a social setting",
+            "stop yourself from saying something",
+            "desperate for attention or approval",
+            "without any objections or excuses"
+          ],
+          "correctAnswer": "stop yourself from saying something"
+        }
+      ]
+    }
+  ]
+}

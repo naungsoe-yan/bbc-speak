@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 22 (2019)",
+  "description": "Choose one answer per question. Episodes from 2019.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190304-meaning",
+          "title": "What does “hard-nosed” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "tough and practical",
+            "invent or devise a plan",
+            "mistaken or inaccurate",
+            "sulky or bad-tempered"
+          ],
+          "correctAnswer": "tough and practical"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190225-meaning",
+          "title": "What does “have a soft spot” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "feel particular affection for someone or something",
+            "be unsure what to say or do",
+            "that is your responsibility or your fault",
+            "take a casual interest in an activity"
+          ],
+          "correctAnswer": "feel particular affection for someone or something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190916-context",
+          "title": "Which expression completes this example? “I used the air conditioning non-stop all summer. My ____ must be huge.” Hint — the amount of greenhouse-gas emissions linked to an activity.",
+          "isRequired": true,
+          "choices": [
+            "carbon footprint",
+            "a bit of a stretch",
+            "climate emergency",
+            "workation"
+          ],
+          "correctAnswer": "carbon footprint"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190218-meaning",
+          "title": "Which expression has this meaning? “make more fuss about something than it deserves”",
+          "isRequired": true,
+          "choices": [
+            "talk through your hat",
+            "make a song and dance about something",
+            "make a pig's ear of something",
+            "rub it in"
+          ],
+          "correctAnswer": "make a song and dance about something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190211-meaning",
+          "title": "What does “giant killer” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the same unpleasant treatment you have given others",
+            "an expression of pleasure when something has gone well",
+            "a remark when an unexpected connection turns up",
+            "a competitor who defeats a much stronger opponent"
+          ],
+          "correctAnswer": "a competitor who defeats a much stronger opponent"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-190909-context",
+          "title": "What does “cough up” mean in this example? “My last trip to the library was expensive. I had to cough up for the fines for all the books I returned late. Whoops.”",
+          "isRequired": true,
+          "choices": [
+            "hand over money reluctantly",
+            "be careful to behave politely",
+            "respond sharply to criticism",
+            "room for adjustments or negotiation"
+          ],
+          "correctAnswer": "hand over money reluctantly"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190204-meaning",
+          "title": "What does “a shock to the system” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "everyone is needed to help",
+            "the contrasting aspect of a situation",
+            "an inexperienced person or beginner",
+            "an unexpectedly upsetting or unsettling experience"
+          ],
+          "correctAnswer": "an unexpectedly upsetting or unsettling experience"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190128-meaning",
+          "title": "Which expression has this meaning? “from one place or person to another, often without success”",
+          "isRequired": true,
+          "choices": [
+            "gatekeep",
+            "blow the cobwebs away",
+            "from pillar to post",
+            "try it on"
+          ],
+          "correctAnswer": "from pillar to post"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190902-context",
+          "title": "What does “brain fade” mean in this example? “I'm sure I did terribly in the exam. I had a major brain fade.”",
+          "isRequired": true,
+          "choices": [
+            "a boast disguised as modesty or a complaint",
+            "a stressful cycle of competition and work",
+            "something that makes you feel second-hand embarrassment",
+            "a momentary inability to think or remember"
+          ],
+          "correctAnswer": "a momentary inability to think or remember"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-190121-meaning",
+          "title": "What does “small talk” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "persuade someone who is reluctant",
+            "disappear suddenly without a trace",
+            "light conversation about everyday subjects",
+            "do what feels right for you"
+          ],
+          "correctAnswer": "light conversation about everyday subjects"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 70 (2025)",
+  "description": "Choose one answer per question. Episodes from 2025.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-250609-meaning",
+          "title": "What does “all you like” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "as much as you want, without changing the outcome",
+            "keep reminding someone of an embarrassing or upsetting fact",
+            "decide not to do something, or stop doing it",
+            "to be honest about what I'm about to say"
+          ],
+          "correctAnswer": "as much as you want, without changing the outcome"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250602-meaning",
+          "title": "Which expression has this meaning? “all day and all night”",
+          "isRequired": true,
+          "choices": [
+            "make a pig's ear of something",
+            "throw in the towel",
+            "around the clock",
+            "happy-go-lucky"
+          ],
+          "correctAnswer": "around the clock"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-251215-context",
+          "title": "What does “moment of truth” mean in this example? “It's the moment of truth. This penalty shot will decide who will win the football match.”",
+          "isRequired": true,
+          "choices": [
+            "a competitor who defeats a much stronger opponent",
+            "the point when the real outcome becomes clear",
+            "an unpleasant thing that is nevertheless needed",
+            "a situation in which climate change requires urgent action"
+          ],
+          "correctAnswer": "the point when the real outcome becomes clear"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250526-meaning",
+          "title": "What does “have in your locker” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "have a skill or resource available to use",
+            "focus completely on what you need to do",
+            "mock someone sharply, often in a humorous way",
+            "make more fuss about something than it deserves"
+          ],
+          "correctAnswer": "have a skill or resource available to use"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250519-meaning",
+          "title": "What does “come full circle” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "decide not to act on a mistake or offence",
+            "buy or take something quickly before others get it",
+            "return to a point similar to where things began",
+            "that unpleasant outcome should help you learn a lesson"
+          ],
+          "correctAnswer": "return to a point similar to where things began"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-251201-context",
+          "title": "What does “duck out” mean in this example? “Ah, this is a bit boring. Let's duck out.”",
+          "isRequired": true,
+          "choices": [
+            "clumsy or lacking skill and care",
+            "keep something secret or under control",
+            "indecisive or lacking a firm opinion",
+            "leave quickly or avoid an obligation"
+          ],
+          "correctAnswer": "leave quickly or avoid an obligation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250512-meaning",
+          "title": "Which expression has this meaning? “irritate someone”",
+          "isRequired": true,
+          "choices": [
+            "grind someone's gears",
+            "jog your memory",
+            "my bad",
+            "all that jazz"
+          ],
+          "correctAnswer": "grind someone's gears"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-251124-context",
+          "title": "What does “off base” mean in this example? “The critics said the film was rubbish, but I think they're completely off base. I loved it.”",
+          "isRequired": true,
+          "choices": [
+            "trick someone playfully",
+            "provoke disagreement or trouble",
+            "mistaken or inaccurate",
+            "of excellent quality"
+          ],
+          "correctAnswer": "mistaken or inaccurate"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250505-meaning",
+          "title": "What does “feel seen” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "feel noticed and understood",
+            "provoke disagreement or trouble",
+            "leave in a hurry",
+            "high and low points"
+          ],
+          "correctAnswer": "feel noticed and understood"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-250428-meaning",
+          "title": "What does “it's giving” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "it suggests a particular atmosphere or style",
+            "this was excellent and needs no changes",
+            "there is no doubt or alternative interpretation",
+            "this is your only chance to act"
+          ],
+          "correctAnswer": "it suggests a particular atmosphere or style"
+        }
+      ]
+    }
+  ]
+}

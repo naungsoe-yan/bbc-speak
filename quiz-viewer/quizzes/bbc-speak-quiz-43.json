@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 43 (2022)",
+  "description": "Choose one answer per question. Episodes from 2022.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220829-meaning",
+          "title": "What does “bug someone” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "nearby or around",
+            "annoy someone",
+            "hurry up",
+            "perform extremely well"
+          ],
+          "correctAnswer": "annoy someone"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220822-meaning",
+          "title": "Which expression has this meaning? “without planning or order”",
+          "isRequired": true,
+          "choices": [
+            "jog your memory",
+            "on the table",
+            "willy-nilly",
+            "ate"
+          ],
+          "correctAnswer": "willy-nilly"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220228-context",
+          "title": "What does “all at sea” mean in this example? “I'm all at sea with this new rota – I'm not sure what I am doing today.”",
+          "isRequired": true,
+          "choices": [
+            "confused and unsure what to do",
+            "in a comfortable or favourable position",
+            "coming very soon after something else",
+            "much less good than something else"
+          ],
+          "correctAnswer": "confused and unsure what to do"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220815-meaning",
+          "title": "What does “gnarly” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "strictly following the rules",
+            "disorganised or scattered everywhere",
+            "very unpleasant or disgusting",
+            "uninformed about what is happening"
+          ],
+          "correctAnswer": "very unpleasant or disgusting"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220808-meaning",
+          "title": "What does “smash it” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "respond sharply to criticism",
+            "do extremely well",
+            "exaggerate praise or emotion",
+            "drawn irresistibly towards something"
+          ],
+          "correctAnswer": "do extremely well"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220221-context",
+          "title": "What does “don't mind me” mean in this example? “I've just got to fix this light, so don't mind me.”",
+          "isRequired": true,
+          "choices": [
+            "persuade someone to help or join in",
+            "please carry on without worrying about me",
+            "admit that something you said was wrong",
+            "organise yourself and start behaving more effectively"
+          ],
+          "correctAnswer": "please carry on without worrying about me"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220801-meaning",
+          "title": "Which expression has this meaning? “something very easy to do”",
+          "isRequired": true,
+          "choices": [
+            "a doddle",
+            "a fresh start",
+            "a shock to the system",
+            "a sting in the tail"
+          ],
+          "correctAnswer": "a doddle"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220131-context",
+          "title": "What does “cool cat” mean in this example? “Jethro is such a cool cat! He always dresses in the latest fashion.”",
+          "isRequired": true,
+          "choices": [
+            "someone stylish, confident or admirable",
+            "someone regarded as overly sensitive",
+            "a fussy or old-fashioned person",
+            "everyone is needed to help"
+          ],
+          "correctAnswer": "someone stylish, confident or admirable"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220725-meaning",
+          "title": "What does “it's now or never” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "I don't believe that explanation",
+            "I understand and you don't need to explain further",
+            "it's excellent, particularly when said about music",
+            "this is your only chance to act"
+          ],
+          "correctAnswer": "this is your only chance to act"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220718-meaning",
+          "title": "What does “happy days” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an expression of pleasure when something has gone well",
+            "a disappointing or boring time, or a dull person",
+            "a sceptical reaction to assurances someone may not keep",
+            "the amount of greenhouse-gas emissions linked to an activity"
+          ],
+          "correctAnswer": "an expression of pleasure when something has gone well"
+        }
+      ]
+    }
+  ]
+}

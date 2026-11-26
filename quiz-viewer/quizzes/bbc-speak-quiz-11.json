@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 11 (2018)",
+  "description": "Choose one answer per question. Episodes from 2018.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180108-context",
+          "title": "What does “do a runner” mean in this example? “When they started to blame me for the mistake, I felt it best to do a runner and keep out of the way.”",
+          "isRequired": true,
+          "choices": [
+            "take on a role previously held by someone else",
+            "leave quickly, often to avoid paying or being caught",
+            "support or imagine two people as a romantic couple",
+            "neither too much nor too little, but just right"
+          ],
+          "correctAnswer": "leave quickly, often to avoid paying or being caught"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180702-meaning",
+          "title": "Which expression has this meaning? “my mistake”",
+          "isRequired": true,
+          "choices": [
+            "step on it",
+            "my bad",
+            "off base",
+            "smash it"
+          ],
+          "correctAnswer": "my bad"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180625-meaning",
+          "title": "What does “have a good nose for something” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "admit that something you said was wrong",
+            "please carry on without worrying about me",
+            "different people are entitled to different preferences",
+            "be good at detecting or finding something"
+          ],
+          "correctAnswer": "be good at detecting or finding something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180101-context",
+          "title": "What does “a thing” mean in this example? “Using funny GIFs in your message is such a thing.”",
+          "isRequired": true,
+          "choices": [
+            "a person paid for doing very small tasks",
+            "something that exists or has become a trend",
+            "an improvement over the way things were before",
+            "someone who walks distracted by a smartphone"
+          ],
+          "correctAnswer": "something that exists or has become a trend"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180618-meaning",
+          "title": "What does “friends in high places” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "influential people who can help you",
+            "give away reusable things for free",
+            "discuss work in a social setting",
+            "keep going through a difficult situation"
+          ],
+          "correctAnswer": "influential people who can help you"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-180611-meaning",
+          "title": "Which expression has this meaning? “a problem in which each solution depends on something the problem prevents”",
+          "isRequired": true,
+          "choices": [
+            "catch-22",
+            "facepalm moment",
+            "a bright spark",
+            "stomping ground"
+          ],
+          "correctAnswer": "catch-22"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181231-context",
+          "title": "What does “fireworks” mean in this example? “The fireworks started when I told her what I really thought about her boyfriend!”",
+          "isRequired": true,
+          "choices": [
+            "the pressure is on",
+            "people who follow others unthinkingly",
+            "an angry or dramatic disagreement",
+            "an inexperienced person or beginner"
+          ],
+          "correctAnswer": "an angry or dramatic disagreement"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180604-meaning",
+          "title": "What does “let the dust settle” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "wait for a disturbance or dispute to calm down",
+            "insensitive to how other people feel about a situation",
+            "try to get away with something unreasonable or dishonest",
+            "that unpleasant outcome should help you learn a lesson"
+          ],
+          "correctAnswer": "wait for a disturbance or dispute to calm down"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-181210-context",
+          "title": "Which expression completes this example? “My phone broke the day I went on holiday which forced me to have a ____. I felt so relaxed.” Hint — a break from using digital devices.",
+          "isRequired": true,
+          "choices": [
+            "whizz-kid",
+            "fuddy-duddy",
+            "beige flag",
+            "digital detox"
+          ],
+          "correctAnswer": "digital detox"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-180528-meaning",
+          "title": "What does “nothing to shout about” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "nothing especially good or impressive",
+            "a very talented young person",
+            "an inexperienced person or beginner",
+            "an additional skill or ability"
+          ],
+          "correctAnswer": "nothing especially good or impressive"
+        }
+      ]
+    }
+  ]
+}

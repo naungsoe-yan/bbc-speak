@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 52 (2023)",
+  "description": "Choose one answer per question. Episodes from 2023.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-230130-context",
+          "title": "What does “jog your memory” mean in this example? “Let me jog your memory about what special day it is today – it's our wedding anniversary!”",
+          "isRequired": true,
+          "choices": [
+            "regret after making a purchase",
+            "help you remember something",
+            "awkward, unfashionable dance moves",
+            "without planning or order"
+          ],
+          "correctAnswer": "help you remember something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230724-meaning",
+          "title": "What does “kiss something goodbye” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "try something on a small scale for the first time",
+            "accept that you will lose something or cannot have it",
+            "while something is happening, with little or no advance preparation",
+            "become easy from this point onward, or get steadily worse"
+          ],
+          "correctAnswer": "accept that you will lose something or cannot have it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230717-meaning",
+          "title": "What does “productivity theatre” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "get by without a clear plan or much progress",
+            "activity designed to create the appearance of being productive",
+            "decide not to act on a mistake or offence",
+            "wait for a disturbance or dispute to calm down"
+          ],
+          "correctAnswer": "activity designed to create the appearance of being productive"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230123-context",
+          "title": "What does “a flying start” mean in this example? “Your son has made a flying start in the class. He's a brilliant student.”",
+          "isRequired": true,
+          "choices": [
+            "people who follow others unthinkingly",
+            "an additional skill or ability",
+            "the pressure is on",
+            "a very good beginning"
+          ],
+          "correctAnswer": "a very good beginning"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230710-meaning",
+          "title": "Which expression has this meaning? “something that especially annoys you”",
+          "isRequired": true,
+          "choices": [
+            "bigwig",
+            "fireworks",
+            "pet hate",
+            "cool cat"
+          ],
+          "correctAnswer": "pet hate"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-230703-meaning",
+          "title": "What does “on the table” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "available for consideration or discussion",
+            "criticise someone, or try doing something",
+            "look at something especially pleasing",
+            "wait patiently for an opportunity"
+          ],
+          "correctAnswer": "available for consideration or discussion"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230109-context",
+          "title": "What does “call it a day” mean in this example? “Can we call it a day? We've been training since this morning, I'm exhausted.”",
+          "isRequired": true,
+          "choices": [
+            "decide to stop an activity for now",
+            "so quietly that others can barely hear",
+            "interpersonal abilities such as communication and teamwork",
+            "make someone feel strong sympathy or affection"
+          ],
+          "correctAnswer": "decide to stop an activity for now"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230626-meaning",
+          "title": "What does “jump through hoops” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "meet a series of difficult or inconvenient requirements",
+            "causes a strong feeling of disgust or discomfort",
+            "irritation or restlessness caused by being stuck indoors",
+            "select only the most favourable or useful items"
+          ],
+          "correctAnswer": "meet a series of difficult or inconvenient requirements"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230619-context",
+          "title": "Which expression completes this example? “My friend missed his train because he overslept. ____.” Hint — even capable people make mistakes or have bad luck.",
+          "isRequired": true,
+          "choices": [
+            "it beats me",
+            "it comes with the territory",
+            "it escapes me",
+            "It happens to the best of us"
+          ],
+          "correctAnswer": "It happens to the best of us"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230612-meaning",
+          "title": "Which expression has this meaning? “a confident remark that may soon turn out to be wrong”",
+          "isRequired": true,
+          "choices": [
+            "famous last words",
+            "it's the thought that counts",
+            "non-starter",
+            "clever clogs"
+          ],
+          "correctAnswer": "famous last words"
+        }
+      ]
+    }
+  ]
+}

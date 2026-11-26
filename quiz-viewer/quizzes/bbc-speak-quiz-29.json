@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 29 (2020)",
+  "description": "Choose one answer per question. Episodes from 2020.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-201207-context",
+          "title": "Which expression completes this example? “I downloaded an app to help me with ____.” Hint — identifying people who may have been exposed to an infection.",
+          "isRequired": true,
+          "choices": [
+            "contact tracing",
+            "shout-out",
+            "up to my eyes in",
+            "-coded"
+          ],
+          "correctAnswer": "contact tracing"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200504-meaning",
+          "title": "What does “live for something” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "be extremely enthusiastic about something",
+            "sit around with nothing to do",
+            "wait patiently for an opportunity",
+            "cheerful and free from worry"
+          ],
+          "correctAnswer": "be extremely enthusiastic about something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200427-meaning",
+          "title": "What does “cabin fever” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "adapt to what happens instead of resisting it",
+            "try doing something, or criticise or attack someone",
+            "irritation or restlessness caused by being stuck indoors",
+            "take or enjoy as much as you want"
+          ],
+          "correctAnswer": "irritation or restlessness caused by being stuck indoors"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201123-context",
+          "title": "What does “sharenting” mean in this example? “He needs to stop sharenting – I see so many photos of his daughter.”",
+          "isRequired": true,
+          "choices": [
+            "share news so that everyone hears it",
+            "parents sharing details about their children online",
+            "persist until a difficult period is over",
+            "content meant to motivate people to exercise"
+          ],
+          "correctAnswer": "parents sharing details about their children online"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200420-meaning",
+          "title": "Which expression has this meaning? “talk about a subject for too long”",
+          "isRequired": true,
+          "choices": [
+            "bang on about something",
+            "light up like a Christmas tree",
+            "let loose",
+            "tug at the heartstrings"
+          ],
+          "correctAnswer": "bang on about something"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-201116-context",
+          "title": "Which expression completes this example? “The shop has starting using paper bags to reduce its ____.” Hint — the amount of plastic an individual or activity uses or discards.",
+          "isRequired": true,
+          "choices": [
+            "a bright spark",
+            "skeleton crew",
+            "plastic footprint",
+            "a regular fixture"
+          ],
+          "correctAnswer": "plastic footprint"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200413-meaning",
+          "title": "What does “fire” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "nearby or around",
+            "excellent or exciting",
+            "hard physical effort",
+            "angry or embarrassed"
+          ],
+          "correctAnswer": "excellent or exciting"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200406-meaning",
+          "title": "What does “running on fumes” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "pursuing the wrong explanation or course of action",
+            "publicly rejected or boycotted for something deemed unacceptable",
+            "having your message read without receiving a reply",
+            "continuing with almost no energy or resources left"
+          ],
+          "correctAnswer": "continuing with almost no energy or resources left"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-201102-context",
+          "title": "What does “listicle” mean in this example? “Don't read that listicle. It's just clickbait!”",
+          "isRequired": true,
+          "choices": [
+            "an article presented as a list",
+            "an unpleasant surprise at the end",
+            "the hardest part of a job",
+            "something badly arranged or messed up"
+          ],
+          "correctAnswer": "an article presented as a list"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200330-meaning",
+          "title": "Which expression has this meaning? “having your message read without receiving a reply”",
+          "isRequired": true,
+          "choices": [
+            "up to my eyes in",
+            "-coded",
+            "mental gymnastics",
+            "left on read"
+          ],
+          "correctAnswer": "left on read"
+        }
+      ]
+    }
+  ]
+}

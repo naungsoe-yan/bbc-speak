@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 61 (2024)",
+  "description": "Choose one answer per question. Episodes from 2024.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-240701-meaning",
+          "title": "What does “second nature” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "someone who expresses strong dislike or hostility",
+            "something so familiar that it feels automatic",
+            "the decisive period when action is needed",
+            "a suffix naming a style or aesthetic"
+          ],
+          "correctAnswer": "something so familiar that it feels automatic"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240102-context",
+          "title": "What does “bring to the party” mean in this example? “You have the qualifications for the job, but what other skills can you bring to the party?”",
+          "isRequired": true,
+          "choices": [
+            "without planning or order",
+            "experience a difficult period",
+            "influence, power or status",
+            "offer a useful contribution"
+          ],
+          "correctAnswer": "offer a useful contribution"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240624-meaning",
+          "title": "Which expression has this meaning? “make a bold decision to do something you have hesitated about”",
+          "isRequired": true,
+          "choices": [
+            "take something to heart",
+            "take the rough with the smooth",
+            "take it as a given",
+            "take the plunge"
+          ],
+          "correctAnswer": "take the plunge"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240617-meaning",
+          "title": "What does “peaks and troughs” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "achieve the needed result",
+            "ordinary and lacking excitement",
+            "leave in a hurry",
+            "high and low points"
+          ],
+          "correctAnswer": "high and low points"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241223-context",
+          "title": "What does “you can't go wrong with” mean in this example? “Everyone loves Italian food. I just think you can't go wrong with pasta or pizza.”",
+          "isRequired": true,
+          "choices": [
+            "this is a reliably good choice",
+            "it creates a lingering unpleasant feeling or impression",
+            "it suggests a particular atmosphere or style",
+            "it is very easy to do"
+          ],
+          "correctAnswer": "this is a reliably good choice"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-240610-meaning",
+          "title": "What does “heavy lifting” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an expression introducing a surprising discovery",
+            "something badly arranged or messed up",
+            "everyone is needed to help",
+            "the hardest part of a job"
+          ],
+          "correctAnswer": "the hardest part of a job"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241216-context",
+          "title": "What does “the flip side” mean in this example? “I went to a new beach the other day. It was absolutely beautiful. But on the flip side, it was also really crowded.”",
+          "isRequired": true,
+          "choices": [
+            "an unexpectedly upsetting or unsettling experience",
+            "someone stylish, confident or admirable",
+            "the contrasting aspect of a situation",
+            "something with both good and bad parts"
+          ],
+          "correctAnswer": "the contrasting aspect of a situation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240603-meaning",
+          "title": "Which expression has this meaning? “provoke disagreement or trouble”",
+          "isRequired": true,
+          "choices": [
+            "twist someone's arm",
+            "jog your memory",
+            "cook up an idea",
+            "stir the pot"
+          ],
+          "correctAnswer": "stir the pot"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240527-meaning",
+          "title": "What does “wishy-washy” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "indecisive or lacking a firm opinion",
+            "do what feels right for you",
+            "become very enthusiastic about an activity",
+            "easy to consume in short pieces"
+          ],
+          "correctAnswer": "indecisive or lacking a firm opinion"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241202-context",
+          "title": "What does “give it some welly” mean in this example? “You're going to have to hit the ball harder than that. Come on, give it some welly!”",
+          "isRequired": true,
+          "choices": [
+            "increase your commitment to a position or course of action",
+            "put more effort or force into what you are doing",
+            "learn by experiencing the unpleasant consequences of a mistake",
+            "accept that you will lose something or cannot have it"
+          ],
+          "correctAnswer": "put more effort or force into what you are doing"
+        }
+      ]
+    }
+  ]
+}

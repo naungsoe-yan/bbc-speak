@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 32 (2021)",
+  "description": "Choose one answer per question. Episodes from 2021.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-211227-meaning",
+          "title": "Which expression has this meaning? “look smart after making an effort with your appearance”",
+          "isRequired": true,
+          "choices": [
+            "scrub up well",
+            "muddle along",
+            "throw ideas at the wall",
+            "run for the hills"
+          ],
+          "correctAnswer": "scrub up well"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211220-meaning",
+          "title": "What does “you shouldn't have” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the amount of plastic an individual or activity uses or discards",
+            "a polite response when someone gives you an unexpected gift",
+            "an environment where people hear only views like their own",
+            "the essential aim or most important thing in a situation"
+          ],
+          "correctAnswer": "a polite response when someone gives you an unexpected gift"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210705-context",
+          "title": "What does “lit” mean in this example? “John's new car is lit! It's so amazing!”",
+          "isRequired": true,
+          "choices": [
+            "absolutely not",
+            "exciting and excellent",
+            "exactly what is needed",
+            "very unlikely to happen"
+          ],
+          "correctAnswer": "exciting and excellent"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211213-meaning",
+          "title": "What does “not looking too clever” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "deliberately delay progress on something",
+            "slightly annoyed or offended",
+            "exactly or directly in a place",
+            "looking or feeling unwell"
+          ],
+          "correctAnswer": "looking or feeling unwell"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211206-meaning",
+          "title": "Which expression has this meaning? “be concerned by what you have heard”",
+          "isRequired": true,
+          "choices": [
+            "not like the sound of something",
+            "not see hide nor hair",
+            "try one's patience",
+            "take one for the team"
+          ],
+          "correctAnswer": "not like the sound of something"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210628-context",
+          "title": "What does “Yikes” mean in this example? “I've got a football match tomorrow, and I haven't done any training. Yikes!”",
+          "isRequired": true,
+          "choices": [
+            "something that makes you feel second-hand embarrassment",
+            "an exclamation of shock or alarm",
+            "an expression of admiration or congratulations",
+            "the contrasting aspect of a situation"
+          ],
+          "correctAnswer": "an exclamation of shock or alarm"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211129-meaning",
+          "title": "What does “I'll give you that” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "it won't be believed or accepted",
+            "there is a story behind that",
+            "I admit you are right about that point",
+            "that's a much better idea or suggestion"
+          ],
+          "correctAnswer": "I admit you are right about that point"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211122-meaning",
+          "title": "What does “another string to your bow” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "everyone is needed to help",
+            "an additional skill or ability",
+            "something very easy to do",
+            "a chance to begin again"
+          ],
+          "correctAnswer": "an additional skill or ability"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210621-context",
+          "title": "What does “YOLO” mean in this example? “I decided to buy that new car! I know it's expensive, but YOLO!”",
+          "isRequired": true,
+          "choices": [
+            "a momentary inability to think or remember",
+            "something with both good and bad parts",
+            "a strong, often controversial opinion expressed quickly",
+            "a reminder that you only live once"
+          ],
+          "correctAnswer": "a reminder that you only live once"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-211115-meaning",
+          "title": "Which expression has this meaning? “respond sharply to criticism”",
+          "isRequired": true,
+          "choices": [
+            "make a pig's ear of something",
+            "clap back",
+            "jog your memory",
+            "peaks and troughs"
+          ],
+          "correctAnswer": "clap back"
+        }
+      ]
+    }
+  ]
+}

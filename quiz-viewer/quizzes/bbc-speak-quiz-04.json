@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 04 (2017)",
+  "description": "Choose one answer per question. Episodes from 2017.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-170829-meaning",
+          "title": "Which expression has this meaning? “dishonest tricks or suspicious behaviour”",
+          "isRequired": true,
+          "choices": [
+            "bide your time",
+            "jiggery-pokery",
+            "take the wheel",
+            "oomph"
+          ],
+          "correctAnswer": "jiggery-pokery"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170530-context",
+          "title": "What does “long” mean in this example? “I can't believe you're cleaning the whole house. That's long, bro. Come out and enjoy the sun.”",
+          "isRequired": true,
+          "choices": [
+            "aware of a secret or participating in a plan",
+            "be ignored or fail to get a response",
+            "tedious or more trouble than it is worth",
+            "no longer willing to put up with something"
+          ],
+          "correctAnswer": "tedious or more trouble than it is worth"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170822-meaning",
+          "title": "What does “left, right, and centre” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "everywhere or in large numbers",
+            "give up and admit defeat",
+            "your best level of performance",
+            "take control of a situation"
+          ],
+          "correctAnswer": "everywhere or in large numbers"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170815-meaning",
+          "title": "What does “donkey's years” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the pressure is on",
+            "a fussy or old-fashioned person",
+            "something worth thinking about",
+            "a very long time"
+          ],
+          "correctAnswer": "a very long time"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170516-context",
+          "title": "What does “all over the shop” mean in this example? “Where were you? We looked all over the shop for you.”",
+          "isRequired": true,
+          "choices": [
+            "slightly annoyed or offended",
+            "in many different places",
+            "strictly following the rules",
+            "exactly what is needed"
+          ],
+          "correctAnswer": "in many different places"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-170808-meaning",
+          "title": "Which expression has this meaning? “call me on the phone”",
+          "isRequired": true,
+          "choices": [
+            "thirsty",
+            "wiggle room",
+            "give us a bell",
+            "have a go"
+          ],
+          "correctAnswer": "give us a bell"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170425-context",
+          "title": "What does “jack-of-all-trades” mean in this example? “If you need any work doing to your house, get my Dad round – he's a jack-of-all-trades!”",
+          "isRequired": true,
+          "choices": [
+            "something you can still do easily after a long break",
+            "an environment where people hear only views like their own",
+            "a person who can do many different kinds of work",
+            "people whose paths briefly cross without much opportunity to connect"
+          ],
+          "correctAnswer": "a person who can do many different kinds of work"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170801-meaning",
+          "title": "What does “echo chamber” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an environment where people hear only views like their own",
+            "a situation in which climate change requires urgent action",
+            "the advantages of two different situations at the same time",
+            "someone who is often present in a particular place or setting"
+          ],
+          "correctAnswer": "an environment where people hear only views like their own"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171120-context",
+          "title": "Which expression completes this example? “We're planning ____ for Dad's 70th birthday, I hope you can come.” Hint — a lively party.",
+          "isRequired": true,
+          "choices": [
+            "a shock to the system",
+            "a memory like a sieve",
+            "a flying start",
+            "a knees-up"
+          ],
+          "correctAnswer": "a knees-up"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170725-meaning",
+          "title": "What does “snowflake” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "someone regarded as overly sensitive",
+            "an angry or dramatic disagreement",
+            "everyone is needed to help",
+            "something very easy to do"
+          ],
+          "correctAnswer": "someone regarded as overly sensitive"
+        }
+      ]
+    }
+  ]
+}

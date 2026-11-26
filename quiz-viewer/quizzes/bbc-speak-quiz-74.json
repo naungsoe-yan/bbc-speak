@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 74 (2026)",
+  "description": "Choose one answer per question. Episodes from 2026.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-260601-context",
+          "title": "What does “like a moth to a flame” mean in this example? “I know that motorbike racing is dangerous, but I'm like a moth to a flame. I just have to do it.”",
+          "isRequired": true,
+          "choices": [
+            "be extremely enthusiastic about something",
+            "without preparation or rehearsal",
+            "be careful to behave politely",
+            "drawn irresistibly towards something"
+          ],
+          "correctAnswer": "drawn irresistibly towards something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-261026-meaning",
+          "title": "What does “in the same breath” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "make a fresh start by changing a bad habit or behaviour",
+            "notice how people feel and adapt your behaviour to the situation",
+            "increase your commitment to a position or course of action",
+            "almost at the same time, often when making a contradictory statement"
+          ],
+          "correctAnswer": "almost at the same time, often when making a contradictory statement"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-261019-meaning",
+          "title": "What does “leave to one's own devices” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "make a lot of money with apparent ease",
+            "have no evidence or justification for your position",
+            "allow someone to do things independently without supervision",
+            "tell someone extensive details about your personal history"
+          ],
+          "correctAnswer": "allow someone to do things independently without supervision"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260518-context",
+          "title": "Which expression completes this example? “I'm trying to learn Chinese at the moment, and I thought it'd be easier but it's really not. I think I'm ____.” Hint — in a situation that is too difficult to handle.",
+          "isRequired": true,
+          "choices": [
+            "lowkey",
+            "in my travel era",
+            "in a tizzy",
+            "in over my head"
+          ],
+          "correctAnswer": "in over my head"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-261012-meaning",
+          "title": "Which expression has this meaning? “test how much annoyance someone can tolerate”",
+          "isRequired": true,
+          "choices": [
+            "not like the sound of something",
+            "try one's patience",
+            "light up like a Christmas tree",
+            "try it on"
+          ],
+          "correctAnswer": "try one's patience"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-260511-context",
+          "title": "What does “a hunch” mean in this example? “Hmm, this is a very difficult quiz question. I don't really know what the answer is, but I've got a hunch.”",
+          "isRequired": true,
+          "choices": [
+            "a particular neighbourhood or part of the country",
+            "the situation is becoming more complicated or intriguing",
+            "a feeling something is true without clear proof",
+            "a competitor who defeats a much stronger opponent"
+          ],
+          "correctAnswer": "a feeling something is true without clear proof"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-261005-meaning",
+          "title": "What does “sack something off” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "try to get away with something unreasonable or dishonest",
+            "communicate in a way someone understands or relates to",
+            "decide not to do something, or stop doing it",
+            "more difficult to do than it is to suggest"
+          ],
+          "correctAnswer": "decide not to do something, or stop doing it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260928-meaning",
+          "title": "What does “in a tizzy” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "underestimate your own ability or value",
+            "in an agitated and confused state",
+            "perfectly styled or looking just right",
+            "much less good than something else"
+          ],
+          "correctAnswer": "in an agitated and confused state"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260420-context",
+          "title": "What does “can't see the wood for the trees” mean in this example? “I've been working on this project for so long, I can't see the wood for the trees at this point – I've forgotten why we're doing it in the first place. I think I need to get an outside perspective.”",
+          "isRequired": true,
+          "choices": [
+            "claim the right to have or do something before anyone else",
+            "two people with essentially the same traits but different outward styles",
+            "do something for the experience or the story it will make",
+            "be so focused on details that you miss the overall situation"
+          ],
+          "correctAnswer": "be so focused on details that you miss the overall situation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260921-meaning",
+          "title": "Which expression has this meaning? “two people with essentially the same traits but different outward styles”",
+          "isRequired": true,
+          "choices": [
+            "take the plunge",
+            "same person, different font",
+            "kick the can down the road",
+            "double down"
+          ],
+          "correctAnswer": "same person, different font"
+        }
+      ]
+    }
+  ]
+}

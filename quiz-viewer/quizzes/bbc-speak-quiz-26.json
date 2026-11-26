@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 26 (2020)",
+  "description": "Choose one answer per question. Episodes from 2020.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200914-meaning",
+          "title": "Which expression has this meaning? “desperate for attention or approval”",
+          "isRequired": true,
+          "choices": [
+            "fight tooth and nail",
+            "thirsty",
+            "jiggery-pokery",
+            "around the clock"
+          ],
+          "correctAnswer": "thirsty"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200518-context",
+          "title": "What does “skeleton crew” mean in this example? “A skeleton crew will be needed to keep the park open over the winter months.”",
+          "isRequired": true,
+          "choices": [
+            "a way to single out a particular feature or detail",
+            "the smallest group of people needed to keep something running",
+            "the advantages of two different situations at the same time",
+            "the care behind a gift matters more than the gift itself"
+          ],
+          "correctAnswer": "the smallest group of people needed to keep something running"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200907-meaning",
+          "title": "What does “vanilla” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "hand over money reluctantly",
+            "ordinary and lacking excitement",
+            "persuade someone who is reluctant",
+            "look at something especially pleasing"
+          ],
+          "correctAnswer": "ordinary and lacking excitement"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200511-context",
+          "title": "What does “lowkey” mean in this example? “I lowkey fell over walking to the shops. I'm so embarrassed.”",
+          "isRequired": true,
+          "choices": [
+            "slightly, quietly, or without making a big deal of it",
+            "showing off what you have or what you can do",
+            "suggesting the traits or style associated with something",
+            "programming that shows ordinary or slow events over a long period"
+          ],
+          "correctAnswer": "slightly, quietly, or without making a big deal of it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200831-meaning",
+          "title": "What does “roast” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "has an unusually strong or distinctive emotional effect",
+            "mock someone sharply, often in a humorous way",
+            "take or enjoy as much as you want",
+            "talk nonsense or speak without knowing the facts"
+          ],
+          "correctAnswer": "mock someone sharply, often in a humorous way"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-200824-meaning",
+          "title": "Which expression has this meaning? “an issue that prevents agreement”",
+          "isRequired": true,
+          "choices": [
+            "sticking point",
+            "cool cat",
+            "nothing to shout about",
+            "all hands on deck"
+          ],
+          "correctAnswer": "sticking point"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200427-context",
+          "title": "What does “cabin fever” mean in this example? “I started to suffer from cabin fever after I was stuck at home for two weeks.”",
+          "isRequired": true,
+          "choices": [
+            "irritation or restlessness caused by being stuck indoors",
+            "tedious or more trouble than it is worth",
+            "stretch a limited supply so that it lasts",
+            "content meant to motivate people to exercise"
+          ],
+          "correctAnswer": "irritation or restlessness caused by being stuck indoors"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200817-meaning",
+          "title": "What does “flatten the curve” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "tedious or more trouble than it is worth",
+            "irritation or restlessness caused by being stuck indoors",
+            "slow the rate at which a disease spreads",
+            "guide someone through a process step by step"
+          ],
+          "correctAnswer": "slow the rate at which a disease spreads"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200810-meaning",
+          "title": "What does “living in a bubble” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "in a phase of life focused on travelling",
+            "being cut off from other experiences or opinions",
+            "complicated reasoning used to justify or explain something",
+            "annoyed or bitter, especially after a disappointment"
+          ],
+          "correctAnswer": "being cut off from other experiences or opinions"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-200413-context",
+          "title": "What does “fire” mean in this example? “Have you checked out my new phone? It's fire. It can do so many cool things!”",
+          "isRequired": true,
+          "choices": [
+            "exaggerate praise or emotion",
+            "excellent or exciting",
+            "trick someone playfully",
+            "win very easily"
+          ],
+          "correctAnswer": "excellent or exciting"
+        }
+      ]
+    }
+  ]
+}

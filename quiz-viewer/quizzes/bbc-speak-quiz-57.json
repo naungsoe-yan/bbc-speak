@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 57 (2024)",
+  "description": "Choose one answer per question. Episodes from 2024.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-241223-meaning",
+          "title": "What does “you can't go wrong with” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "I can't remember it at the moment",
+            "even capable people make mistakes or have bad luck",
+            "I don't believe that explanation",
+            "this is a reliably good choice"
+          ],
+          "correctAnswer": "this is a reliably good choice"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240603-context",
+          "title": "Which expression completes this example? “Oh, I don't mind what you did. I'm just saying it here to ____.” Hint — provoke disagreement or trouble.",
+          "isRequired": true,
+          "choices": [
+            "in for a treat",
+            "take the wheel",
+            "stir the pot",
+            "hard-nosed"
+          ],
+          "correctAnswer": "stir the pot"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241216-meaning",
+          "title": "What does “the flip side” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a break from using digital devices",
+            "the contrasting aspect of a situation",
+            "a badly done piece of work",
+            "an expression introducing a surprising discovery"
+          ],
+          "correctAnswer": "the contrasting aspect of a situation"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241209-meaning",
+          "title": "Which expression has this meaning? “in a phase of life focused on travelling”",
+          "isRequired": true,
+          "choices": [
+            "cancelled",
+            "in a tizzy",
+            "wrap it up",
+            "in my travel era"
+          ],
+          "correctAnswer": "in my travel era"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240527-context",
+          "title": "What does “wishy-washy” mean in this example? “He gave some wishy-washy excuse about not having time, but I think he just didn't want to do it.”",
+          "isRequired": true,
+          "choices": [
+            "leave quickly or avoid an obligation",
+            "easy to consume in short pieces",
+            "indecisive or lacking a firm opinion",
+            "beyond the usual range or level"
+          ],
+          "correctAnswer": "indecisive or lacking a firm opinion"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-241202-meaning",
+          "title": "What does “give it some welly!” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "leave quickly, often because you need to be somewhere else",
+            "accept the bad parts of life along with the good",
+            "put more effort or force into what you are doing",
+            "while something is happening, with little or no advance preparation"
+          ],
+          "correctAnswer": "put more effort or force into what you are doing"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240520-context",
+          "title": "What does “shook” mean in this example? “Look at this pie I made. Isn't it good? I'm shook.”",
+          "isRequired": true,
+          "choices": [
+            "shocked or very surprised",
+            "working hard on something",
+            "having one success after another",
+            "honestly, without lying or exaggerating"
+          ],
+          "correctAnswer": "shocked or very surprised"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241125-meaning",
+          "title": "What does “shoehorn something in” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "take shortcuts that save effort at the expense of quality",
+            "claim the right to have or do something before anyone else",
+            "force something into a place or situation where it doesn't naturally fit",
+            "try something on a small scale for the first time"
+          ],
+          "correctAnswer": "force something into a place or situation where it doesn't naturally fit"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241118-meaning",
+          "title": "Which expression has this meaning? “while something is happening, with little or no advance preparation”",
+          "isRequired": true,
+          "choices": [
+            "be all downhill",
+            "take something to heart",
+            "on the fly",
+            "on the go"
+          ],
+          "correctAnswer": "on the fly"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240513-context",
+          "title": "Which expression completes this example? “After his exams were done, he could finally celebrate and ____.” Hint — relax and behave without your usual restraints.",
+          "isRequired": true,
+          "choices": [
+            "let something slide",
+            "let sleeping dogs lie",
+            "let loose",
+            "bang on about something"
+          ],
+          "correctAnswer": "let loose"
+        }
+      ]
+    }
+  ]
+}

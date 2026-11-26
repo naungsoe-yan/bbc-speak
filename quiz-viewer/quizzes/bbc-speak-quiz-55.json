@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 55 (2023)",
+  "description": "Choose one answer per question. Episodes from 2023.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-230926-context",
+          "title": "What does “Each to their own” mean in this example? “She prefers watching documentaries to reading books. Each to their own.”",
+          "isRequired": true,
+          "choices": [
+            "organise yourself and start behaving more effectively",
+            "parents sharing details about their children online",
+            "keep going through a difficult situation",
+            "different people are entitled to different preferences"
+          ],
+          "correctAnswer": "different people are entitled to different preferences"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230306-meaning",
+          "title": "What does “rabbit on” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "talk at length about something, often boringly",
+            "so quietly that others can barely hear",
+            "different people are entitled to different preferences",
+            "try unlikely solutions because you are desperate"
+          ],
+          "correctAnswer": "talk at length about something, often boringly"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230919-context",
+          "title": "What does “Fill your boots” mean in this example? “Have you watched our videos? Fill your boots and learn as much as you can.”",
+          "isRequired": true,
+          "choices": [
+            "ask questions to find out what someone thinks",
+            "share news so that everyone hears it",
+            "stretch a limited supply so that it lasts",
+            "take or enjoy as much as you want"
+          ],
+          "correctAnswer": "take or enjoy as much as you want"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230227-meaning",
+          "title": "Which expression has this meaning? “a phrase that can express annoyance when said sarcastically”",
+          "isRequired": true,
+          "choices": [
+            "thanks a bunch",
+            "plan B",
+            "a wake-up call",
+            "you couldn't make it up"
+          ],
+          "correctAnswer": "thanks a bunch"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230220-meaning",
+          "title": "What does “slow-walk” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "exactly right for the situation",
+            "partly yes and partly no",
+            "including the faults and imperfections",
+            "deliberately delay progress on something"
+          ],
+          "correctAnswer": "deliberately delay progress on something"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-230814-context",
+          "title": "What does “scatterbrain” mean in this example? “She forgot my birthday again. She's such a scatterbrain!”",
+          "isRequired": true,
+          "choices": [
+            "someone with a great deal of experience",
+            "the decisive period when action is needed",
+            "an odd but fairly harmless personal trait",
+            "a person who is forgetful or disorganised"
+          ],
+          "correctAnswer": "a person who is forgetful or disorganised"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230213-meaning",
+          "title": "What does “take something to heart” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "be so focused on details that you miss the overall situation",
+            "take a comment very seriously or be deeply affected by it",
+            "put more effort or force into what you are doing",
+            "notice how people feel and adapt your behaviour to the situation"
+          ],
+          "correctAnswer": "take a comment very seriously or be deeply affected by it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230206-meaning",
+          "title": "Which expression has this meaning? “understand how a situation really works”",
+          "isRequired": true,
+          "choices": [
+            "sell yourself short",
+            "know the score",
+            "all at sea",
+            "on fire"
+          ],
+          "correctAnswer": "know the score"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230731-context",
+          "title": "Which expression completes this example? “My beard looks ____ after using a new lotion.” Hint — exactly right for the situation.",
+          "isRequired": true,
+          "choices": [
+            "on point",
+            "not half",
+            "by the book",
+            "savage"
+          ],
+          "correctAnswer": "on point"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230130-meaning",
+          "title": "What does “jog your memory” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "provoke disagreement or trouble",
+            "help you remember something",
+            "share the latest gossip",
+            "drawn irresistibly towards something"
+          ],
+          "correctAnswer": "help you remember something"
+        }
+      ]
+    }
+  ]
+}

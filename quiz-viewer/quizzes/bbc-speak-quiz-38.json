@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 38 (2021)",
+  "description": "Choose one answer per question. Episodes from 2021.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210405-meaning",
+          "title": "What does “pizzazz” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a feeling something is true without clear proof",
+            "an unexpectedly upsetting or unsettling experience",
+            "an attractive quality of energy or style",
+            "a changed situation that has become usual"
+          ],
+          "correctAnswer": "an attractive quality of energy or style"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210920-context",
+          "title": "What does “Now you're talking” mean in this example? “You want to go to the beach? Now you're talking!”",
+          "isRequired": true,
+          "choices": [
+            "that's a much better idea or suggestion",
+            "I will help or support you",
+            "it suggests a particular atmosphere or style",
+            "this is a reliably good choice"
+          ],
+          "correctAnswer": "that's a much better idea or suggestion"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210329-meaning",
+          "title": "Which expression has this meaning? “extra energy, strength or impact”",
+          "isRequired": true,
+          "choices": [
+            "mind your Ps and Qs",
+            "feast your eyes",
+            "around the clock",
+            "oomph"
+          ],
+          "correctAnswer": "oomph"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210322-meaning",
+          "title": "What does “snap up” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "buy or take something quickly before others get it",
+            "minor difficulties at the beginning of a new project",
+            "decide not to act on a mistake or offence",
+            "neither too much nor too little, but just right"
+          ],
+          "correctAnswer": "buy or take something quickly before others get it"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210913-context",
+          "title": "Which expression completes this example? “What Debora says always ____. She is so wise.” Hint — has an unusually strong or distinctive emotional effect.",
+          "isRequired": true,
+          "choices": [
+            "snap up",
+            "talk through your hat",
+            "not see hide nor hair",
+            "hits different"
+          ],
+          "correctAnswer": "hits different"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-210315-meaning",
+          "title": "What does “nothingburger” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the same solution or approach is intended to suit everyone",
+            "a phrase that can express annoyance when said sarcastically",
+            "something presented as important that turns out to be insignificant",
+            "the amount of greenhouse-gas emissions linked to an activity"
+          ],
+          "correctAnswer": "something presented as important that turns out to be insignificant"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210906-context",
+          "title": "What does “extra” mean in this example? “Aunty Joan is so extra. She keeps asking when we're going to have a second child.”",
+          "isRequired": true,
+          "choices": [
+            "over the top or unnecessarily dramatic",
+            "do what feels right for you",
+            "so quietly that others can barely hear",
+            "have a real possibility of succeeding"
+          ],
+          "correctAnswer": "over the top or unnecessarily dramatic"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210308-meaning",
+          "title": "Which expression has this meaning? “extremely good or impressive”",
+          "isRequired": true,
+          "choices": [
+            "all over the shop",
+            "awesomesauce",
+            "on point",
+            "slow-walk"
+          ],
+          "correctAnswer": "awesomesauce"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210301-meaning",
+          "title": "What does “clout” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "basic and ordinary",
+            "leave in a hurry",
+            "high and low points",
+            "influence, power or status"
+          ],
+          "correctAnswer": "influence, power or status"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-210830-context",
+          "title": "What does “zhuzh” mean in this example? “I've tried to zhuzh up my living room with some bright yellow cushions.”",
+          "isRequired": true,
+          "choices": [
+            "share news so that everyone hears it",
+            "persist until a difficult period is over",
+            "talk a lot, often about unimportant things",
+            "make something look livelier or more stylish"
+          ],
+          "correctAnswer": "make something look livelier or more stylish"
+        }
+      ]
+    }
+  ]
+}

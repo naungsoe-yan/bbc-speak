@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 80 (2026)",
+  "description": "Choose one answer per question. Episodes from 2026.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-260209-meaning",
+          "title": "What does “a big ask” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an unexpectedly upsetting or unsettling experience",
+            "a demanding or difficult request",
+            "an issue that prevents agreement",
+            "the greatest of all time"
+          ],
+          "correctAnswer": "a demanding or difficult request"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260713-context",
+          "title": "What does “passing ships” mean in this example? “My brothers and sister always seem to visit my town when I'm away, so I never get to catch up with them. We're like passing ships.”",
+          "isRequired": true,
+          "choices": [
+            "people whose paths briefly cross without much opportunity to connect",
+            "someone especially good at or strongly associated with something",
+            "a humorous way to refer to laughter or amusement online",
+            "an alternative to use if the original plan fails"
+          ],
+          "correctAnswer": "people whose paths briefly cross without much opportunity to connect"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260202-meaning",
+          "title": "Which expression has this meaning? “a situation that makes you embarrassed or frustrated at an obvious mistake”",
+          "isRequired": true,
+          "choices": [
+            "a bright spark",
+            "stomping ground",
+            "facepalm moment",
+            "clever clogs"
+          ],
+          "correctAnswer": "facepalm moment"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260126-meaning",
+          "title": "What does “shoot off” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "support or imagine two people as a romantic couple",
+            "take shortcuts that save effort at the expense of quality",
+            "leave quickly, often because you need to be somewhere else",
+            "doubt a decision or try to anticipate what someone will do"
+          ],
+          "correctAnswer": "leave quickly, often because you need to be somewhere else"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260706-context",
+          "title": "What does “understood the assignment” mean in this example? “I asked the band to write a catchy, three-minute pop song with an unforgettable chorus, and they totally understood the assignment. I can't get it out of my head!”",
+          "isRequired": true,
+          "choices": [
+            "learn by experiencing the unpleasant consequences of a mistake",
+            "did exactly what the situation called for, often impressively",
+            "try to win someone's approval for your own benefit",
+            "give someone less than they deserve or were promised"
+          ],
+          "correctAnswer": "did exactly what the situation called for, often impressively"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-260119-meaning",
+          "title": "What does “hot on the heels” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "gradually and systematically, one part at a time",
+            "coming very soon after something else",
+            "honestly, without lying or exaggerating",
+            "discovered in the act of doing something wrong"
+          ],
+          "correctAnswer": "coming very soon after something else"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260112-meaning",
+          "title": "Which expression has this meaning? “deliberately doing things that make you look cool or impressive”",
+          "isRequired": true,
+          "choices": [
+            "onboarding",
+            "in over my head",
+            "mental gymnastics",
+            "aura farming"
+          ],
+          "correctAnswer": "aura farming"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260629-context",
+          "title": "Which expression completes this example? “I hadn't thought of doing it like that. But you know what? I think you're ____.” Hint — close to discovering a useful idea or explanation.",
+          "isRequired": true,
+          "choices": [
+            "cut a long story short",
+            "onto something",
+            "make a rod for your own back",
+            "no leg to stand on"
+          ],
+          "correctAnswer": "onto something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260105-meaning",
+          "title": "What does “lock in” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "fear of missing an enjoyable or important experience",
+            "talk nonsense or speak without knowing the facts",
+            "replace old things or habits with new ones",
+            "focus completely on what you need to do"
+          ],
+          "correctAnswer": "focus completely on what you need to do"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-260622-context",
+          "title": "What does “sell yourself short” mean in this example? “Don't sell yourself short. You can definitely get a place on that course.”",
+          "isRequired": true,
+          "choices": [
+            "understand how a situation really works",
+            "unreliable and likely to disappear quickly",
+            "underestimate your own ability or value",
+            "staying temporarily in other people's homes"
+          ],
+          "correctAnswer": "underestimate your own ability or value"
+        }
+      ]
+    }
+  ]
+}

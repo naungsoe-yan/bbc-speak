@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 56 (2023–2024)",
+  "description": "Choose one answer per question. Episodes from 2023 and 2024.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-230717-context",
+          "title": "What does “productivity theatre” mean in this example? “She says she hasn't time to write the report but I know it's just productivity theatre.”",
+          "isRequired": true,
+          "choices": [
+            "take as much advantage of a situation as possible",
+            "keep reminding someone of an embarrassing or upsetting fact",
+            "activity designed to create the appearance of being productive",
+            "return to a point similar to where things began"
+          ],
+          "correctAnswer": "activity designed to create the appearance of being productive"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230123-meaning",
+          "title": "What does “a flying start” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an unpleasant surprise at the end",
+            "a lively party",
+            "a very good beginning",
+            "a powerful or important person"
+          ],
+          "correctAnswer": "a very good beginning"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230116-meaning",
+          "title": "Which expression has this meaning? “take the credit or attention someone else was about to receive”",
+          "isRequired": true,
+          "choices": [
+            "can't put my finger on it",
+            "give it some welly!",
+            "steal someone's thunder",
+            "kick the can down the road"
+          ],
+          "correctAnswer": "steal someone's thunder"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230703-context",
+          "title": "What does “on the table” mean in this example? “The bank has put an offer to buy its rival on the table. Will they accept?”",
+          "isRequired": true,
+          "choices": [
+            "available for consideration or discussion",
+            "achieve the needed result",
+            "do something very badly",
+            "be extremely enthusiastic about something"
+          ],
+          "correctAnswer": "available for consideration or discussion"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230109-meaning",
+          "title": "What does “call it a day” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "stay in someone's thoughts without any effort",
+            "keep someone alert and ready to respond",
+            "wander or spend time without much purpose",
+            "decide to stop an activity for now"
+          ],
+          "correctAnswer": "decide to stop an activity for now"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-230102-meaning",
+          "title": "What does “off the top of my head” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "based on what I can remember immediately",
+            "annoyed or bitter, especially after a disappointment",
+            "pursuing the wrong explanation or course of action",
+            "publicly rejected or boycotted for something deemed unacceptable"
+          ],
+          "correctAnswer": "based on what I can remember immediately"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230612-context",
+          "title": "Which expression completes this example? “Lei said he didn't need to study for his exam. ____. He failed in the end.” Hint — a confident remark that may soon turn out to be wrong.",
+          "isRequired": true,
+          "choices": [
+            "a bright spark",
+            "Famous last words",
+            "frontliner",
+            "a slippery slope"
+          ],
+          "correctAnswer": "Famous last words"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230619-meaning",
+          "title": "Which expression has this meaning? “even capable people make mistakes or have bad luck”",
+          "isRequired": true,
+          "choices": [
+            "it happens to the best of us",
+            "it escapes me",
+            "it leaves a bad taste in your mouth",
+            "it comes with the territory"
+          ],
+          "correctAnswer": "it happens to the best of us"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-230605-context",
+          "title": "What does “hard pass” mean in this example? “Go for a cold water swim? I think I'll give that a hard pass!”",
+          "isRequired": true,
+          "choices": [
+            "a very good beginning",
+            "a very long time",
+            "something trivial or insignificant",
+            "a definite refusal"
+          ],
+          "correctAnswer": "a definite refusal"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241230-meaning",
+          "title": "Which expression has this meaning? “make a fresh start by changing a bad habit or behaviour”",
+          "isRequired": true,
+          "choices": [
+            "same person, different font",
+            "throw one's toys out the pram",
+            "gatekeep",
+            "turn over a new leaf"
+          ],
+          "correctAnswer": "turn over a new leaf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 45 (2022)",
+  "description": "Choose one answer per question. Episodes from 2022.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220530-meaning",
+          "title": "Which expression has this meaning? “very special, luxurious treatment”",
+          "isRequired": true,
+          "choices": [
+            "not looking too clever",
+            "the royal treatment",
+            "all over the shop",
+            "out of order"
+          ],
+          "correctAnswer": "the royal treatment"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221128-context",
+          "title": "What does “bite your tongue” mean in this example? “I know the food's not great, but please bite your tongue and just eat it.”",
+          "isRequired": true,
+          "choices": [
+            "send a brief electronic message",
+            "stop yourself from saying something",
+            "wait patiently for an opportunity",
+            "light conversation about everyday subjects"
+          ],
+          "correctAnswer": "stop yourself from saying something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220523-meaning",
+          "title": "What does “tell me about it” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "I am in the same situation as you",
+            "you are the one who ends up looking foolish",
+            "I know exactly what you mean because I share your experience",
+            "I admit you are right about that point"
+          ],
+          "correctAnswer": "I know exactly what you mean because I share your experience"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221107-context",
+          "title": "Which expression completes this example? “Just ____ while we work out how the computer works.” Hint — sit around with nothing to do.",
+          "isRequired": true,
+          "choices": [
+            "kick something into the long grass",
+            "twiddle your thumbs",
+            "twig",
+            "have a go"
+          ],
+          "correctAnswer": "twiddle your thumbs"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220516-meaning",
+          "title": "What does “creatively bankrupt” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "lacking original ideas",
+            "slightly annoyed or offended",
+            "disorganised or scattered everywhere",
+            "unhappy or discouraged"
+          ],
+          "correctAnswer": "lacking original ideas"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-220509-meaning",
+          "title": "Which expression has this meaning? “an expression of disbelief or of certainty that something will not happen”",
+          "isRequired": true,
+          "choices": [
+            "catch-22",
+            "famous last words",
+            "as if",
+            "plastic footprint"
+          ],
+          "correctAnswer": "as if"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221114-context",
+          "title": "What does “fever pitch” mean in this example? “Anger reached fever pitch after the referee said it wasn't a goal.”",
+          "isRequired": true,
+          "choices": [
+            "a problem that is yours to deal with",
+            "the person or thing you usually rely on",
+            "the point when the real outcome becomes clear",
+            "an extremely high level of excitement or activity"
+          ],
+          "correctAnswer": "an extremely high level of excitement or activity"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220502-meaning",
+          "title": "What does “-ish” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "an additional skill or ability",
+            "a suffix meaning approximately or somewhat",
+            "an expression introducing a surprising discovery",
+            "something very easy to do"
+          ],
+          "correctAnswer": "a suffix meaning approximately or somewhat"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-220425-meaning",
+          "title": "What does “bad hair day” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "people whose paths briefly cross without much opportunity to connect",
+            "an extremely ambitious project with an uncertain chance of success",
+            "a day when you feel or look below your best",
+            "a humorous way to refer to laughter or amusement online"
+          ],
+          "correctAnswer": "a day when you feel or look below your best"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-221024-context",
+          "title": "Which expression completes this example? “He made a ____ of his final project and failed the course.” Hint — something badly arranged or messed up.",
+          "isRequired": true,
+          "choices": [
+            "bigwig",
+            "fib",
+            "all hands on deck",
+            "dog's dinner"
+          ],
+          "correctAnswer": "dog's dinner"
+        }
+      ]
+    }
+  ]
+}

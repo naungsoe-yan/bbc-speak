@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 05 (2017)",
+  "description": "Choose one answer per question. Episodes from 2017.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-170718-meaning",
+          "title": "Which expression has this meaning? “the pressure is on”",
+          "isRequired": true,
+          "choices": [
+            "the flip side",
+            "small change",
+            "the plot thickens",
+            "the heat is on"
+          ],
+          "correctAnswer": "the heat is on"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171106-context",
+          "title": "What does “down in the dumps” mean in this example? “Oh it's Monday again, no wonder I feel so down in the dumps.”",
+          "isRequired": true,
+          "choices": [
+            "very special, luxurious treatment",
+            "unhappy or discouraged",
+            "having one success after another",
+            "telling lies"
+          ],
+          "correctAnswer": "unhappy or discouraged"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170711-meaning",
+          "title": "What does “wet weekend” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "the amount of greenhouse-gas emissions linked to an activity",
+            "a feeling something is true without clear proof",
+            "an improvement over the way things were before",
+            "a disappointing or boring time, or a dull person"
+          ],
+          "correctAnswer": "a disappointing or boring time, or a dull person"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171023-context",
+          "title": "What does “a sting in the tail” mean in this example? “I love her new book – the story is funny and romantic – but there's a sting in the tail when someone dies.”",
+          "isRequired": true,
+          "choices": [
+            "an expression of admiration or congratulations",
+            "an exclamation of shock or alarm",
+            "an unpleasant surprise at the end",
+            "a break from using digital devices"
+          ],
+          "correctAnswer": "an unpleasant surprise at the end"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170704-meaning",
+          "title": "What does “no picnic” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a chance to begin again",
+            "an angry or dramatic disagreement",
+            "something difficult or unpleasant",
+            "a very poor memory"
+          ],
+          "correctAnswer": "something difficult or unpleasant"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-170627-meaning",
+          "title": "Which expression has this meaning? “time off spent doing something similar to your usual work”",
+          "isRequired": true,
+          "choices": [
+            "punch above your weight",
+            "on the fly",
+            "you had me at …",
+            "a busman's holiday"
+          ],
+          "correctAnswer": "a busman's holiday"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171016-context",
+          "title": "What does “so done with” mean in this example? “I need a new job. I'm so done with delivering pizza.”",
+          "isRequired": true,
+          "choices": [
+            "no longer willing to put up with something",
+            "delay or postpone something until a later date",
+            "decide to stop an activity for now",
+            "ask questions to find out what someone thinks"
+          ],
+          "correctAnswer": "no longer willing to put up with something"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170620-meaning",
+          "title": "What does “fuddy-duddy” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a fussy or old-fashioned person",
+            "an expression of admiration or congratulations",
+            "an angry or dramatic disagreement",
+            "a chance to begin again"
+          ],
+          "correctAnswer": "a fussy or old-fashioned person"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-171009-context",
+          "title": "What does “lolz” mean in this example? “I'm going to convince everyone I'm an astronaut, just for the lolz.”",
+          "isRequired": true,
+          "choices": [
+            "a person who can do many different kinds of work",
+            "a humorous way to refer to laughter or amusement online",
+            "something presented as important that turns out to be insignificant",
+            "the smallest group of people needed to keep something running"
+          ],
+          "correctAnswer": "a humorous way to refer to laughter or amusement online"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-170613-meaning",
+          "title": "What does “no great shakes” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "nothing particularly impressive",
+            "an additional skill or ability",
+            "a very long time",
+            "someone stylish, confident or admirable"
+          ],
+          "correctAnswer": "nothing particularly impressive"
+        }
+      ]
+    }
+  ]
+}

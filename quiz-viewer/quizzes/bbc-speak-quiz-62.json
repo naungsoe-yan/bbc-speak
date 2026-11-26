@@ -1,0 +1,147 @@
+{
+  "title": "The English We Speak — Quiz 62 (2024)",
+  "description": "Choose one answer per question. Episodes from 2024.",
+  "showCompletedPage": false,
+  "pages": [
+    {
+      "name": "questions-1-to-5",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-240520-meaning",
+          "title": "What does “shook” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "shocked or very surprised",
+            "strictly following the rules",
+            "partly yes and partly no",
+            "having one success after another"
+          ],
+          "correctAnswer": "shocked or very surprised"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240513-meaning",
+          "title": "Which expression has this meaning? “relax and behave without your usual restraints”",
+          "isRequired": true,
+          "choices": [
+            "let loose",
+            "let sleeping dogs lie",
+            "get your act together",
+            "let something slide"
+          ],
+          "correctAnswer": "let loose"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241118-context",
+          "title": "Which expression completes this example? “I don't feel like this presentation is good at all. We just did it ____, we should have prepared more.” Hint — while something is happening, with little or no advance preparation.",
+          "isRequired": true,
+          "choices": [
+            "talk the talk",
+            "muddle along",
+            "on the fly",
+            "you had me at …"
+          ],
+          "correctAnswer": "on the fly"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240506-meaning",
+          "title": "What does “zing” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "a changed situation that has become usual",
+            "a person who is forgetful or disorganised",
+            "something with both good and bad parts",
+            "an appealing quality of liveliness or flavour"
+          ],
+          "correctAnswer": "an appealing quality of liveliness or flavour"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241111-context",
+          "title": "What does “that's on you” mean in this example? “I told you to wear a coat, and you didn't, and now you've got a cold. Well, that's on you.”",
+          "isRequired": true,
+          "choices": [
+            "decide to stop an activity for now",
+            "wander or spend time without much purpose",
+            "make someone feel strong sympathy or affection",
+            "that is your responsibility or your fault"
+          ],
+          "correctAnswer": "that is your responsibility or your fault"
+        }
+      ]
+    },
+    {
+      "name": "questions-6-to-10",
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ep-240429-meaning",
+          "title": "What does “do the trick” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "do something exceptionally well",
+            "do extremely well",
+            "achieve the needed result",
+            "without preparation or rehearsal"
+          ],
+          "correctAnswer": "achieve the needed result"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240422-meaning",
+          "title": "Which expression has this meaning? “an odd but fairly harmless personal trait”",
+          "isRequired": true,
+          "choices": [
+            "cringe",
+            "beige flag",
+            "furlough",
+            "hot take"
+          ],
+          "correctAnswer": "beige flag"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-241014-context",
+          "title": "What does “makes my skin crawl” mean in this example? “My brother changes his bed sheets about three times a year. It makes my skin crawl just thinking about it.”",
+          "isRequired": true,
+          "choices": [
+            "causes a strong feeling of disgust or discomfort",
+            "talk nonsense or speak without knowing the facts",
+            "slow the rate at which a disease spreads",
+            "stretch a limited supply so that it lasts"
+          ],
+          "correctAnswer": "causes a strong feeling of disgust or discomfort"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240416-meaning",
+          "title": "What does “lay it on thick” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "hand over money reluctantly",
+            "exaggerate praise or emotion",
+            "awkward, unfashionable dance moves",
+            "without preparation or rehearsal"
+          ],
+          "correctAnswer": "exaggerate praise or emotion"
+        },
+        {
+          "type": "radiogroup",
+          "name": "ep-240409-meaning",
+          "title": "What does “telling porkies” mean in the episode?",
+          "isRequired": true,
+          "choices": [
+            "absolutely not",
+            "telling lies",
+            "extremely lazy",
+            "compulsively scrolling through bad news"
+          ],
+          "correctAnswer": "telling lies"
+        }
+      ]
+    }
+  ]
+}
