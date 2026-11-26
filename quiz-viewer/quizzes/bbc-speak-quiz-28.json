@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220704-meaning",
-          "title": "What does “game face” mean?",
+          "title": "“You could tell by his game face that he was going to win!” What does “game face” mean here?",
           "isRequired": true,
           "choices": [
             "a determined expression that shows you are ready to compete",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220627-meaning",
-          "title": "What does “bitten by the bug” mean?",
+          "title": "“Ballroom dancing is back in fashion and Catherina's been bitten by the bug – she's bought a sequin dress to wear at her lessons.” What does “bitten by the bug” mean here?",
           "isRequired": true,
           "choices": [
             "do what feels right for you",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220613-meaning",
-          "title": "What does “onboarding” mean?",
+          "title": "“We're onboarding some new recruits today, so please make them welcome.” What does “onboarding” mean here?",
           "isRequired": true,
           "choices": [
             "showing off what you have or what you can do",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220606-meaning",
-          "title": "What does “thereby hangs a tale” mean?",
+          "title": "“I won that medal for bravery – and thereby hangs a tale.” What does “thereby hangs a tale” mean here?",
           "isRequired": true,
           "choices": [
             "it creates a lingering unpleasant feeling or impression",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220523-meaning",
-          "title": "What does “tell me about it” mean?",
+          "title": "“You're not happy with the new trilogy of films? Tell me about it.” What does “tell me about it” mean here?",
           "isRequired": true,
           "choices": [
             "I am in the same situation as you",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220516-meaning",
-          "title": "What does “creatively bankrupt” mean?",
+          "title": "“Margaret's third novel didn't do anything new and it just felt creatively bankrupt.” What does “creatively bankrupt” mean here?",
           "isRequired": true,
           "choices": [
             "lacking original ideas",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220502-meaning",
-          "title": "What does “-ish” mean?",
+          "title": "“‘When should I come over?’ ‘Seven-ish. A little earlier or later is fine.’” What does “-ish” mean here?",
           "isRequired": true,
           "choices": [
             "an additional skill or ability",

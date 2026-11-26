@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260511-meaning",
-          "title": "What does “a hunch” mean?",
+          "title": "“Someone keeps stealing my sandwiches from the fridge at work. I don't definitely know who it is, but I've got a hunch.” What does “a hunch” mean here?",
           "isRequired": true,
           "choices": [
             "a trip that combines work and a holiday",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260504-meaning",
-          "title": "What does “take it as a given” mean?",
+          "title": "“Oh, we can take it as a given that nothing will work again today, the computers, nothing's working!” What does “take it as a given” mean here?",
           "isRequired": true,
           "choices": [
             "assume something is true or certain",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260420-meaning",
-          "title": "What does “can't see the wood for the trees” mean?",
+          "title": "“I've been working on this project for so long, I can't see the wood for the trees at this point – I've forgotten why we're doing it in the first place. I think I need to get an outside perspective.” What does “can't see the wood for the trees” mean here?",
           "isRequired": true,
           "choices": [
             "be so focused on details that you miss the overall situation",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260413-meaning",
-          "title": "What does “yap” mean?",
+          "title": "“I asked how his train ride went, and he yapped for an hour about the seats, the snacks and the announcements.” What does “yap” mean here?",
           "isRequired": true,
           "choices": [
             "admit that something you said was wrong",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260330-meaning",
-          "title": "What does “got you” mean?",
+          "title": "“Oh, do you need to leave the office early? Don't worry, I'll finish your work. I've got you.” What does “got you” mean here?",
           "isRequired": true,
           "choices": [
             "I will help or support you",

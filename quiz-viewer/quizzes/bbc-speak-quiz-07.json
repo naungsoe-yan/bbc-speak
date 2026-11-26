@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180625-meaning",
-          "title": "What does “have a good nose for something” mean?",
+          "title": "“Mina has a good nose for promising new writers. She spotted three future bestsellers before anyone else did.” What does “have a good nose for something” mean here?",
           "isRequired": true,
           "choices": [
             "admit that something you said was wrong",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180618-meaning",
-          "title": "What does “friends in high places” mean?",
+          "title": "“Thanks to his friends in high places, my boyfriend managed to get tickets for the sold-out rock concert. Yeah!” What does “friends in high places” mean here?",
           "isRequired": true,
           "choices": [
             "influential people who can help you",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180604-meaning",
-          "title": "What does “let the dust settle” mean?",
+          "title": "“Everyone is still angry about the decision. Let’s wait for the dust to settle before we hold another meeting.” What does “let the dust settle” mean here?",
           "isRequired": true,
           "choices": [
             "wait for a disturbance or dispute to calm down",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180528-meaning",
-          "title": "What does “nothing to shout about” mean?",
+          "title": "“This year's bonus is nothing to shout about but I guess it's better than last year.” What does “nothing to shout about” mean here?",
           "isRequired": true,
           "choices": [
             "nothing especially good or impressive",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180514-meaning",
-          "title": "What does “bleed someone dry” mean?",
+          "title": "“The contractor kept adding fees until the repairs had almost bled us dry.” What does “bleed someone dry” mean here?",
           "isRequired": true,
           "choices": [
             "admit that something you said was wrong",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180507-meaning",
-          "title": "What does “small change” mean?",
+          "title": "“I've only got a cold so my health problems are small change compared with your broken leg.” What does “small change” mean here?",
           "isRequired": true,
           "choices": [
             "a very long time",

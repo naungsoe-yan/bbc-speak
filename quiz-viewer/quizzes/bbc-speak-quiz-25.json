@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210201-meaning",
-          "title": "What does “slap-bang” mean?",
+          "title": "“He scored an amazing goal – the ball went slap-bang into the middle of the net!” What does “slap-bang” mean here?",
           "isRequired": true,
           "choices": [
             "exactly or directly in a place",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210118-meaning",
-          "title": "What does “mic drop” mean?",
+          "title": "“Your idea is the worst thing I've ever heard! Mic drop.” What does “mic drop” mean here?",
           "isRequired": true,
           "choices": [
             "a course of action that can lead to increasingly serious consequences",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210111-meaning",
-          "title": "What does “tone deaf” mean?",
+          "title": "“People who say they've enjoyed lockdown can sound a bit tone deaf. So many people have lost their jobs.” What does “tone deaf” mean here?",
           "isRequired": true,
           "choices": [
             "react angrily like a child who can't get their way",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-2201219-meaning",
-          "title": "What does “the gift that keeps on giving” mean?",
+          "title": "“That subscription to the video-streaming site you gave me is the gift that keeps on giving.” What does “the gift that keeps on giving” mean here?",
           "isRequired": true,
           "choices": [
             "something presented as important that turns out to be insignificant",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-2201212-meaning",
-          "title": "What does “quiet quitting” mean?",
+          "title": "“I've decided not to work late any more! I'm quiet quitting and sticking to office hours only.” What does “quiet quitting” mean here?",
           "isRequired": true,
           "choices": [
             "do what your job requires without taking on extra work",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-221128-meaning",
-          "title": "What does “bite your tongue” mean?",
+          "title": "“I know the food's not great, but please bite your tongue and just eat it.” What does “bite your tongue” mean here?",
           "isRequired": true,
           "choices": [
             "discuss work in a social setting",

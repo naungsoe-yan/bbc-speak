@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-211108-meaning",
-          "title": "What does “talk through your hat” mean?",
+          "title": "“He claimed the buses ran all night, but he’d never checked the timetable. He was talking through his hat.” What does “talk through your hat” mean here?",
           "isRequired": true,
           "choices": [
             "meet a series of difficult or inconvenient requirements",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-211101-meaning",
-          "title": "What does “quote … unquote” mean?",
+          "title": "“Reading from the letter, Jo says, ‘The manager called the plan, quote, a complete waste of time, unquote.’” What does “quote … unquote” mean here?",
           "isRequired": true,
           "choices": [
             "two people with essentially the same traits but different outward styles",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-211018-meaning",
-          "title": "What does “no cap” mean?",
+          "title": "“That new song is the best thing I've ever heard! No cap!” What does “no cap” mean here?",
           "isRequired": true,
           "choices": [
             "definitely or very much so",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-211011-meaning",
-          "title": "What does “moreish” mean?",
+          "title": "“That spicy sauce is so moreish – it makes everything taste better!” What does “moreish” mean here?",
           "isRequired": true,
           "choices": [
             "communicate in a way someone understands or relates to",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210927-meaning",
-          "title": "What does “live rent-free in one's head” mean?",
+          "title": "“I heard that jingle once last week, and it’s been living rent-free in my head ever since.” What does “live rent-free in one's head” mean here?",
           "isRequired": true,
           "choices": [
             "reduce the level or intensity of something",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210920-meaning",
-          "title": "What does “now you're talking” mean?",
+          "title": "“You'd buy the car if I gave you an extra ten per cent discount! Now you're talking!” What does “now you're talking” mean here?",
           "isRequired": true,
           "choices": [
             "it won't be believed or accepted",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210906-meaning",
-          "title": "What does “extra” mean?",
+          "title": "“Aunty Joan is so extra. She keeps asking when we're going to have a second child.” What does “extra” mean here?",
           "isRequired": true,
           "choices": [
             "over the top or unnecessarily dramatic",

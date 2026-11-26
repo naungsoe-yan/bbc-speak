@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-241223-meaning",
-          "title": "What does “you can't go wrong with” mean?",
+          "title": "“There's a sauce called gravy which goes with a Christmas dinner, and I think if you add a teaspoon of mustard, it's really great. You can't go wrong with a teaspoon of mustard.” What does “you can't go wrong with” mean here?",
           "isRequired": true,
           "choices": [
             "I can't remember it at the moment",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-241216-meaning",
-          "title": "What does “the flip side” mean?",
+          "title": "“I went for my first long run the other day, and it was so nice to get out in the fresh air. But on the flip side, I ended up with really achy muscles.” What does “the flip side” mean here?",
           "isRequired": true,
           "choices": [
             "a break from using digital devices",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-241202-meaning",
-          "title": "What does “give it some welly!” mean?",
+          "title": "“I was at karaoke the other day and I was a bit shy at first, but everyone just said \"Come on, give it some welly!\" so I sang really loudly.” What does “give it some welly!” mean here?",
           "isRequired": true,
           "choices": [
             "leave quickly, often because you need to be somewhere else",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-241125-meaning",
-          "title": "What does “shoehorn something in” mean?",
+          "title": "“The schedule was full, but they still tried to shoehorn another meeting into the afternoon.” What does “shoehorn something in” mean here?",
           "isRequired": true,
           "choices": [
             "take shortcuts that save effort at the expense of quality",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-241111-meaning",
-          "title": "What does “that's on you” mean?",
+          "title": "“If you didn't prepare for your speech, and it went badly, that's on you. It was obviously going to happen.” What does “that's on you” mean here?",
           "isRequired": true,
           "choices": [
             "organise yourself and start behaving more effectively",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-241104-meaning",
-          "title": "What does “warts and all” mean?",
+          "title": "“I went away for the weekend with my best friend and we had a really good time, but he does annoy me quite a lot. But that's friendship, isn't it – you've got to accept people warts and all.” What does “warts and all” mean here?",
           "isRequired": true,
           "choices": [
             "in an agitated and confused state",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-241021-meaning",
-          "title": "What does “throw one's toys out the pram” mean?",
+          "title": "“When his editor suggested changing the headline, he threw his toys out of the pram and refused to discuss the article.” What does “throw one's toys out the pram” mean here?",
           "isRequired": true,
           "choices": [
             "keep reminding someone of an embarrassing or upsetting fact",

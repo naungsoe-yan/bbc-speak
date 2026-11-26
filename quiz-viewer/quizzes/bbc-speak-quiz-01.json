@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-171113-meaning",
-          "title": "What does “put someone on the map” mean?",
+          "title": "“The town was little known until its annual film festival put it on the map.” What does “put someone on the map” mean here?",
           "isRequired": true,
           "choices": [
             "avoid socialising or sharing much about yourself",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-171106-meaning",
-          "title": "What does “down in the dumps” mean?",
+          "title": "“Don't be so down in the dumps, you're going on holiday tomorrow!” What does “down in the dumps” mean here?",
           "isRequired": true,
           "choices": [
             "exciting and excellent",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-171023-meaning",
-          "title": "What does “a sting in the tail” mean?",
+          "title": "“We had a great holiday but it had a sting in the tail – when we got home we discovered our house had been broken into.” What does “a sting in the tail” mean here?",
           "isRequired": true,
           "choices": [
             "an exclamation of shock or alarm",

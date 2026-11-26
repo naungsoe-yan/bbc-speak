@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200817-meaning",
-          "title": "What does “flatten the curve” mean?",
+          "title": "“The government have introduced social distancing measures to try and flatten the curve.” What does “flatten the curve” mean here?",
           "isRequired": true,
           "choices": [
             "tedious or more trouble than it is worth",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200810-meaning",
-          "title": "What does “living in a bubble” mean?",
+          "title": "“All the news she sees comes from people she already agrees with. It’s like she’s living in a bubble.” What does “living in a bubble” mean here?",
           "isRequired": true,
           "choices": [
             "in a phase of life focused on travelling",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200727-meaning",
-          "title": "What does “new normal” mean?",
+          "title": "“After lockdown, things won't be the same – we'll have to get used to a new normal.” What does “new normal” mean here?",
           "isRequired": true,
           "choices": [
             "someone with a great deal of experience",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200720-meaning",
-          "title": "What does “a slippery slope” mean?",
+          "title": "“Having a glass of wine with your dinner is a slippery slope – you'll end up finishing the whole bottle by the end of the evening.” What does “a slippery slope” mean here?",
           "isRequired": true,
           "choices": [
             "a gesture or remark that ends a performance or argument decisively",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200706-meaning",
-          "title": "What does “bite the bullet” mean?",
+          "title": "“I have a pile of work to finish, so I'm going to have to work all night – I guess I'll have to bite the bullet.” What does “bite the bullet” mean here?",
           "isRequired": true,
           "choices": [
             "face a difficult or unpleasant task you have been avoiding",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200629-meaning",
-          "title": "What does “blended working” mean?",
+          "title": "“New technology has helped me with blended working. I can now do many of my tasks at home.” What does “blended working” mean here?",
           "isRequired": true,
           "choices": [
             "combining remote work with work at a shared workplace",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200615-meaning",
-          "title": "What does “furlough” mean?",
+          "title": "“The company decided to furlough workers while the business wasn't operating.” What does “furlough” mean here?",
           "isRequired": true,
           "choices": [
             "a temporary leave of absence from work",

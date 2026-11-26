@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180212-meaning",
-          "title": "What does “the best of both worlds” mean?",
+          "title": "“Working part-time means I get the best of both worlds: time with the kids and a steady income.” What does “the best of both worlds” mean here?",
           "isRequired": true,
           "choices": [
             "the amount of greenhouse-gas emissions linked to an activity",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180129-meaning",
-          "title": "What does “cut a long story short” mean?",
+          "title": "“So I spoke to the boss and to cut a long story short, I'm getting a promotion!” What does “cut a long story short” mean here?",
           "isRequired": true,
           "choices": [
             "delay or postpone something until a later date",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180122-meaning",
-          "title": "What does “just the ticket” mean?",
+          "title": "“Oh I feel terrible: I've got a cold and my nose it blocked but a drink of hot honey and lemon would be just the ticket to make me feel better.” What does “just the ticket” mean here?",
           "isRequired": true,
           "choices": [
             "shocked or very surprised",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180108-meaning",
-          "title": "What does “do a runner” mean?",
+          "title": "“When they started to blame me for the mistake, I felt it best to do a runner and keep out of the way.” What does “do a runner” mean here?",
           "isRequired": true,
           "choices": [
             "pleasure at not having to take part in something",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180101-meaning",
-          "title": "What does “a thing” mean?",
+          "title": "“Using funny GIFs in your message is such a thing.” What does “a thing” mean here?",
           "isRequired": true,
           "choices": [
             "the person or thing you usually rely on",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-191223-meaning",
-          "title": "What does “the more the merrier” mean?",
+          "title": "“Why don't you come skiing with us? We've got room in the car. The more the merrier!” What does “the more the merrier” mean here?",
           "isRequired": true,
           "choices": [
             "a situation in which climate change requires urgent action",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-191216-meaning",
-          "title": "What does “take one for the team” mean?",
+          "title": "“Someone has to miss the staff lunch to keep the shop open. I’ll take one for the team and stay behind.” What does “take one for the team” mean here?",
           "isRequired": true,
           "choices": [
             "admit that something you said was wrong",

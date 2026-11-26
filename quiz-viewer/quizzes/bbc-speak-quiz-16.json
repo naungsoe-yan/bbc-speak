@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-201019-meaning",
-          "title": "What does “crowdsourcing” mean?",
+          "title": "“I'm launching a crowdsourcing project to gather creative ideas for my new fitness website.” What does “crowdsourcing” mean here?",
           "isRequired": true,
           "choices": [
             "suggesting the traits or style associated with something",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-201012-meaning",
-          "title": "What does “one step at a time” mean?",
+          "title": "“I know the instructions look confusing, but take them one step at a time and they should make sense.” What does “one step at a time” mean here?",
           "isRequired": true,
           "choices": [
             "accept a disadvantage to help your group",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200928-meaning",
-          "title": "What does “a wake-up call” mean?",
+          "title": "“Martha's bad test results were a wake-up call for her to work harder before her final exams.” What does “a wake-up call” mean here?",
           "isRequired": true,
           "choices": [
             "someone working directly where a difficult situation is taking place",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200921-meaning",
-          "title": "What does “climate emergency” mean?",
+          "title": "“We need to do more to tackle the climate emergency.” What does “climate emergency” mean here?",
           "isRequired": true,
           "choices": [
             "a situation in which climate change requires urgent action",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200907-meaning",
-          "title": "What does “vanilla” mean?",
+          "title": "“I thought his performance in the movie was very vanilla – he's normally amazing.” What does “vanilla” mean here?",
           "isRequired": true,
           "choices": [
             "hand over money reluctantly",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200831-meaning",
-          "title": "What does “roast” mean?",
+          "title": "“We had to roast the teacher after she was seen shopping when she was supposed to be off work with flu!” What does “roast” mean here?",
           "isRequired": true,
           "choices": [
             "has an unusually strong or distinctive emotional effect",

@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210412-meaning",
-          "title": "What does “have a lot of plates spinning” mean?",
+          "title": "“Between hiring staff, organising the move and preparing the budget, Ava has a lot of plates spinning.” What does “have a lot of plates spinning” mean here?",
           "isRequired": true,
           "choices": [
             "return to a point similar to where things began",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210405-meaning",
-          "title": "What does “pizzazz” mean?",
+          "title": "“The new actress brought real pizzazz to the stage. The audience couldn’t take their eyes off her.” What does “pizzazz” mean here?",
           "isRequired": true,
           "choices": [
             "a feeling something is true without clear proof",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210322-meaning",
-          "title": "What does “snap up” mean?",
+          "title": "“I managed to snap up these half-price shoes in the sales. Do you like them?” What does “snap up” mean here?",
           "isRequired": true,
           "choices": [
             "buy or take something quickly before others get it",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210315-meaning",
-          "title": "What does “nothingburger” mean?",
+          "title": "“I was worried when our boss called an emergency meeting, but it turned out to be a nothingburger.” What does “nothingburger” mean here?",
           "isRequired": true,
           "choices": [
             "the same solution or approach is intended to suit everyone",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210301-meaning",
-          "title": "What does “clout” mean?",
+          "title": "“Esmeralda has some real clout on social media. She has so many followers who watch all her vlogs.” What does “clout” mean here?",
           "isRequired": true,
           "choices": [
             "basic and ordinary",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210222-meaning",
-          "title": "What does “GOAT” mean?",
+          "title": "“That footballer is truly amazing. Every ball she touches ends in a goal. She's the GOAT!” What does “GOAT” mean here?",
           "isRequired": true,
           "choices": [
             "the greatest of all time",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210208-meaning",
-          "title": "What does “moonshot” mean?",
+          "title": "“We're investing in a moonshot vaccine to help fight the virus.” What does “moonshot” mean here?",
           "isRequired": true,
           "choices": [
             "something presented as important that turns out to be insignificant",

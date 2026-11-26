@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190730-meaning",
-          "title": "What does “crunch time” mean?",
+          "title": "“We've reached crunch time in our relationship – I'm going to ask my boyfriend to move in with me. I wonder what he'll say?” What does “crunch time” mean here?",
           "isRequired": true,
           "choices": [
             "a trip that combines work and a holiday",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-201221-meaning",
-          "title": "What does “you do you” mean?",
+          "title": "“Look, we can't agree on this – you do you and we'll talk about this again later.” What does “you do you” mean here?",
           "isRequired": true,
           "choices": [
             "become very enthusiastic about an activity",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-201214-meaning",
-          "title": "What does “on fleek” mean?",
+          "title": "“I love what you're wearing to the party – you're on fleek!” What does “on fleek” mean here?",
           "isRequired": true,
           "choices": [
             "exactly or directly in a place",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-201130-meaning",
-          "title": "What does “key worker” mean?",
+          "title": "“Michiko is a key worker, but her class is closed at the moment due to the outbreak of the virus.” What does “key worker” mean here?",
           "isRequired": true,
           "choices": [
             "a reminder that you only live once",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-201123-meaning",
-          "title": "What does “sharenting” mean?",
+          "title": "“There are many pros and cons of sharenting. We need to think about them before we post all these photos of our children.” What does “sharenting” mean here?",
           "isRequired": true,
           "choices": [
             "interfere with someone's responsibilities or offend them",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-201109-meaning",
-          "title": "What does “spoiler alert!” mean?",
+          "title": "“‘Spoiler alert! I’m about to tell you who wins the final round.’” What does “spoiler alert!” mean here?",
           "isRequired": true,
           "choices": [
             "the amount of plastic an individual or activity uses or discards",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-201102-meaning",
-          "title": "What does “listicle” mean?",
+          "title": "“Have you read the new listicle I've written about the greatest video games of all time!” What does “listicle” mean here?",
           "isRequired": true,
           "choices": [
             "a badly done piece of work",

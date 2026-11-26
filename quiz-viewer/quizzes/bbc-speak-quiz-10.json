@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-191202-meaning",
-          "title": "What does “dad dancing” mean?",
+          "title": "“My uncle’s stiff moves and exaggerated finger-pointing got everyone laughing. It was classic dad dancing.” What does “dad dancing” mean here?",
           "isRequired": true,
           "choices": [
             "awkward, unfashionable dance moves",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-191125-meaning",
-          "title": "What does “big data” mean?",
+          "title": "“The transport team uses big data from millions of journeys to predict where roads are likely to get congested.” What does “big data” mean here?",
           "isRequired": true,
           "choices": [
             "very large collections of data that can be analysed for patterns",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-191111-meaning",
-          "title": "What does “social media influencer” mean?",
+          "title": "“After a social media influencer recommended the shoes to her followers, they sold out by lunchtime.” What does “social media influencer” mean here?",
           "isRequired": true,
           "choices": [
             "a person who can do many different kinds of work",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-191104-meaning",
-          "title": "What does “goldilocks” mean?",
+          "title": "“The middle setting is the Goldilocks option for this shower. The lowest is too cold and the highest is too hot.” What does “goldilocks” mean here?",
           "isRequired": true,
           "choices": [
             "decide not to act on a mistake or offence",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-191021-meaning",
-          "title": "What does “slow TV” mean?",
+          "title": "“Michala's company specialises in making slow TV. She says business is great right now!” What does “slow TV” mean here?",
           "isRequired": true,
           "choices": [
             "very large collections of data that can be analysed for patterns",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-191014-meaning",
-          "title": "What does “tiger mother” mean?",
+          "title": "“I never got to relax as a child. My tiger mother had me up at 7am practising the violin every Saturday and Sunday.” What does “tiger mother” mean here?",
           "isRequired": true,
           "choices": [
             "the same solution or approach is intended to suit everyone",

@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-261005-meaning",
-          "title": "What does “sack something off” mean?",
+          "title": "“The park is flooded, so let’s sack off the picnic and meet at a café instead.” What does “sack something off” mean here?",
           "isRequired": true,
           "choices": [
             "try to get away with something unreasonable or dishonest",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260928-meaning",
-          "title": "What does “in a tizzy” mean?",
+          "title": "“I got myself in a tizzy when I thought I would fail the driving test, but when we got out of the car, the examiner told me that I'd passed!” What does “in a tizzy” mean here?",
           "isRequired": true,
           "choices": [
             "underestimate your own ability or value",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260914-meaning",
-          "title": "What does “hot take” mean?",
+          "title": "“I don't know if this is a hot take, but I don't like going on holiday in the summer. I prefer to go in the winter months when it's cooler.” What does “hot take” mean here?",
           "isRequired": true,
           "choices": [
             "an odd but fairly harmless personal trait",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260907-meaning",
-          "title": "What does “try it on” mean?",
+          "title": "“The taxi driver tried it on by adding a bogus luggage fee, hoping we wouldn’t question it.” What does “try it on” mean here?",
           "isRequired": true,
           "choices": [
             "aware of a secret or participating in a plan",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260824-meaning",
-          "title": "What does “no notes” mean?",
+          "title": "“That three-course meal was incredibly delicious. No notes.” What does “no notes” mean here?",
           "isRequired": true,
           "choices": [
             "there is a story behind that",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260817-meaning",
-          "title": "What does “say less” mean?",
+          "title": "“You're asking me if I want an ice cream on this boiling hot day? Say less!” What does “say less” mean here?",
           "isRequired": true,
           "choices": [
             "it is a normal part of the situation or job",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260803-meaning",
-          "title": "What does “keep yourself to yourself” mean?",
+          "title": "“My neighbour is friendly when we meet, but he mostly keeps himself to himself.” What does “keep yourself to yourself” mean here?",
           "isRequired": true,
           "choices": [
             "avoid socialising or sharing much about yourself",

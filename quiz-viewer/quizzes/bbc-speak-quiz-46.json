@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250113-meaning",
-          "title": "What does “mooch” mean?",
+          "title": "“I really need some caffeine. I'm just going to mooch around the centre until I find a cafe.” What does “mooch” mean here?",
           "isRequired": true,
           "choices": [
             "that is your responsibility or your fault",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250106-meaning",
-          "title": "What does “by the book” mean?",
+          "title": "“I know when some people are cooking, they just, like, throw any old ingredients in there and make it up as they go along, but I like to do it by the book and follow the recipe.” What does “by the book” mean here?",
           "isRequired": true,
           "choices": [
             "very special, luxurious treatment",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-261116-meaning",
-          "title": "What does “in for a treat” mean?",
+          "title": "“You're going that restaurant for your birthday party? I've been there before. You're in for a treat!” What does “in for a treat” mean here?",
           "isRequired": true,
           "choices": [
             "about to experience something enjoyable",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-261109-meaning",
-          "title": "What does “you had me at …” mean?",
+          "title": "“‘It’s a free weekend trip, and the hotel has a pool—’ ‘You had me at “free”.’” What does “you had me at …” mean here?",
           "isRequired": true,
           "choices": [
             "increase your commitment to a position or course of action",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-261026-meaning",
-          "title": "What does “in the same breath” mean?",
+          "title": "“My friend says she hates her job, but then in the same breath, she's just volunteered for more overtime.” What does “in the same breath” mean here?",
           "isRequired": true,
           "choices": [
             "make a fresh start by changing a bad habit or behaviour",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-261019-meaning",
-          "title": "What does “leave to one's own devices” mean?",
+          "title": "“Once the students understood the task, the tutor left them to their own devices for the afternoon.” What does “leave to one's own devices” mean here?",
           "isRequired": true,
           "choices": [
             "make a lot of money with apparent ease",

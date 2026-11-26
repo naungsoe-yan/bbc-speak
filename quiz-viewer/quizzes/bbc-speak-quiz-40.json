@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240318-meaning",
-          "title": "What does “brick by brick” mean?",
+          "title": "“We’re building the business brick by brick, starting with one customer and adding more as we can handle them.” What does “brick by brick” mean here?",
           "isRequired": true,
           "choices": [
             "in a phase of life focused on travelling",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240304-meaning",
-          "title": "What does “read the room” mean?",
+          "title": "“You've been talking to us about football for 15 minutes now – none of us care. Read the room!” What does “read the room” mean here?",
           "isRequired": true,
           "choices": [
             "delay dealing with a problem by pushing it into the future",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240226-meaning",
-          "title": "What does “rinse repeat” mean?",
+          "title": "“Every Monday I make a list, work through it and send an update. The following week, rinse and repeat.” What does “rinse repeat” mean here?",
           "isRequired": true,
           "choices": [
             "regret after making a purchase",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240212-meaning",
-          "title": "What does “cash in on something” mean?",
+          "title": "“Food stalls cashed in on the busy festival by selling snacks at twice their usual price.” What does “cash in on something” mean here?",
           "isRequired": true,
           "choices": [
             "use a situation as a chance to make money or gain an advantage",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240205-meaning",
-          "title": "What does “makes your hair stand on end” mean?",
+          "title": "“I was alone in the house when I heard footsteps upstairs. The sound made my hair stand on end.” What does “makes your hair stand on end” mean here?",
           "isRequired": true,
           "choices": [
             "makes you feel very frightened",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240122-meaning",
-          "title": "What does “a blow” mean?",
+          "title": "“We didn't get the funding so the project can't go ahead. It's a blow.” What does “a blow” mean here?",
           "isRequired": true,
           "choices": [
             "the person or thing you usually rely on",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240115-meaning",
-          "title": "What does “rear its head” mean?",
+          "title": "“We thought we’d fixed the leak, but the problem reared its head again after the next storm.” What does “rear its head” mean here?",
           "isRequired": true,
           "choices": [
             "communicate in a way someone understands or relates to",

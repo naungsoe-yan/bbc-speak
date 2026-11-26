@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170801-meaning",
-          "title": "What does “echo chamber” mean?",
+          "title": "“Social media's a dangerous echo chamber – you never get a variety of opinion because all your friends think the same way.” What does “echo chamber” mean here?",
           "isRequired": true,
           "choices": [
             "an environment where people hear only views like their own",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170725-meaning",
-          "title": "What does “snowflake” mean?",
+          "title": "“A so-called friend of mine deleted a comment I made on his social media page just because I didn't agree with him. What a snowflake.” What does “snowflake” mean here?",
           "isRequired": true,
           "choices": [
             "someone regarded as overly sensitive",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170711-meaning",
-          "title": "What does “wet weekend” mean?",
+          "title": "“That was a wet weekend, my friends were coming to stay but cancelled at the last minute.” What does “wet weekend” mean here?",
           "isRequired": true,
           "choices": [
             "the amount of greenhouse-gas emissions linked to an activity",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170704-meaning",
-          "title": "What does “no picnic” mean?",
+          "title": "“Having no job and trying to pay the bills is no picnic.” What does “no picnic” mean here?",
           "isRequired": true,
           "choices": [
             "a chance to begin again",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170620-meaning",
-          "title": "What does “fuddy-duddy” mean?",
+          "title": "“Ling thinks I'm an old fuddy-duddy because I don't drive a flashy sports car.” What does “fuddy-duddy” mean here?",
           "isRequired": true,
           "choices": [
             "a fussy or old-fashioned person",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170613-meaning",
-          "title": "What does “no great shakes” mean?",
+          "title": "“My sister puts on a good dinner party but she's no great shakes when it comes to cooking!” What does “no great shakes” mean here?",
           "isRequired": true,
           "choices": [
             "nothing particularly impressive",

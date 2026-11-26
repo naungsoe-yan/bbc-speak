@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-241014-meaning",
-          "title": "What does “makes my skin crawl” mean?",
+          "title": "“My brother changes his bed sheets about three times a year. It makes my skin crawl just thinking about it.” What does “makes my skin crawl” mean here?",
           "isRequired": true,
           "choices": [
             "tedious or more trouble than it is worth",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240930-meaning",
-          "title": "What does “bide your time” mean?",
+          "title": "“I wanted to ask for a raise, but the company was struggling. I decided to bide my time until business picked up.” What does “bide your time” mean here?",
           "isRequired": true,
           "choices": [
             "come to realise or understand something",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240923-meaning",
-          "title": "What does “from the get-go” mean?",
+          "title": "“I just have a really good friendship with him. It was obvious when we first met that we were going to get on well from the get-go.” What does “from the get-go” mean here?",
           "isRequired": true,
           "choices": [
             "exaggerate praise or emotion",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240909-meaning",
-          "title": "What does “tug at the heartstrings” mean?",
+          "title": "“The scene where the stray dog waits outside the hospital every day really tugs at the heartstrings.” What does “tug at the heartstrings” mean here?",
           "isRequired": true,
           "choices": [
             "make someone feel strong sympathy or affection",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240902-meaning",
-          "title": "What does “clutch at straws” mean?",
+          "title": "“With the deadline five minutes away, I tried restarting the broken printer for the sixth time. I knew I was clutching at straws.” What does “clutch at straws” mean here?",
           "isRequired": true,
           "choices": [
             "take a casual interest in an activity",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240819-meaning",
-          "title": "What does “find your groove” mean?",
+          "title": "“The band sounded hesitant at first, but by the third song they’d found their groove.” What does “find your groove” mean here?",
           "isRequired": true,
           "choices": [
             "become easy from this point onward, or get steadily worse",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240812-meaning",
-          "title": "What does “top-notch” mean?",
+          "title": "“My friend wrote a book and asked me to read it. I thought it was going to be really bad, but actually it was top-notch. I really enjoyed it.” What does “top-notch” mean here?",
           "isRequired": true,
           "choices": [
             "trick someone playfully",

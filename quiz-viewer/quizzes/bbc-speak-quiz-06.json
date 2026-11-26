@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180924-meaning",
-          "title": "What does “miffed” mean?",
+          "title": "“You know what? I've been working really late all week to finish this proposal, but my boss hasn't said a word of thanks. Yeah, you could say I'm pretty miffed.” What does “miffed” mean here?",
           "isRequired": true,
           "choices": [
             "shocked or very surprised",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180910-meaning",
-          "title": "What does “out of your depth” mean?",
+          "title": "“I can fix a loose tap, but when they asked me to rewire the kitchen, I felt out of my depth.” What does “out of your depth” mean here?",
           "isRequired": true,
           "choices": [
             "continuing with almost no energy or resources left",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180903-meaning",
-          "title": "What does “mardy” mean?",
+          "title": "“There are no desks for Pedro to work at today, so he has to sit on the sofa - no wonder he is so mardy.” What does “mardy” mean here?",
           "isRequired": true,
           "choices": [
             "sulky or bad-tempered",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180813-meaning",
-          "title": "What does “step on it” mean?",
+          "title": "“Taxi! Could you take me to the station please? And could you step on it? I'm late!” What does “step on it” mean here?",
           "isRequired": true,
           "choices": [
             "provoke disagreement or trouble",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180806-meaning",
-          "title": "What does “ping” mean?",
+          "title": "“I need to know the details of the contract. Could you ping them over to me as soon as possible. please.” What does “ping” mean here?",
           "isRequired": true,
           "choices": [
             "wait patiently for an opportunity",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180716-meaning",
-          "title": "What does “a necessary evil” mean?",
+          "title": "“For me, exams are a necessary evil – you have to do them to get a place at university.” What does “a necessary evil” mean here?",
           "isRequired": true,
           "choices": [
             "something so familiar that it feels automatic",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180709-meaning",
-          "title": "What does “if the cap fits” mean?",
+          "title": "“You say your teacher thinks you're lazy because you never do your homework? Well, if the cap fits!” What does “if the cap fits” mean here?",
           "isRequired": true,
           "choices": [
             "mock someone sharply, often in a humorous way",

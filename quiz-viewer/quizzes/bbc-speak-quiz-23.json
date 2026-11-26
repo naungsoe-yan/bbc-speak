@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210614-meaning",
-          "title": "What does “vibe” mean?",
+          "title": "“Derek has such a good vibe! Everyone who speaks with him just feels so chilled out!” What does “vibe” mean here?",
           "isRequired": true,
           "choices": [
             "a situation in which climate change requires urgent action",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210607-meaning",
-          "title": "What does “noob” mean?",
+          "title": "“He ended up sending out the wrong information to the clients. He's such a noob.” What does “noob” mean here?",
           "isRequired": true,
           "choices": [
             "something badly arranged or messed up",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210524-meaning",
-          "title": "What does “slay” mean?",
+          "title": "“You slayed that presentation. Even the people at the back were listening the whole time.” What does “slay” mean here?",
           "isRequired": true,
           "choices": [
             "leave in a hurry",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210517-meaning",
-          "title": "What does “push back” mean?",
+          "title": "“We've got to push back on the deadline for the project. There's still lots of work to be done.” What does “push back” mean here?",
           "isRequired": true,
           "choices": [
             "meet a series of difficult or inconvenient requirements",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210503-meaning",
-          "title": "What does “zip it!” mean?",
+          "title": "“I had to ask her to zip it – nobody else could say what they thought.” What does “zip it!” mean here?",
           "isRequired": true,
           "choices": [
             "and other similar things",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210426-meaning",
-          "title": "What does “botch job” mean?",
+          "title": "“Oh no! You've made a botch job of the decorating. We'll have to start again.” What does “botch job” mean here?",
           "isRequired": true,
           "choices": [
             "the decisive period when action is needed",

@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220905-meaning",
-          "title": "What does “eat your words” mean?",
+          "title": "“You said my coffee business wouldn't work, but you'll have to eat your words – it's been a huge success.” What does “eat your words” mean here?",
           "isRequired": true,
           "choices": [
             "persuade someone to help or join in",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220829-meaning",
-          "title": "What does “bug someone” mean?",
+          "title": "“It bugs me when people watch videos on the bus without headphones.” What does “bug someone” mean here?",
           "isRequired": true,
           "choices": [
             "nearby or around",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220815-meaning",
-          "title": "What does “gnarly” mean?",
+          "title": "“That coffee I bought tasted really gnarly. I'm going to complain.” What does “gnarly” mean here?",
           "isRequired": true,
           "choices": [
             "strictly following the rules",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220808-meaning",
-          "title": "What does “smash it” mean?",
+          "title": "“You've trained so hard for the race; you're going to smash it.” What does “smash it” mean here?",
           "isRequired": true,
           "choices": [
             "respond sharply to criticism",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220725-meaning",
-          "title": "What does “it's now or never” mean?",
+          "title": "“If you're thinking of taking a career break, it's now or never because you won't get the chance again.” What does “it's now or never” mean here?",
           "isRequired": true,
           "choices": [
             "I don't believe that explanation",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220718-meaning",
-          "title": "What does “happy days” mean?",
+          "title": "“‘Our train tickets were upgraded for free.’ ‘Happy days!’” What does “happy days” mean here?",
           "isRequired": true,
           "choices": [
             "an expression of pleasure when something has gone well",

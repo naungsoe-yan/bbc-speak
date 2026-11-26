@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260309-meaning",
-          "title": "What does “cut corners” mean?",
+          "title": "“The client we're hosting this reception for is really important to us, so we can't cut corners on this. It has to be perfect.” What does “cut corners” mean here?",
           "isRequired": true,
           "choices": [
             "accept that you will lose something or cannot have it",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260302-meaning",
-          "title": "What does “short-change” mean?",
+          "title": "“I paid for ten lessons, but the school only gave me eight. They short-changed me.” What does “short-change” mean here?",
           "isRequired": true,
           "choices": [
             "to be honest about what I'm about to say",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260216-meaning",
-          "title": "What does “learn the hard way” mean?",
+          "title": "“I learned the hard way to save a copy of my work after my laptop crashed and took my entire essay with it.” What does “learn the hard way” mean here?",
           "isRequired": true,
           "choices": [
             "as much as you want, without changing the outcome",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260209-meaning",
-          "title": "What does “a big ask” mean?",
+          "title": "“Asking me to do anything before I've had my morning coffee is a big ask.” What does “a big ask” mean here?",
           "isRequired": true,
           "choices": [
             "an unexpectedly upsetting or unsettling experience",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260126-meaning",
-          "title": "What does “shoot off” mean?",
+          "title": "“I always have to shoot off quickly from work because I don't want to miss my train home.” What does “shoot off” mean here?",
           "isRequired": true,
           "choices": [
             "support or imagine two people as a romantic couple",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260119-meaning",
-          "title": "What does “hot on the heels” mean?",
+          "title": "“There's another storm coming tonight. Hot on the heels of the flooding yesterday.” What does “hot on the heels” mean here?",
           "isRequired": true,
           "choices": [
             "gradually and systematically, one part at a time",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260105-meaning",
-          "title": "What does “lock in” mean?",
+          "title": "“I really need to stop failing my driving test. I'm going to have to just lock in and do loads of practice.” What does “lock in” mean here?",
           "isRequired": true,
           "choices": [
             "fear of missing an enjoyable or important experience",

@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170530-meaning",
-          "title": "What does “long” mean?",
+          "title": "“I can't believe you're cleaning the whole house. That's long, bro. Come out and enjoy the sun.” What does “long” mean here?",
           "isRequired": true,
           "choices": [
             "stretch a limited supply so that it lasts",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170523-meaning",
-          "title": "What does “not half” mean?",
+          "title": "“‘Did you enjoy the concert?’ ‘Not half! I’d go again tomorrow.’” What does “not half” mean here?",
           "isRequired": true,
           "choices": [
             "definitely or very much so",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170509-meaning",
-          "title": "What does “it comes with the territory” mean?",
+          "title": "“As an emergency plumber, you sometimes get calls at midnight. It comes with the territory.” What does “it comes with the territory” mean here?",
           "isRequired": true,
           "choices": [
             "even capable people make mistakes or have bad luck",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170502-meaning",
-          "title": "What does “it won't wash” mean?",
+          "title": "“Telling the teacher your dog ate your homework again won’t wash.” What does “it won't wash” mean here?",
           "isRequired": true,
           "choices": [
             "it won't be believed or accepted",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181224-meaning",
-          "title": "What does “have all your Christmases come at once” mean?",
+          "title": "“I got the job, won a holiday and found my lost ring on the same day. It felt as if all my Christmases had come at once.” What does “have all your Christmases come at once” mean here?",
           "isRequired": true,
           "choices": [
             "have no evidence or justification for your position",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181217-meaning",
-          "title": "What does “it's the thought that counts” mean?",
+          "title": "“The scarf is a little uneven, but my nephew knitted it for me himself. It’s the thought that counts.” What does “it's the thought that counts” mean here?",
           "isRequired": true,
           "choices": [
             "someone who is often present in a particular place or setting",

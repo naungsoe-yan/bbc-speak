@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-171016-meaning",
-          "title": "What does “so done with” mean?",
+          "title": "“I need a new job. I'm so done with delivering pizza.” What does “so done with” mean here?",
           "isRequired": true,
           "choices": [
             "has an unusually strong or distinctive emotional effect",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-171002-meaning",
-          "title": "What does “have a go” mean?",
+          "title": "“Why do you always have a go at me? Why can't you say something nice?” What does “have a go” mean here?",
           "isRequired": true,
           "choices": [
             "criticise someone, or try doing something",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170925-meaning",
-          "title": "What does “about” mean?",
+          "title": "“Before leaving the office, Maya asks a colleague, ‘Is Sam still about? I need to give him these keys.’” What does “about” mean here?",
           "isRequired": true,
           "choices": [
             "perform extremely well",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170911-meaning",
-          "title": "What does “pot luck” mean?",
+          "title": "“We didn't know which restaurant to eat at, so took pot luck and chose the one recommended in the guide book.” What does “pot luck” mean here?",
           "isRequired": true,
           "choices": [
             "a person who annoys others by showing off how clever they are",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170904-meaning",
-          "title": "What does “it beats me” mean?",
+          "title": "“‘Why has the printer stopped working?’ ‘It beats me. It was fine a minute ago.’” What does “it beats me” mean here?",
           "isRequired": true,
           "choices": [
             "that's typical of what always happens to me",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170822-meaning",
-          "title": "What does “left, right, and centre” mean?",
+          "title": "“You can't miss that new film; they've been promoting it left, right, and centre.” What does “left, right, and centre” mean here?",
           "isRequired": true,
           "choices": [
             "everywhere or in large numbers",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-170815-meaning",
-          "title": "What does “donkey's years” mean?",
+          "title": "“I'm so bored; I've been doing this job for donkey's years!” What does “donkey's years” mean here?",
           "isRequired": true,
           "choices": [
             "the pressure is on",

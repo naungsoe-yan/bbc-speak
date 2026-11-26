@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240102-meaning",
-          "title": "What does “bring to the party” mean?",
+          "title": "“You have the qualifications for the job, but what other skills can you bring to the party?” What does “bring to the party” mean here?",
           "isRequired": true,
           "choices": [
             "experience a difficult period",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-251222-meaning",
-          "title": "What does “a little something” mean?",
+          "title": "“So, my friend has just had a baby, and she said to not bring any presents, but I took her a little something just because I thought I'm not going to go and not take a present for the baby.” What does “a little something” mean here?",
           "isRequired": true,
           "choices": [
             "a small gift or token of appreciation",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-251215-meaning",
-          "title": "What does “moment of truth” mean?",
+          "title": "“I've experimented with a new cake recipe and I'm not sure what it's going to be like, but it's about to come out of the oven. This is the moment of truth.” What does “moment of truth” mean here?",
           "isRequired": true,
           "choices": [
             "a momentary inability to think or remember",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-251201-meaning",
-          "title": "What does “duck out” mean?",
+          "title": "“Do you mind if I duck out of the meeting early? I've got a doctor's appointment.” What does “duck out” mean here?",
           "isRequired": true,
           "choices": [
             "leave quickly or avoid an obligation",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-251124-meaning",
-          "title": "What does “off base” mean?",
+          "title": "“I've got this feeling that Georgie is annoyed with me today. What do you think? Am I off base?” What does “off base” mean here?",
           "isRequired": true,
           "choices": [
             "achieve the needed result",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-251110-meaning",
-          "title": "What does “no two ways about it” mean?",
+          "title": "“‘No two ways about it: we need a new boiler. The repair would cost more than a replacement.’” What does “no two ways about it” mean here?",
           "isRequired": true,
           "choices": [
             "that's typical of what always happens to me",

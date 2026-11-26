@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230717-meaning",
-          "title": "What does “productivity theatre” mean?",
+          "title": "“She says she hasn't time to write the report but I know it's just productivity theatre.” What does “productivity theatre” mean here?",
           "isRequired": true,
           "choices": [
             "get by without a clear plan or much progress",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230703-meaning",
-          "title": "What does “on the table” mean?",
+          "title": "“The bank has put an offer to buy its rival on the table. Will they accept?” What does “on the table” mean here?",
           "isRequired": true,
           "choices": [
             "available for consideration or discussion",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230626-meaning",
-          "title": "What does “jump through hoops” mean?",
+          "title": "“I had to jump through hoops to get the shop to fix my new laptop. They claimed I had broken it!” What does “jump through hoops” mean here?",
           "isRequired": true,
           "choices": [
             "meet a series of difficult or inconvenient requirements",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230605-meaning",
-          "title": "What does “hard pass” mean?",
+          "title": "“I asked her out for dinner last night but she gave me a hard pass.” What does “hard pass” mean here?",
           "isRequired": true,
           "choices": [
             "a definite refusal",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230529-meaning",
-          "title": "What does “level up” mean?",
+          "title": "“Our team needs to level up if we stand any chance of beating our opponents at the weekend.” What does “level up” mean here?",
           "isRequired": true,
           "choices": [
             "improve or reach a higher standard",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230515-meaning",
-          "title": "What does “shout-out” mean?",
+          "title": "“My teacher gave me a shout-out in the classroom because I got a high mark in the exam.” What does “shout-out” mean here?",
           "isRequired": true,
           "choices": [
             "wanting two advantages that cannot both be had",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230508-meaning",
-          "title": "What does “fitspiration” mean?",
+          "title": "“Watching the Olympics on TV has given me the fitspiration to start running again.” What does “fitspiration” mean here?",
           "isRequired": true,
           "choices": [
             "content meant to motivate people to exercise",

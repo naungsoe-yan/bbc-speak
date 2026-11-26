@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240729-meaning",
-          "title": "What does “take the wheel” mean?",
+          "title": "“When I worked as a teacher, I often had to cover classes of teachers that were suddenly sick. I just had to take the wheel and teach without being able to prepare anything in advance.” What does “take the wheel” mean here?",
           "isRequired": true,
           "choices": [
             "take control of a situation",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240722-meaning",
-          "title": "What does “the works” mean?",
+          "title": "“We threw my dad a party for his 70th birthday and it had the works – games, loads of food, we had a band – everything!” What does “the works” mean here?",
           "isRequired": true,
           "choices": [
             "staying temporarily in other people's homes",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240708-meaning",
-          "title": "What does “ham-fisted” mean?",
+          "title": "“So, I was drawing yesterday with a pencil, and I broke it 'cos I'm really ham-fisted, and then I borrowed another one from my friend, but I broke that one as well!” What does “ham-fisted” mean here?",
           "isRequired": true,
           "choices": [
             "aware of and informed about something",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240701-meaning",
-          "title": "What does “second nature” mean?",
+          "title": "“So, the first thing I do every day when I wake up is make a cup of coffee. I don't even think about it. It's just become second nature.” What does “second nature” mean here?",
           "isRequired": true,
           "choices": [
             "someone who expresses strong dislike or hostility",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240617-meaning",
-          "title": "What does “peaks and troughs” mean?",
+          "title": "“My boyfriend is self-employed, and he doesn't have any work at the moment, but it's peaks and troughs. Something'll come up soon.” What does “peaks and troughs” mean here?",
           "isRequired": true,
           "choices": [
             "achieve the needed result",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240610-meaning",
-          "title": "What does “heavy lifting” mean?",
+          "title": "“I'm organising my wedding, but my fiance isn't being very helpful. I'm doing all the heavy lifting.” What does “heavy lifting” mean here?",
           "isRequired": true,
           "choices": [
             "an expression introducing a surprising discovery",

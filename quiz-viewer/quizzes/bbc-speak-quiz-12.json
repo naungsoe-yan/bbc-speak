@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190722-meaning",
-          "title": "What does “milk it” mean?",
+          "title": "“OK, don't milk it, Sam! You've told me a hundred times you've got tickets for the World Cup final.” What does “milk it” mean here?",
           "isRequired": true,
           "choices": [
             "try to get away with something unreasonable or dishonest",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190708-meaning",
-          "title": "What does “fight tooth and nail” mean?",
+          "title": "“We're going to fight tooth and nail to stop them building a new motorway going right past our house.” What does “fight tooth and nail” mean here?",
           "isRequired": true,
           "choices": [
             "about to experience something enjoyable",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190701-meaning",
-          "title": "What does “it's a small world” mean?",
+          "title": "“‘Your new neighbour was my schoolteacher? It’s a small world!’” What does “it's a small world” mean here?",
           "isRequired": true,
           "choices": [
             "the person or thing you usually rely on",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190617-meaning",
-          "title": "What does “get the short straw” mean?",
+          "title": "“We drew lots for the shifts. I got the short straw and ended up working overnight.” What does “get the short straw” mean here?",
           "isRequired": true,
           "choices": [
             "what you first said was already enough to convince me",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190610-meaning",
-          "title": "What does “soft skills” mean?",
+          "title": "“We've got to build a team that works well together, so soft skills are vital if you want to work here.” What does “soft skills” mean here?",
           "isRequired": true,
           "choices": [
             "has an unusually strong or distinctive emotional effect",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190527-meaning",
-          "title": "What does “clever clogs” mean?",
+          "title": "“If you're such a clever clogs, why don't you work out our accounts?” What does “clever clogs” mean here?",
           "isRequired": true,
           "choices": [
             "an expression of disbelief or of certainty that something will not happen",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190520-meaning",
-          "title": "What does “couch surfing” mean?",
+          "title": "“Since I left university, I haven't been able to find a job so I've been couch surfing at my friends' to try and save money.” What does “couch surfing” mean here?",
           "isRequired": true,
           "choices": [
             "perfectly styled or looking just right",

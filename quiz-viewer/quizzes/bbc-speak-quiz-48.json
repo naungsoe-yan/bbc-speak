@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260727-meaning",
-          "title": "What does “one size fits all” mean?",
+          "title": "“I need to order some new computer software for the office. Everybody uses things slightly differently. They've all got different requests but I'm hoping we can get something that's one size fits all, that we can all use.” What does “one size fits all” mean here?",
           "isRequired": true,
           "choices": [
             "an environment where people hear only views like their own",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260713-meaning",
-          "title": "What does “passing ships” mean?",
+          "title": "“I really need to meet up properly with my neighbour, and like, have dinner. We talk a lot over the fence, but we never have time. It's like we're passing ships.” What does “passing ships” mean here?",
           "isRequired": true,
           "choices": [
             "a state of intense, effortless concentration on a task",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260706-meaning",
-          "title": "What does “understood the assignment” mean?",
+          "title": "“I told my wife I wanted to eat something unusual and special for my birthday, and we had the most amazing meal in the craziest restaurant I've ever been to. She really understood the assignment.” What does “understood the assignment” mean here?",
           "isRequired": true,
           "choices": [
             "did exactly what the situation called for, often impressively",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260622-meaning",
-          "title": "What does “sell yourself short” mean?",
+          "title": "“If you've got a job interview coming up soon, the most important thing is don't sell yourself short.” What does “sell yourself short” mean here?",
           "isRequired": true,
           "choices": [
             "suddenly start talking angrily or at length",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260615-meaning",
-          "title": "What does “wrap it up” mean?",
+          "title": "“Well, we could talk about this forever, but we've really got to wrap it up. I have to go home.” What does “wrap it up” mean here?",
           "isRequired": true,
           "choices": [
             "discovered in the act of doing something wrong",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260601-meaning",
-          "title": "What does “like a moth to a flame” mean?",
+          "title": "“I know that motorbike racing is dangerous, but I'm like a moth to a flame. I just have to do it.” What does “like a moth to a flame” mean here?",
           "isRequired": true,
           "choices": [
             "high and low points",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-260525-meaning",
-          "title": "What does “gatekeep” mean?",
+          "title": "“The club chair tried to gatekeep the training materials by sharing them only with close friends.” What does “gatekeep” mean here?",
           "isRequired": true,
           "choices": [
             "control who gets access to information, resources or a group",

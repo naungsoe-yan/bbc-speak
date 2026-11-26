@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230220-meaning",
-          "title": "What does “slow-walk” mean?",
+          "title": "“He decided to slow walk the decision on the plans, so we can't move forward.” What does “slow-walk” mean here?",
           "isRequired": true,
           "choices": [
             "exactly right for the situation",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230213-meaning",
-          "title": "What does “take something to heart” mean?",
+          "title": "“My coach made one comment about my attitude, and I took it to heart. I thought about it for days.” What does “take something to heart” mean here?",
           "isRequired": true,
           "choices": [
             "be so focused on details that you miss the overall situation",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230130-meaning",
-          "title": "What does “jog your memory” mean?",
+          "title": "“Let me jog your memory about what special day it is today – it's our wedding anniversary!” What does “jog your memory” mean here?",
           "isRequired": true,
           "choices": [
             "provoke disagreement or trouble",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230123-meaning",
-          "title": "What does “a flying start” mean?",
+          "title": "“Your son has made a flying start in the class. He's a brilliant student.” What does “a flying start” mean here?",
           "isRequired": true,
           "choices": [
             "an unpleasant surprise at the end",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230109-meaning",
-          "title": "What does “call it a day” mean?",
+          "title": "“We've been working on this presentation for hours now. Let's call it a day and carry on tomorrow.” What does “call it a day” mean here?",
           "isRequired": true,
           "choices": [
             "stay in someone's thoughts without any effort",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230102-meaning",
-          "title": "What does “off the top of my head” mean?",
+          "title": "“I haven't written it down, but off the top of my head we've sold about 1,000 raffle tickets.” What does “off the top of my head” mean here?",
           "isRequired": true,
           "choices": [
             "based on what I can remember immediately",

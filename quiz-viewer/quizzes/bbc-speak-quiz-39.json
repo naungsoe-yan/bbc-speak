@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240527-meaning",
-          "title": "What does “wishy-washy” mean?",
+          "title": "“If you take such as wishy-washy approach to dealing with these problems, they are only going to get worse.” What does “wishy-washy” mean here?",
           "isRequired": true,
           "choices": [
             "vague, weak or undefined",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240520-meaning",
-          "title": "What does “shook” mean?",
+          "title": "“Look at this pie I made. Isn't it good? I'm shook.” What does “shook” mean here?",
           "isRequired": true,
           "choices": [
             "shocked or very surprised",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240506-meaning",
-          "title": "What does “zing” mean?",
+          "title": "“That song is OK, but it needs a bit more zing - can you make it a bit more exciting?” What does “zing” mean here?",
           "isRequired": true,
           "choices": [
             "a changed situation that has become usual",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240429-meaning",
-          "title": "What does “do the trick” mean?",
+          "title": "“Vinegar works well here, but if you don't have any, some lemon juice should do the trick.” What does “do the trick” mean here?",
           "isRequired": true,
           "choices": [
             "do something exceptionally well",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240416-meaning",
-          "title": "What does “lay it on thick” mean?",
+          "title": "“My brother called me the finest cook in the country before asking me to make dinner for his friends. He was laying it on thick.” What does “lay it on thick” mean here?",
           "isRequired": true,
           "choices": [
             "hand over money reluctantly",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240409-meaning",
-          "title": "What does “telling porkies” mean?",
+          "title": "“You said you weren't going to get me a present - and now you bring this! You were telling porkies all along.” What does “telling porkies” mean here?",
           "isRequired": true,
           "choices": [
             "absolutely not",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-240325-meaning",
-          "title": "What does “walk someone through” mean?",
+          "title": "“I’ve never submitted an expense claim. Could you walk me through it the first time?” What does “walk someone through” mean here?",
           "isRequired": true,
           "choices": [
             "do something that creates difficulties for yourself later",

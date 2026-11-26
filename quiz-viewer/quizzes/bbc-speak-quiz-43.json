@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250818-meaning",
-          "title": "What does “a you problem” mean?",
+          "title": "“‘You promised to collect the parcel and forgot. How you get to the depot now is a you problem.’” What does “a you problem” mean here?",
           "isRequired": true,
           "choices": [
             "something that exists or has become a trend",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250811-meaning",
-          "title": "What does “can't put my finger on it” mean?",
+          "title": "“Something about this new recipe tastes different, but I can’t put my finger on it.” What does “can't put my finger on it” mean here?",
           "isRequired": true,
           "choices": [
             "support or imagine two people as a romantic couple",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250728-meaning",
-          "title": "What does “the CEO of” mean?",
+          "title": "“My colleague Phil is so good at statistics. He's the CEO of spreadsheets.” What does “the CEO of” mean here?",
           "isRequired": true,
           "choices": [
             "an idea or plan that has no chance of working",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250721-meaning",
-          "title": "What does “up to my eyes in” mean?",
+          "title": "“My washing machine is broken at the moment, so I'm up to my eyes in laundry.” What does “up to my eyes in” mean here?",
           "isRequired": true,
           "choices": [
             "combining remote work with work at a shared workplace",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250707-meaning",
-          "title": "What does “rope someone in” mean?",
+          "title": "“We needed another volunteer, so I roped my brother in to help serve lunch.” What does “rope someone in” mean here?",
           "isRequired": true,
           "choices": [
             "persuade someone to help or join in",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250630-meaning",
-          "title": "What does “scratch the surface” mean?",
+          "title": "“We’ve looked at two complaints out of hundreds. We’ve barely scratched the surface.” What does “scratch the surface” mean here?",
           "isRequired": true,
           "choices": [
             "notice how people feel and adapt your behaviour to the situation",

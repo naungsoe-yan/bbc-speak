@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190506-meaning",
-          "title": "What does “on fire” mean?",
+          "title": "“She scored twice in the first half and set up the winning goal. She’s on fire today.” What does “on fire” mean here?",
           "isRequired": true,
           "choices": [
             "exactly what is needed",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190429-meaning",
-          "title": "What does “out of order” mean?",
+          "title": "“Mocking your colleague in front of customers was completely out of order.” What does “out of order” mean here?",
           "isRequired": true,
           "choices": [
             "unacceptable or inappropriate",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190415-meaning",
-          "title": "What does “give someone the runaround” mean?",
+          "title": "“The bank sent me to three different departments, and nobody fixed the mistake. They kept giving me the runaround.” What does “give someone the runaround” mean here?",
           "isRequired": true,
           "choices": [
             "get some fresh air or activity to feel refreshed",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190408-meaning",
-          "title": "What does “laughing all the way to the bank” mean?",
+          "title": "“Since we bought it, the price of our house has greatly increased. So when we come to sell it, we'll be laughing all the way to the bank.” What does “laughing all the way to the bank” mean here?",
           "isRequired": true,
           "choices": [
             "experience several wonderful things at the same time",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190325-meaning",
-          "title": "What does “keep a lid on it” mean?",
+          "title": "“The promotion is a surprise until Friday. Can you keep a lid on it until then?” What does “keep a lid on it” mean here?",
           "isRequired": true,
           "choices": [
             "assume something is true or certain",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190318-meaning",
-          "title": "What does “pull the wool over someone's eyes” mean?",
+          "title": "“The seller pulled the wool over my eyes by hiding the water damage behind a new coat of paint.” What does “pull the wool over someone's eyes” mean here?",
           "isRequired": true,
           "choices": [
             "deceive someone",

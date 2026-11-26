@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200120-meaning",
-          "title": "What does “microworker” mean?",
+          "title": "“A website pays each microworker a few pence to label individual photos.” What does “microworker” mean here?",
           "isRequired": true,
           "choices": [
             "a problem that is yours to deal with",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200113-meaning",
-          "title": "What does “serial returner” mean?",
+          "title": "“The shop noticed that one customer kept ordering clothes and sending them back after each delivery. He was a serial returner.” What does “serial returner” mean here?",
           "isRequired": true,
           "choices": [
             "a demanding or difficult request",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-211220-meaning",
-          "title": "What does “you shouldn't have” mean?",
+          "title": "“You've been so generous with your gift – you shouldn't have.” What does “you shouldn't have” mean here?",
           "isRequired": true,
           "choices": [
             "the amount of plastic an individual or activity uses or discards",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-211213-meaning",
-          "title": "What does “not looking too clever” mean?",
+          "title": "“I think you should go and see a doctor – you're not looking too clever.” What does “not looking too clever” mean here?",
           "isRequired": true,
           "choices": [
             "deliberately delay progress on something",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-211129-meaning",
-          "title": "What does “I'll give you that” mean?",
+          "title": "“He's really funny, I'll give you that, but sometimes he says things that are mean.” What does “I'll give you that” mean here?",
           "isRequired": true,
           "choices": [
             "it won't be believed or accepted",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-211122-meaning",
-          "title": "What does “another string to your bow” mean?",
+          "title": "“Learning to edit video gave the photographer another string to her bow.” What does “another string to your bow” mean here?",
           "isRequired": true,
           "choices": [
             "everyone is needed to help",

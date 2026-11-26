@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190930-meaning",
-          "title": "What does “buyer's remorse” mean?",
+          "title": "“As soon as I got home with the expensive headphones, I wished I’d kept my old ones. That was buyer’s remorse.” What does “buyer's remorse” mean here?",
           "isRequired": true,
           "choices": [
             "about to experience something enjoyable",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190923-meaning",
-          "title": "What does “freecycle” mean?",
+          "title": "“The desk is still in good condition. Let’s freecycle it so someone else can use it.” What does “freecycle” mean here?",
           "isRequired": true,
           "choices": [
             "give away reusable things for free",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190909-meaning",
-          "title": "What does “cough up” mean?",
+          "title": "“I waited two whole weeks for my new TV to be delivered. And then I had to cough up an extra £15 for the delivery! I can't believe it.” What does “cough up” mean here?",
           "isRequired": true,
           "choices": [
             "stop yourself from saying something",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190902-meaning",
-          "title": "What does “brain fade” mean?",
+          "title": "“I saw an old colleague on the street last week. Completely forgot her name! A serious case of brain fade. Really embarrassing.” What does “brain fade” mean here?",
           "isRequired": true,
           "choices": [
             "a changed situation that has become usual",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190819-meaning",
-          "title": "What does “hot under the collar” mean?",
+          "title": "“Nick got a little hot under the collar when he returned from a meeting to discover his colleagues had eaten all his chocolates.” What does “hot under the collar” mean here?",
           "isRequired": true,
           "choices": [
             "ordinary and lacking excitement",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190812-meaning",
-          "title": "What does “eat your heart out” mean?",
+          "title": "“I've been practising all month and think I'm getting pretty good. Want to hear me sing? OK, here goes… Eat your heart out, Beyoncé!” What does “eat your heart out” mean here?",
           "isRequired": true,
           "choices": [
             "a teasing claim that you have done better than someone else",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190729-meaning",
-          "title": "What does “fat chance” mean?",
+          "title": "“‘Do you think the landlord will pay for our hotel?’ ‘Fat chance. He won’t even fix the heating.’” What does “fat chance” mean here?",
           "isRequired": true,
           "choices": [
             "boldly harsh, blunt or cutting",

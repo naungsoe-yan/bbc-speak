@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230424-meaning",
-          "title": "What does “under your breath” mean?",
+          "title": "“As the lift doors closed again, Kim muttered under her breath so nobody else would hear.” What does “under your breath” mean here?",
           "isRequired": true,
           "choices": [
             "so quietly that others can barely hear",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230417-meaning",
-          "title": "What does “be at a loss” mean?",
+          "title": "“When my neighbour handed me a parcel addressed to someone who’d moved out years ago, I was at a loss.” What does “be at a loss” mean here?",
           "isRequired": true,
           "choices": [
             "all the details of how something works",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230403-meaning",
-          "title": "What does “wiggle room” mean?",
+          "title": "“The company had no more wiggle room in the marketing budget to employ new actors.” What does “wiggle room” mean here?",
           "isRequired": true,
           "choices": [
             "invent or devise a plan",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230327-meaning",
-          "title": "What does “it's the story of my life” mean?",
+          "title": "“I applied for the promotion at work but didn't get it – again. It's the story of my life.” What does “it's the story of my life” mean here?",
           "isRequired": true,
           "choices": [
             "even capable people make mistakes or have bad luck",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230313-meaning",
-          "title": "What does “caught red-handed” mean?",
+          "title": "“Jorge was caught red-handed having a sneak peek of his presents before his birthday!” What does “caught red-handed” mean here?",
           "isRequired": true,
           "choices": [
             "in a phase of life focused on travelling",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230306-meaning",
-          "title": "What does “rabbit on” mean?",
+          "title": "“Freya likes to rabbit on about how amazing her boyfriend is!” What does “rabbit on” mean here?",
           "isRequired": true,
           "choices": [
             "talk at length about something, often boringly",

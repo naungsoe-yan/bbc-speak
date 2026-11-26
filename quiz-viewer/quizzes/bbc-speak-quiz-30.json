@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220207-meaning",
-          "title": "What does “you couldn't make it up” mean?",
+          "title": "“The breakdown van that's coming to fix my car has broken down – you couldn't make it up!” What does “you couldn't make it up” mean here?",
           "isRequired": true,
           "choices": [
             "a feeling something is true without clear proof",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220131-meaning",
-          "title": "What does “cool cat” mean?",
+          "title": "“Jethro is such a cool cat! He always dresses in the latest fashion.” What does “cool cat” mean here?",
           "isRequired": true,
           "choices": [
             "everyone is needed to help",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220117-meaning",
-          "title": "What does “as sick as a parrot” mean?",
+          "title": "“I was as sick as a parrot when I saw someone had scratched my new car!” What does “as sick as a parrot” mean here?",
           "isRequired": true,
           "choices": [
             "very disappointed",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220110-meaning",
-          "title": "What does “eke out” mean?",
+          "title": "“Because of the storm, we had to eke out food supplies before we could get to the shops again.” What does “eke out” mean here?",
           "isRequired": true,
           "choices": [
             "stretch a limited supply so that it lasts",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-231219-meaning",
-          "title": "What does “I don't buy it” mean?",
+          "title": "“You're saying it was an accident? Sorry, I don't buy it.” What does “I don't buy it” mean here?",
           "isRequired": true,
           "choices": [
             "I don't believe that explanation",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-231211-meaning",
-          "title": "What does “touch grass” mean?",
+          "title": "“You spend all day playing video games! I think you need to touch grass.” What does “touch grass” mean here?",
           "isRequired": true,
           "choices": [
             "notice how people feel and adapt your behaviour to the situation",

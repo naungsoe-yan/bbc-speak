@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200323-meaning",
-          "title": "What does “sheeple” mean?",
+          "title": "“I can't believe all these sheeple who've paid lots of money for the latest smartphone – they'll be half price in a few months' time!” What does “sheeple” mean here?",
           "isRequired": true,
           "choices": [
             "an angry or dramatic disagreement",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200316-meaning",
-          "title": "What does “hater” mean?",
+          "title": "“I'm a real hater of restaurants adding a fixed service charge to the bill. Why can't I choose how much to tip?” What does “hater” mean here?",
           "isRequired": true,
           "choices": [
             "something with both good and bad parts",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200302-meaning",
-          "title": "What does “snackable” mean?",
+          "title": "“Because my free time is short, it's good to find some snackable videos I can watch on my smartphone while I wait for the bus.” What does “snackable” mean here?",
           "isRequired": true,
           "choices": [
             "leave quickly or avoid an obligation",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200224-meaning",
-          "title": "What does “a memory like a sieve” mean?",
+          "title": "“I've been making my own lunch to take to work, but I've got a memory like a sieve and I keep leaving it at home!” What does “a memory like a sieve” mean here?",
           "isRequired": true,
           "choices": [
             "a very poor memory",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200210-meaning",
-          "title": "What does “peacocking” mean?",
+          "title": "“Why does Dev have to wear that bright shirt and walk around the office talking and laughing loudly? It's obvious that he's peacocking, but to me, he's just annoying.” What does “peacocking” mean here?",
           "isRequired": true,
           "choices": [
             "dressing or acting to attract attention",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200203-meaning",
-          "title": "What does “kick something into the long grass” mean?",
+          "title": "“The board kicked the question of repairs into the long grass and agreed to discuss it again next year.” What does “kick something into the long grass” mean here?",
           "isRequired": true,
           "choices": [
             "assume something is true or certain",

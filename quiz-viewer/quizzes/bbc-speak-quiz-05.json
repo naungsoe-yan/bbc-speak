@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181203-meaning",
-          "title": "What does “it leaves a bad taste in your mouth” mean?",
+          "title": "“The refund helped, but the way the company treated us still leaves a bad taste in my mouth.” What does “it leaves a bad taste in your mouth” mean here?",
           "isRequired": true,
           "choices": [
             "I don't know or understand the answer",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181126-meaning",
-          "title": "What does “pea-souper” mean?",
+          "title": "“It looks like our flight is delayed until this pea-souper clears.” What does “pea-souper” mean here?",
           "isRequired": true,
           "choices": [
             "unacceptable or inappropriate",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181112-meaning",
-          "title": "What does “a walk in the park” mean?",
+          "title": "“I've been studying for so long, this exam should be a walk in the park.” What does “a walk in the park” mean here?",
           "isRequired": true,
           "choices": [
             "a very poor memory",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181105-meaning",
-          "title": "What does “dumbphone” mean?",
+          "title": "“My sleep has improved so much since I got rid of my smartphone. There's no temptation to stare at this dumbphone in bed!” What does “dumbphone” mean here?",
           "isRequired": true,
           "choices": [
             "a changed situation that has become usual",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181022-meaning",
-          "title": "What does “something to chew on” mean?",
+          "title": "“Before we sign the lease, consider how much the longer commute will cost. That’s something to chew on.” What does “something to chew on” mean here?",
           "isRequired": true,
           "choices": [
             "something trivial or insignificant",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181015-meaning",
-          "title": "What does “waffle on” mean?",
+          "title": "“I asked for a quick update, but Lee waffled on for twenty minutes without saying whether the work was finished.” What does “waffle on” mean here?",
           "isRequired": true,
           "choices": [
             "aware of a secret or participating in a plan",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-181001-meaning",
-          "title": "What does “play a blinder” mean?",
+          "title": "“Our goalkeeper saved three penalties in the final. She played a blinder.” What does “play a blinder” mean here?",
           "isRequired": true,
           "choices": [
             "hard physical effort",

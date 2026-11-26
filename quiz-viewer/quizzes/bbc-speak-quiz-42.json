@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-251103-meaning",
-          "title": "What does “-coded” mean?",
+          "title": "“With her checked coat, leather satchel and stack of old books, Mei said her outfit was ‘librarian-coded’.” What does “-coded” mean here?",
           "isRequired": true,
           "choices": [
             "publicly mention someone to praise or thank them",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-251020-meaning",
-          "title": "What does “-core” mean?",
+          "title": "“The florist filled the display with wildflowers, woven baskets and old teacups, giving it a cottagecore look.” What does “-core” mean here?",
           "isRequired": true,
           "choices": [
             "a suffix naming a style or aesthetic",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-251013-meaning",
-          "title": "What does “cook” mean?",
+          "title": "“In the meeting, Barry was speaking for about ten minutes when it really should have been about two, but we just let him cook. He had so many good ideas.” What does “cook” mean here?",
           "isRequired": true,
           "choices": [
             "perform well or be allowed to continue confidently with an idea",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250929-meaning",
-          "title": "What does “teething problems” mean?",
+          "title": "“I've just got a new phone and I really like it, but there are a few teething problems. I don't really understand all of the settings.” What does “teething problems” mean here?",
           "isRequired": true,
           "choices": [
             "manage many activities or responsibilities at the same time",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250922-meaning",
-          "title": "What does “no leg to stand on” mean?",
+          "title": "“I'm sorry I forgot your birthday, even though it's in my diary. I have no leg to stand on.” What does “no leg to stand on” mean here?",
           "isRequired": true,
           "choices": [
             "be ignored or fail to get a response",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250908-meaning",
-          "title": "What does “ate” mean?",
+          "title": "“Georgie had such a cool hairstyle yesterday. It absolutely ate.” What does “ate” mean here?",
           "isRequired": true,
           "choices": [
             "did something exceptionally well",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250901-meaning",
-          "title": "What does “muddle along” mean?",
+          "title": "“I've just moved into a new house, and I don't really have any plates or dishes or anything or any furniture, but I think we'll muddle along somehow.” What does “muddle along” mean here?",
           "isRequired": true,
           "choices": [
             "try to win someone's approval for your own benefit",

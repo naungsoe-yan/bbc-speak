@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210830-meaning",
-          "title": "What does “zhuzh” mean?",
+          "title": "“I've tried to zhuzh up my living room with some bright yellow cushions.” What does “zhuzh” mean here?",
           "isRequired": true,
           "choices": [
             "release information a little at a time",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210816-meaning",
-          "title": "What does “bigwig” mean?",
+          "title": "“My dad is a bigwig in the company, so he says he'll help me get an internship.” What does “bigwig” mean here?",
           "isRequired": true,
           "choices": [
             "a powerful or important person",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210809-meaning",
-          "title": "What does “cringe” mean?",
+          "title": "“Did you hear that terrible joke he told! It was so cringe!” What does “cringe” mean here?",
           "isRequired": true,
           "choices": [
             "an unpleasant thing that is nevertheless needed",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210726-meaning",
-          "title": "What does “obvs” mean?",
+          "title": "“If you're making tea, you'll find the milk in the fridge – obvs!” What does “obvs” mean here?",
           "isRequired": true,
           "choices": [
             "absolutely not",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210719-meaning",
-          "title": "What does “be down for something / be up for something” mean?",
+          "title": "“‘We’re putting together a five-a-side team. Are you down for a game on Friday?’” What does “be down for something / be up for something” mean here?",
           "isRequired": true,
           "choices": [
             "exactly or directly in a place",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210705-meaning",
-          "title": "What does “lit” mean?",
+          "title": "“John's new car is lit! It's so amazing!” What does “lit” mean here?",
           "isRequired": true,
           "choices": [
             "exciting and excellent",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-210628-meaning",
-          "title": "What does “yikes!” mean?",
+          "title": "“I've got a football match tomorrow, and I haven't done any training. Yikes!” What does “yikes!” mean here?",
           "isRequired": true,
           "choices": [
             "an exclamation of shock or alarm",

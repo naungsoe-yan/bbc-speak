@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230926-meaning",
-          "title": "What does “each to their own” mean?",
+          "title": "“How can he eat pickles on his burger? It's so disgusting. Each to their own, I suppose.” What does “each to their own” mean here?",
           "isRequired": true,
           "choices": [
             "different people are entitled to different preferences",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230919-meaning",
-          "title": "What does “fill your boots” mean?",
+          "title": "“I love my local restaurant. It has an 'all you can eat' buffet - you can fill your boots.” What does “fill your boots” mean here?",
           "isRequired": true,
           "choices": [
             "slow the rate at which a disease spreads",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230905-meaning",
-          "title": "What does “go with the flow” mean?",
+          "title": "“I thought my ideas for the new project were better, but I decided to keep quiet and go with the flow!” What does “go with the flow” mean here?",
           "isRequired": true,
           "choices": [
             "adapt to what happens instead of resisting it",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230828-meaning",
-          "title": "What does “cakeism” mean?",
+          "title": "“The salesman offered me a great deal on a new phone – a better handset and a cheaper tariff – but I think that's just cakeism!” What does “cakeism” mean here?",
           "isRequired": true,
           "choices": [
             "wanting two advantages that cannot both be had",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230814-meaning",
-          "title": "What does “scatterbrain” mean?",
+          "title": "“She forgot my birthday again. She's such a scatterbrain!” What does “scatterbrain” mean here?",
           "isRequired": true,
           "choices": [
             "a basic mobile phone with few features",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230807-meaning",
-          "title": "What does “be in with a shout” mean?",
+          "title": "“According to your teachers, you could be in with a shout of getting top grades in all your exams.” What does “be in with a shout” mean here?",
           "isRequired": true,
           "choices": [
             "have a real possibility of succeeding",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-230724-meaning",
-          "title": "What does “kiss something goodbye” mean?",
+          "title": "“If we miss the application deadline, we can kiss that grant goodbye.” What does “kiss something goodbye” mean here?",
           "isRequired": true,
           "choices": [
             "try something on a small scale for the first time",

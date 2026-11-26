@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250407-meaning",
-          "title": "What does “do it for the plot” mean?",
+          "title": "“I don't like heights, so I didn't want to do a bungee jump, but my friends told me to do it for the plot.” What does “do it for the plot” mean here?",
           "isRequired": true,
           "choices": [
             "do something for the experience or the story it will make",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250324-meaning",
-          "title": "What does “twist someone's arm” mean?",
+          "title": "“Sam didn’t want to sing at the party, but his friends twisted his arm and he agreed to do one song.” What does “twist someone's arm” mean here?",
           "isRequired": true,
           "choices": [
             "extra energy, strength or impact",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250317-meaning",
-          "title": "What does “have someone on” mean?",
+          "title": "“‘You paid a thousand pounds for that old bike?’ ‘No, I’m having you on. It cost fifty.’” What does “have someone on” mean here?",
           "isRequired": true,
           "choices": [
             "trick someone playfully",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250303-meaning",
-          "title": "What does “go-to” mean?",
+          "title": "“When I'm trying to get warm in the winter, my hot water bottle is my go-to.” What does “go-to” mean here?",
           "isRequired": true,
           "choices": [
             "the person or thing you usually rely on",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250224-meaning",
-          "title": "What does “skedaddle” mean?",
+          "title": "“We've got mice in our loft, but every time I go up there, they just skedaddle – we can't catch them.” What does “skedaddle” mean here?",
           "isRequired": true,
           "choices": [
             "help you remember something",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250203-meaning",
-          "title": "What does “make a rod for your own back” mean?",
+          "title": "“If I answer work emails every Sunday, people will expect it every week. I’d be making a rod for my own back.” What does “make a rod for your own back” mean here?",
           "isRequired": true,
           "choices": [
             "tedious or more trouble than it is worth",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-250127-meaning",
-          "title": "What does “ship” mean?",
+          "title": "“So, there's these two people I see on my bus every day, and they don't know each other, but I ship them. They're made for each other.” What does “ship” mean here?",
           "isRequired": true,
           "choices": [
             "more difficult to do than it is to suggest",

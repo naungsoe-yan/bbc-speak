@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180423-meaning",
-          "title": "What does “an old hand” mean?",
+          "title": "“Let's get Mike in to solve our IT problem, shall we? He's an old hand at fixing computers.” What does “an old hand” mean here?",
           "isRequired": true,
           "choices": [
             "an attractive quality of energy or style",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180416-meaning",
-          "title": "What does “out of the loop” mean?",
+          "title": "“I've been out of the loop since I went on holiday. I didn't know Geeta and Bilal had got engaged!” What does “out of the loop” mean here?",
           "isRequired": true,
           "choices": [
             "uninformed about what is happening",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180402-meaning",
-          "title": "What does “smombie” mean?",
+          "title": "“I was knocked flying the other day by a smombie as I was trying to get a bus. I don't even think she knew she'd bumped into me!” What does “smombie” mean here?",
           "isRequired": true,
           "choices": [
             "someone whose work provides an essential service",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180326-meaning",
-          "title": "What does “freegan” mean?",
+          "title": "“I'm trying to do my bit for the environment by reducing food that's thrown away – so I'm becoming a freegan.” What does “freegan” mean here?",
           "isRequired": true,
           "choices": [
             "someone who uses discarded goods or food to avoid waste",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180312-meaning",
-          "title": "What does “cloud cuckoo land” mean?",
+          "title": "“If my teacher thinks I can do my grammar homework and learn all my new vocabulary tonight, then he's living in cloud cuckoo land!” What does “cloud cuckoo land” mean here?",
           "isRequired": true,
           "choices": [
             "something very easy to do",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180305-meaning",
-          "title": "What does “a taste of your own medicine” mean?",
+          "title": "“After months of interrupting his colleagues, Ben got a taste of his own medicine when they started interrupting him.” What does “a taste of your own medicine” mean here?",
           "isRequired": true,
           "choices": [
             "the situation is becoming more complicated or intriguing",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-180219-meaning",
-          "title": "What does “whizz-kid” mean?",
+          "title": "“At thirteen, the maths whizz-kid was already solving problems that challenged university students.” What does “whizz-kid” mean here?",
           "isRequired": true,
           "choices": [
             "an additional skill or ability",

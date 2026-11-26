@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-231127-meaning",
-          "title": "What does “plan B” mean?",
+          "title": "“The hike was called off because of the weather, so we went with plan B and played games inside instead.” What does “plan B” mean here?",
           "isRequired": true,
           "choices": [
             "a sceptical reaction to assurances someone may not keep",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-231120-meaning",
-          "title": "What does “sound out” mean?",
+          "title": "“Before we start working on anything new, we should sound out what our customers think about our existing products” What does “sound out” mean here?",
           "isRequired": true,
           "choices": [
             "ask questions to find out what someone thinks",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-231107-meaning",
-          "title": "What does “one-up” mean?",
+          "title": "“Mike is always trying to one-up me. He's such a show off.” What does “one-up” mean here?",
           "isRequired": true,
           "choices": [
             "give away reusable things for free",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-231031-meaning",
-          "title": "What does “tread on someone's toes” mean?",
+          "title": "“I’d like to help with the rota, but I don’t want to tread on anyone’s toes if it’s already someone else’s job.” What does “tread on someone's toes” mean here?",
           "isRequired": true,
           "choices": [
             "avoid restarting an old argument or problem",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-231017-meaning",
-          "title": "What does “call dibs” mean?",
+          "title": "“Wow, that slice of chocolate cake is huge. I call dibs on it!” What does “call dibs” mean here?",
           "isRequired": true,
           "choices": [
             "take a comment very seriously or be deeply affected by it",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-231010-meaning",
-          "title": "What does “run for the hills” mean?",
+          "title": "“The moment the salesman asked for my bank password, I knew it was time to run for the hills.” What does “run for the hills” mean here?",
           "isRequired": true,
           "choices": [
             "that unpleasant outcome should help you learn a lesson",

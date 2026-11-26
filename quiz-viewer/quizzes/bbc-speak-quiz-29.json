@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220425-meaning",
-          "title": "What does “bad hair day” mean?",
+          "title": "“Today's a bad hair day for me – I feel a complete mess.” What does “bad hair day” mean here?",
           "isRequired": true,
           "choices": [
             "people whose paths briefly cross without much opportunity to connect",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220411-meaning",
-          "title": "What does “not see hide nor hair” mean?",
+          "title": "“Tom said he’d meet us at the station. We waited an hour and didn’t see hide nor hair of him.” What does “not see hide nor hair” mean here?",
           "isRequired": true,
           "choices": [
             "see no sign of someone or something",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220404-meaning",
-          "title": "What does “curate's egg” mean?",
+          "title": "“That new film is a curate's egg. Great action, but the story and acting were awful.” What does “curate's egg” mean here?",
           "isRequired": true,
           "choices": [
             "someone or something that spoils the fun",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220321-meaning",
-          "title": "What does “gathering dust” mean?",
+          "title": "“When my father sold his house, we discovered an old car in the garage that was gathering dust. It was worth a fortune.” What does “gathering dust” mean here?",
           "isRequired": true,
           "choices": [
             "willing to take part in something",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220314-meaning",
-          "title": "What does “easier said than done” mean?",
+          "title": "“We said we'd find a cheaper house to live in outside the city, but that's easier said than done.” What does “easier said than done” mean here?",
           "isRequired": true,
           "choices": [
             "more difficult to do than it is to suggest",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220228-meaning",
-          "title": "What does “all at sea” mean?",
+          "title": "“People are all at sea with this new one-way system in the city – they're not sure how to get into the centre!” What does “all at sea” mean here?",
           "isRequired": true,
           "choices": [
             "in a comfortable or favourable position",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220221-meaning",
-          "title": "What does “don't mind me” mean?",
+          "title": "“Sorry, don't mind me – I've just come back to get the books I left on the table.” What does “don't mind me” mean here?",
           "isRequired": true,
           "choices": [
             "content meant to motivate people to exercise",

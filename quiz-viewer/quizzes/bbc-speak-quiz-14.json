@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190304-meaning",
-          "title": "What does “hard-nosed” mean?",
+          "title": "“She's a hard-nosed reporter - she got the scoop that none of the other TV channels managed to get.” What does “hard-nosed” mean here?",
           "isRequired": true,
           "choices": [
             "tough and practical",
@@ -22,7 +22,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190225-meaning",
-          "title": "What does “have a soft spot” mean?",
+          "title": "“I have a soft spot for that little café. It’s where my partner and I first met.” What does “have a soft spot” mean here?",
           "isRequired": true,
           "choices": [
             "feel particular affection for someone or something",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190211-meaning",
-          "title": "What does “giant killer” mean?",
+          "title": "“The amateur club became a giant killer when it knocked the reigning champions out of the cup.” What does “giant killer” mean here?",
           "isRequired": true,
           "choices": [
             "the same unpleasant treatment you have given others",
@@ -61,7 +61,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190204-meaning",
-          "title": "What does “a shock to the system” mean?",
+          "title": "“After such a long and hot summer, this cold weather has come as a shock to the system.” What does “a shock to the system” mean here?",
           "isRequired": true,
           "choices": [
             "everyone is needed to help",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190121-meaning",
-          "title": "What does “small talk” mean?",
+          "title": "“I didn't know anybody at my cousin's wedding so I tried to make small talk with the guests.” What does “small talk” mean here?",
           "isRequired": true,
           "choices": [
             "persuade someone who is reluctant",
@@ -105,7 +105,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190114-meaning",
-          "title": "What does “a bright spark” mean?",
+          "title": "“‘Which bright spark decided we didn’t need to bring a map?’ Priya asked after an hour of walking in circles.” What does “a bright spark” mean here?",
           "isRequired": true,
           "choices": [
             "the advantages of two different situations at the same time",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-190820-meaning",
-          "title": "What does “take the biscuit” mean?",
+          "title": "“He’s made some strange excuses before, but blaming the dog for deleting his email really takes the biscuit.” What does “take the biscuit” mean here?",
           "isRequired": true,
           "choices": [
             "put more effort or force into what you are doing",

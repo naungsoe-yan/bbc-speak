@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200608-meaning",
-          "title": "What does “spill the tea” mean?",
+          "title": "“I shouldn't spill the tea, but have you heard that Bob and Susan are dating?” What does “spill the tea” mean here?",
           "isRequired": true,
           "choices": [
             "share the latest gossip",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200525-meaning",
-          "title": "What does “salty” mean?",
+          "title": "“She was so salty when she lost the board game. It's really not that important.” What does “salty” mean here?",
           "isRequired": true,
           "choices": [
             "publicly rejected or boycotted for something deemed unacceptable",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200518-meaning",
-          "title": "What does “skeleton crew” mean?",
+          "title": "“Due to the financial problems of the company, the office will be run with a skeleton crew for the foreseeable future.” What does “skeleton crew” mean here?",
           "isRequired": true,
           "choices": [
             "a way to single out a particular feature or detail",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200504-meaning",
-          "title": "What does “live for something” mean?",
+          "title": "“I live for Saturday football. I spend all week looking forward to getting back on the pitch.” What does “live for something” mean here?",
           "isRequired": true,
           "choices": [
             "be extremely enthusiastic about something",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200427-meaning",
-          "title": "What does “cabin fever” mean?",
+          "title": "“I started to suffer from cabin fever after I was stuck at home for two weeks.” What does “cabin fever” mean here?",
           "isRequired": true,
           "choices": [
             "adapt to what happens instead of resisting it",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200413-meaning",
-          "title": "What does “fire” mean?",
+          "title": "“Have you checked out my new phone? It's fire. It can do so many cool things!” What does “fire” mean here?",
           "isRequired": true,
           "choices": [
             "nearby or around",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-200406-meaning",
-          "title": "What does “running on fumes” mean?",
+          "title": "“He's been working so hard at work recently. He's running on fumes. I'm worried about him.” What does “running on fumes” mean here?",
           "isRequired": true,
           "choices": [
             "pursuing the wrong explanation or course of action",

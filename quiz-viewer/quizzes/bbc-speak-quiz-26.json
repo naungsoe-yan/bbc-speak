@@ -9,7 +9,7 @@
         {
           "type": "radiogroup",
           "name": "ep-221121-meaning",
-          "title": "What does “win hands down” mean?",
+          "title": "“She won the race hands down, finishing a full minute ahead of the next runner.” What does “win hands down” mean here?",
           "isRequired": true,
           "choices": [
             "win very easily",
@@ -35,7 +35,7 @@
         {
           "type": "radiogroup",
           "name": "ep-221114-meaning",
-          "title": "What does “fever pitch” mean?",
+          "title": "“I was at the school sports day and excitement was at fever pitch. The kids were going crazy supporting their classmates!” What does “fever pitch” mean here?",
           "isRequired": true,
           "choices": [
             "the situation is becoming more complicated or intriguing",
@@ -48,7 +48,7 @@
         {
           "type": "radiogroup",
           "name": "ep-221031-meaning",
-          "title": "What does “get your act together” mean?",
+          "title": "“If you want to graduate with a good degree, you'll have to get your act together.” What does “get your act together” mean here?",
           "isRequired": true,
           "choices": [
             "persuade someone to help or join in",
@@ -79,7 +79,7 @@
         {
           "type": "radiogroup",
           "name": "ep-221017-meaning",
-          "title": "What does “sitting pretty” mean?",
+          "title": "“After selling our house for a huge profit, we're now sitting pretty.” What does “sitting pretty” mean here?",
           "isRequired": true,
           "choices": [
             "in a comfortable or favourable position",
@@ -92,7 +92,7 @@
         {
           "type": "radiogroup",
           "name": "ep-221010-meaning",
-          "title": "What does “feast your eyes” mean?",
+          "title": "“This is the best room in the hotel – feast your eyes on the amazing view.” What does “feast your eyes” mean here?",
           "isRequired": true,
           "choices": [
             "your best level of performance",
@@ -118,7 +118,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220926-meaning",
-          "title": "What does “second-guess” mean?",
+          "title": "“As the weather is so unpredictable, we have to second-guess what customers will be eating in our cafe.” What does “second-guess” mean here?",
           "isRequired": true,
           "choices": [
             "accept the bad parts of life along with the good",
@@ -131,7 +131,7 @@
         {
           "type": "radiogroup",
           "name": "ep-220919-meaning",
-          "title": "What does “ins and outs” mean?",
+          "title": "“I sat in the office while my new boss explained the ins and outs of the job.” What does “ins and outs” mean here?",
           "isRequired": true,
           "choices": [
             "content meant to motivate people to exercise",
